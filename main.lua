@@ -177,14 +177,27 @@ for i = 1, #enabled_enhancements do
 end
 
 local enabled_consumables = {
+	-- Tarots
 	'comet',
 	'daydream',
 	'celebration',
-	'night'
+	'night',
+
+	-- Spectrals
+	'reincarnation'
 }
 
 for i = 1, #enabled_consumables do
     assert(SMODS.load_file('content/consumables/' .. enabled_consumables[i] .. '.lua'))()
+end
+
+local enabled_seals = {
+	'green',
+	-- 'orange'
+}
+
+for i = 1, #enabled_seals do
+    assert(SMODS.load_file('content/seals/' .. enabled_seals[i] .. '.lua'))()
 end
 
 assert(SMODS.load_file('content/achievements.lua'))()

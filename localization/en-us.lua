@@ -272,6 +272,17 @@ return {
 			},
 		},
 
+		Spectral = {
+            c_mngy_reincarnation={
+                name="Reincarnation",
+                text={
+                    "Add a {C:attention}Green Seal{}",
+                    "to {C:attention}#1#{} selected",
+                    "card in your hand",
+                },
+            },
+		},
+
 		Joker = {
 			-- Common
 			j_mngy_jollibee = {
@@ -1269,6 +1280,15 @@ return {
 					'back into {C:attention}Inspiration',
 					'just before the next shop'
 				}
+			},
+
+			mngy_green_seal = {
+				name = 'Green Seal',
+				text = {
+					'Returns this card to',
+					'{C:attention}Deck{} after scoring and',
+					'permanently gains {C:chips}+#1#{} Chips'
+				}
 			}
 		},
 	},
@@ -1310,6 +1330,9 @@ return {
 			b_mngy_disable_negative_score = 'Disable Negative Scoring'
 		},
 		v_text = {},
+		labels = {
+			mngy_green_seal = 'Green Seal'
+		},
 		suits_singular = {
 			mngy_Shields = 'Shield'
 		},
