@@ -136,7 +136,7 @@ SMODS.Achievement {
     end
 }
 
---[[ SMODS.Achievement {
+SMODS.Achievement {
     key = 'rocks',
     hidden_text = true,
     hidden_name = false,
@@ -146,7 +146,7 @@ SMODS.Achievement {
             return next(SMODS.find_card('j_rough_gem')) and next(SMODS.find_card('j_bloodstone')) and next(SMODS.find_card('j_arrowhead')) and next(SMODS.find_card('j_onyx_agate')) and next(SMODS.find_card('j_mngy_bright_geode'))
         end
     end
-} ]]
+}
 
 SMODS.Achievement {
     key = 'ten_triggers',
