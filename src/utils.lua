@@ -78,7 +78,7 @@ Menagerie.mod.calculate = function(self, context)
         G.GAME.mngy_yield_this_round = true
     end
 
-    if context.round_eval and G.GAME.mngy_yield_this_round then
+    if context.starting_shop and G.GAME.mngy_yield_this_round then
         G.GAME.mngy_yield_this_round = nil
     end
 
