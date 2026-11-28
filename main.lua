@@ -80,7 +80,6 @@ local enabled_jokers = {
 	'balancing_act',
 	-- 'post_it',
 	'bonus_tickets',
-	-- 'truck_driver',
 	'package_delivery',
 	'fashionista',
 	'sun_temple',
@@ -184,7 +183,8 @@ local enabled_consumables = {
 	'night',
 
 	-- Spectrals
-	'reincarnation'
+	'reincarnation',
+	'dowsing_rod'
 }
 
 for i = 1, #enabled_consumables do
@@ -193,7 +193,7 @@ end
 
 local enabled_seals = {
 	'green',
-	-- 'orange'
+	'orange'
 }
 
 for i = 1, #enabled_seals do

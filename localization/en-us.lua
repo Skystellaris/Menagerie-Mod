@@ -281,6 +281,15 @@ return {
                     "card in your hand",
                 },
             },
+
+            c_mngy_dowsing_rod={
+                name="Dowsing Rod",
+                text={
+                    "Add a {C:attention}Orange Seal{}",
+                    "to {C:attention}#1#{} selected",
+                    "card in your hand",
+                },
+            },
 		},
 
 		Joker = {
@@ -961,11 +970,6 @@ return {
 				}
 			},
 
-			j_mngy_truck_driver = {
-				name = 'Truck Driver',
-				text = {}
-			},
-
 			j_mngy_package_delivery = {
 				name = 'Package Delivery',
 				text = {
@@ -1289,7 +1293,18 @@ return {
 					'{C:attention}Deck{} after scoring and',
 					'permanently gains {C:chips}+#1#{} Chips'
 				}
-			}
+			},
+
+			mngy_orange_seal = {
+				name = 'Orange Seal',
+				text = {
+					'If {C:attention}held{} in hand at',
+					'end of round, gives an {C:attention}adjacent',
+					'card a random {C:attention}Enhancement{}.',
+					'If a {C:attention}Boss Blind{} is defeated,',
+					'give a random {C:dark_edition}Edition{} instead'
+				}
+			},
 		},
 	},
 	misc = {
@@ -1331,7 +1346,8 @@ return {
 		},
 		v_text = {},
 		labels = {
-			mngy_green_seal = 'Green Seal'
+			mngy_green_seal = 'Green Seal',
+			mngy_orange_seal = 'Orange Seal'
 		},
 		suits_singular = {
 			mngy_Shields = 'Shield'
