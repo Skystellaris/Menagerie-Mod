@@ -115,7 +115,7 @@ local enabled_jokers = {
 	'egg_registry',
 	'calculator',
 	'keeping_beat',
-	-- 'malware',
+	'malware',
 	-- 'shooting_gallery',
 
 	-- Scrapped

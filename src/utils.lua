@@ -23,13 +23,10 @@ function Menagerie.get_adjacent(card, func)
     local adjacent = {}
     for i = 1, #card.area.cards do
         if card.area.cards[i] == card then
-            -- print('Found card')
             if card.area.cards[i - 1] and (not func or func(card.area.cards[i - 1])) then
-                -- print('Found left adjacent card')
                 table.insert(adjacent, card.area.cards[i - 1])
             end
             if card.area.cards[i + 1] and (not func or func(card.area.cards[i - 1])) then
-                -- print('Found right adjacent card')
                 table.insert(adjacent, card.area.cards[i + 1])
             end
             break
