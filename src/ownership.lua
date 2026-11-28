@@ -17,3 +17,29 @@ SMODS.Joker:take_ownership('brainstorm', {
         end
     },
     true)
+
+SMODS.Edition:take_ownership('foil', {
+
+        loc_vars = function(self, info_queue, card)
+            local chips = card.edition.chips
+            local fashionistas = SMODS.find_card('j_mngy_fashionista')
+            if next(fashionistas) then
+                chips = chips + 50 * #fashionistas
+            end
+            return { vars = { chips } }
+        end,
+
+        calculate = function(self, card, context)
+            if context.pre_joker or (context.main_scoring and context.cardarea == G.play) then
+                local chips = card.edition.chips
+                local fashionistas = SMODS.find_card('j_mngy_fashionista')
+                if next(fashionistas) then
+                    chips = chips + 50 * #fashionistas
+                end
+                return {
+                    chips = chips
+                }
+            end
+        end
+    },
+    true)

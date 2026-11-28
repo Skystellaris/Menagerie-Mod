@@ -82,7 +82,7 @@ local enabled_jokers = {
 	'bonus_tickets',
 	-- 'truck_driver',
 	'package_delivery',
-	-- 'fashionista',
+	'fashionista',
 	'sun_temple',
 	'silver_wind',
 	'intl_saboteur',

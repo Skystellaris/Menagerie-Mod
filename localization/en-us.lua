@@ -965,8 +965,13 @@ return {
 			},
 
 			j_mngy_fashionista = {
-				name = 'Fashionista',
-				text = {}
+				name = 'Fashionista Joker',
+				text = {
+					'A random Joker gains {C:dark_edition}Foil',
+					'when this Joker is acquired.',
+					'{C:dark_edition}Foil{} gives an extra',
+					'{C:chips}+50{} Chips'
+				}
 			},
 
 			j_mngy_sun_temple = {
