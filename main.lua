@@ -65,7 +65,7 @@ local enabled_jokers = {
 	'stargazing',
 	-- 'balloon_boy',
 	'acceleration',
-	-- 'ofuda',
+	'ofuda',
 	'ace_up_the_sleeve',
 	'chameleon',
 	'russian_roulette',

@@ -1,0 +1,28 @@
+SMODS.Joker {
+    key = 'ofuda',
+    atlas = 'placeholders',
+    pos = { x = 1, y = 0 },
+    rarity = 2,
+    cost = 6,
+    config = {
+        extra = {
+            banned_boss = nil
+        }
+    },
+
+    loc_vars = function(self, info_queue, card)
+        local boss_name = card.ability.extra.banned_boss and localize { set = 'Blind', key = card.ability.extra.banned_boss, type = 'name_text'} or localize('k_none')
+        return { vars = { boss_name } }
+    end,
+
+    add_to_deck = function(self, card, from_debuff)
+        G.FUNCS.overlay_menu {
+            definition = Menagerie.ofuda_menu(card),
+            config = { no_esc = true }
+        }
+    end,
+
+    remove_from_deck = function(self, card, from_debuff)
+        G.GAME.banned_keys[card.ability.extra.banned_boss] = nil
+    end,
+}

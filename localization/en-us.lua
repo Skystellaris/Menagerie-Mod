@@ -841,8 +841,14 @@ return {
 			},
 
 			j_mngy_ofuda = {
-				name = 'Ofuda',
-				text = {}
+				name = 'Ofuda Joker',
+				text = {
+					'When acquired, select a',
+					'{C:attention}Boss Blind{} to {C:red}ban{} for',
+					'as long as this Joker',
+					'is held',
+					'{C:inactive,s:0.8}(Banned Boss: #1#)',
+				}
 			},
 
 			j_mngy_ace_up_the_sleeve = {
@@ -1352,10 +1358,15 @@ return {
 			k_mngy_delivery_ex = 'Special Delivery!',
 			k_mngy_posted_ex = 'Posted!',
 			k_mngy_infected_ex = 'Infected!',
+			k_mngy_banned_ex = 'Banned!',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
-			b_mngy_disable_negative_score = 'Disable Negative Scoring'
+			b_mngy_disable_negative_score = 'Disable Negative Scoring',
+
+			-- UI labels
+			b_mngy_ofuda_header = 'Choose a Boss to Ban',
+			b_mngy_ban_it = 'Ban It!',
 		},
 		v_text = {},
 		labels = {
