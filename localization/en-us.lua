@@ -272,6 +272,32 @@ return {
 		},
 
 		Spectral = {
+			c_mngy_spectrometer = {
+				name = 'Spectrometer',
+				text = {
+					'{C:red}Destroy{} all cards that',
+					'share the {C:attention}Rank{} of',
+					'{C:attention}#1#{} selected card'
+				}
+			},
+
+			c_mngy_possession = {
+				name = 'Possession',
+				text = {
+					'Add {C:dark_edition}Negative{} to',
+					'a random {C:attention}Consumable'
+				}
+			},
+
+			c_mngy_ambrosia = {
+				name = 'Ambrosia',
+				text = {
+					'Creates a random',
+					'{C:attention}Food{} Joker with',
+					'an {C:dark_edition}Edition'
+				}
+			},
+			
             c_mngy_reincarnation={
                 name= "Reincarnation",
                 text={
@@ -289,23 +315,6 @@ return {
                     "card in your hand",
                 },
             },
-
-			c_mngy_spectrometer = {
-				name = 'Spectrometer',
-				text = {
-					'{C:red}Destroy{} all cards that',
-					'share the {C:attention}Rank{} of',
-					'{C:attention}#1#{} selected card'
-				}
-			},
-
-			c_mngy_possession = {
-				name = 'Possession',
-				text = {
-					'Add {C:dark_edition}Negative{} to',
-					'a random {C:attention}Consumable'
-				}
-			}
 		},
 
 		Joker = {
