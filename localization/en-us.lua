@@ -273,7 +273,7 @@ return {
 
 		Spectral = {
             c_mngy_reincarnation={
-                name="Reincarnation",
+                name= "Reincarnation",
                 text={
                     "Add a {C:attention}Green Seal{}",
                     "to {C:attention}#1#{} selected",
@@ -282,13 +282,22 @@ return {
             },
 
             c_mngy_dowsing_rod={
-                name="Dowsing Rod",
+                name= "Dowsing Rod",
                 text={
                     "Add a {C:attention}Orange Seal{}",
                     "to {C:attention}#1#{} selected",
                     "card in your hand",
                 },
             },
+
+			c_mngy_spectrometer = {
+				name = 'Spectrometer',
+				text = {
+					'{C:red}Destroy{} all cards that',
+					'share the {C:attention}Rank{} of',
+					'{C:attention}#1#{} selected card'
+				}
+			},
 		},
 
 		Joker = {

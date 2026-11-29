@@ -192,8 +192,9 @@ local enabled_consumables = {
 	'night',
 
 	-- Spectrals
+	'spectrometer',
 	'reincarnation',
-	'dowsing_rod'
+	'dowsing_rod',
 }
 
 for i = 1, #enabled_consumables do
