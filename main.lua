@@ -124,7 +124,7 @@ local enabled_jokers = {
 	-- 'armstrong',
 	-- 'acedo',
 	-- 'sommers',
-	-- 'foole',
+	'foole',
 	'stanczyk',
 
 	-- Scrapped

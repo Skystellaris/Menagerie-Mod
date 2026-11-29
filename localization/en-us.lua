@@ -1301,7 +1301,12 @@ return {
 
 			j_mngy_foole = {
 				name = 'Foole',
-				text = {},
+				text = {
+					'When a {C:attention}Queen{}',
+					'is scored while no {C:red}discards{}',
+					'have been used, create a',
+					'{C:dark_edition}Negative {C:attention}Fool'
+				},
                 unlock={
                     "{E:1,s:1.3}?????",
                 },
