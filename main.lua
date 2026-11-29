@@ -120,6 +120,13 @@ local enabled_jokers = {
 	'malware',
 	-- 'shooting_gallery',
 
+	-- Legendaries
+	-- 'armstrong',
+	-- 'acedo',
+	-- 'sommers',
+	-- 'foole',
+	'stanczyk',
+
 	-- Scrapped
 	-- 'whos_that',
 }

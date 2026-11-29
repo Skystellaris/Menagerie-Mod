@@ -1274,6 +1274,50 @@ return {
 				text = {}
 			},
 
+			-- Legendary
+			j_mngy_armstrong = {
+				name = 'Armstrong',
+				text = {},
+                unlock={
+                    "{E:1,s:1.3}?????",
+                },
+			},
+
+			j_mngy_acedo = {
+				name = 'Acedo',
+				text = {},
+                unlock={
+                    "{E:1,s:1.3}?????",
+                },
+			},
+
+			j_mngy_sommers = {
+				name = 'Sommers',
+				text = {},
+                unlock={
+                    "{E:1,s:1.3}?????",
+                },
+			},
+
+			j_mngy_foole = {
+				name = 'Foole',
+				text = {},
+                unlock={
+                    "{E:1,s:1.3}?????",
+                },
+			},
+
+			j_mngy_stanczyk = {
+				name = 'Stañczyk',
+				text = {
+					'{C:attention}Retriggers{} all numbered',
+					'cards {C:attention}#1#{} times'
+				},
+                unlock={
+                    "{E:1,s:1.3}?????",
+                },
+			},
+
 			-- Scrapped
 			j_mngy_whos_that = {
 				name = 'Who\'s That Joker?',
