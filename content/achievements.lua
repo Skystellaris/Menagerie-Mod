@@ -195,3 +195,15 @@ SMODS.Achievement {
         end
     end
 }
+
+SMODS.Achievement {
+    key = 'around_the_world',
+    hidden_text = true,
+    hidden_name = false,
+    bypass_all_unlocked = true,
+    unlock_condition = function(self, args)
+        if args.type == "mngy_postcard_big" then
+            return true
+        end
+    end
+}

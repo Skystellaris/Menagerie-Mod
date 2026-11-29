@@ -33,5 +33,11 @@ SMODS.Joker {
 
     set_ability = function(self, card, initial, delay_sprites)
         card.ability.extra.chips = card.ability.extra.chips + ((G.GAME.mngy_postcards_sold or 0) * card.ability.extra.chips)
-    end
+    end,
+
+    add_to_deck = function(self, card, from_debuff)
+        if card.ability.extra.chips >= 160 then
+            check_for_unlock({type = 'mngy_postcard_big'})
+        end
+    end,
 }

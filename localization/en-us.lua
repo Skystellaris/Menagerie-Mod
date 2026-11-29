@@ -1394,7 +1394,8 @@ return {
 			ach_mngy_ten_triggers = '10 Triggers Down',
 			ach_mngy_expensive = 'Expensive Tastes',
 			ach_mngy_loan_shark = 'Loan Shark',
-			ach_mngy_harvest = 'Patient Harvest'
+			ach_mngy_harvest = 'Patient Harvest',
+			ach_mngy_around_the_world = 'Around the World and Back',
 		},
 		achievement_descriptions = {
 			-- Unlocked
@@ -1413,6 +1414,7 @@ return {
 			ach_mngy_expensive = 'Sell an Egg worth $50 or more',
 			ach_mngy_loan_shark = 'Win a run while never having more than $10',
 			ach_mngy_harvest = 'Create a Legendary Joker from Sowing Seeds',
+			ach_mngy_around_the_world = 'Obtain a Postcard that has at least 160 Chips',
 
 			-- Hidden
 			ach_mngy_nope_hidden = 'Wheel always hits',
@@ -1430,6 +1432,7 @@ return {
 			ach_mngy_expensive_hidden = 'Shaken, not Scrambled',
 			ach_mngy_loan_shark_hidden = 'On the run with Vagabond',
 			ach_mngy_harvest_hidden = 'Planted from Spring to Winter',
+			ach_mngy_around_the_world_hidden = 'Express shipping in 8 Antes or your money back!',
 		}
 	}
 }
