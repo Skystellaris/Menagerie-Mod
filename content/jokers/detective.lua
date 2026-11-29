@@ -19,13 +19,9 @@ SMODS.Joker {
             card.ability.extra.primed = true
         end
 
-        if context.drawing_cards and card.ability.extra.primed then
+        if context.pre_draw and card.ability.extra.primed then
             card.ability.extra.primed = nil
-            local cards_to_draw = {}
-            for i = #G.deck.cards, #G.deck.cards - context.amount, -1 do
-                table.insert(cards_to_draw, G.deck.cards[i])
-            end
-            local card_to_flip = pseudorandom_element(cards_to_draw, 'mngy_detective')
+            local card_to_flip = pseudorandom_element(context.cards_to_draw, 'mngy_detective')
             card_to_flip.mngy_detective_flip = true
         end
 

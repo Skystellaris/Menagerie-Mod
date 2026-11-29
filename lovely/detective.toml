@@ -1,0 +1,14 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "functions/state_events.lua"
+pattern = "for i=1, hand_space do --draw cards from deckL"
+position = "before"
+match_indent = true
+payload = '''
+SMODS.calculate_context({pre_draw = true, cards_to_draw = cards_to_draw})
+'''
