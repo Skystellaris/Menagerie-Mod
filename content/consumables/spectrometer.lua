@@ -22,6 +22,16 @@ SMODS.Consumable {
                 table.insert(cards_this_rank, v)
             end
         end
+
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true;
+            end
+        }))
         SMODS.destroy_cards(cards_this_rank)
     end,
 
