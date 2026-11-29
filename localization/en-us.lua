@@ -807,7 +807,13 @@ return {
 
 			j_mngy_crypto = {
 				name = 'Crypto Joker',
-				text = {}
+				text = {
+					'Rerolls cost {C:money}$#1#{} less',
+					'where value is equal to this',
+					'Joker\'s {C:attention}sell value{}.',
+					'{C:attention}Sell value{} decreases by',
+					'{C:red}#2#${} every shop'
+				}
 			},
 
 			j_mngy_stargazing = {

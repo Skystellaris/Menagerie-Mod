@@ -61,7 +61,7 @@ local enabled_jokers = {
 	-- 'trapdoor',
 	'coin_pusher',
 	'desire_path',
-	-- 'crypto',
+	'crypto',
 	'stargazing',
 	-- 'balloon_boy',
 	'acceleration',
