@@ -297,7 +297,7 @@ return {
 					'an {C:dark_edition}Edition'
 				}
 			},
-			
+
             c_mngy_reincarnation={
                 name= "Reincarnation",
                 text={
@@ -1360,6 +1360,40 @@ return {
 					'a {C:green}random{} Joker that',
 					'has not yet been seen',
 					'during this run'
+				}
+			},
+		},
+
+		Voucher = {
+			v_mngy_sketch = {
+				name = 'Sketch',
+				text = {
+					'{C:attention}+#1#{} card selection limit'
+				}
+			},
+
+			v_mngy_imagination = {
+				name = 'Imagination',
+				text = {
+					'{C:attention}+#1#{} card selection limit'
+				}
+			},
+
+			v_mngy_rations = {
+				name = 'Rations',
+				text = {
+					'The {C:attention}first{} bought',
+					'item in every Shop is',
+					'{C:money}$#1#{} less'
+				}
+			},
+
+			v_mngy_feast = {
+				name = 'Feast',
+				text = {
+					'{C:attention}Packs{}, {C:attention}Vouchers{}, and',
+					'{C:attention}Food Jokers{} in the Shop',
+					'are {C:money}$#1#{} less'
 				}
 			},
 		},

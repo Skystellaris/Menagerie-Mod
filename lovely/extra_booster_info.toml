@@ -1,0 +1,25 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+pattern = "if card.ability.set == 'Booster' then G.GAME.PACK_INTERRUPT = G.STATE end"
+position = "after"
+match_indent = true
+payload = '''
+Menagerie.booster_from_shop = G.STATE == G.STATES.SHOP
+'''
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "SMODS.calculate_context({open_booster = true, card = self, booster = booster_obj})"
+position = "at"
+match_indent = true
+payload = '''
+SMODS.calculate_context({open_booster = true, card = self, booster = booster_obj, from_shop = Menagerie.booster_from_shop})
+Menagerie.booster_from_shop = nil
+'''

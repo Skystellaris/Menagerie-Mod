@@ -212,5 +212,38 @@ for i = 1, #enabled_seals do
     assert(SMODS.load_file('content/seals/' .. enabled_seals[i] .. '.lua'))()
 end
 
+local enabled_vouchers = {
+	'sketch',
+	'imagination',
+
+	'rations',
+	'feast',
+
+	-- 'exotic_attraction',
+	-- 'menagerie',
+
+	-- 'freebie',
+	-- 'giveaway',
+
+	-- 'sketchy_contract',
+	-- 'devils_deal',
+
+	-- 'shortcut',
+	-- 'cut_corners',
+
+	-- 'tech_upgrade',
+	-- 'overcharge',
+
+	-- 'speedrun',
+	-- 'world_record',
+
+	-- 'rabbits_fool',
+	-- 'jackpot',
+}
+
+for i = 1, #enabled_vouchers do
+    assert(SMODS.load_file('content/vouchers/' .. enabled_vouchers[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion

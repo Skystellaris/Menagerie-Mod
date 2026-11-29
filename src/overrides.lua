@@ -353,3 +353,14 @@ function Card:set_sell_value()
         end
     end
 end
+
+local set_cost_val_ref = Card.set_cost_value
+function Card:set_cost_value()
+    set_cost_val_ref(self)
+    if self.mngy_rations then
+        self.cost = math.max(self.cost - self.mngy_rations, 0)
+    end
+    if self.mngy_feast then
+        self.cost = math.max(self.cost - self.mngy_feast, 0)
+    end
+end
