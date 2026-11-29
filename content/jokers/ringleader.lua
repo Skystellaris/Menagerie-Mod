@@ -21,6 +21,11 @@ SMODS.Joker {
             xmult = 1
         }
     },
+    attributes = {
+        'xmult',
+        'rarity',
+        'jokers'
+    },
 
     loc_vars = function(self, info_queue, card)
         local xmult = 1 + menagerie_get_unique_rarities(card) * card.ability.extra.xmult

@@ -12,6 +12,10 @@ SMODS.Joker {
             dollars = 9,
         }
     },
+    attributes = {
+        'destroying_card',
+        'economy'
+    },
 
     loc_vars = function(self, info_queue, card)
         if card.ability.extra.rank then

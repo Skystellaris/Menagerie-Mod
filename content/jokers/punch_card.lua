@@ -5,7 +5,6 @@ SMODS.Joker {
     pixel_size = { w = 69, h = 93 },
     rarity = 1,
     cost = 6,
-    mngy_empty = true,
     config = {
         extra = {
             prob = 1,
@@ -13,6 +12,12 @@ SMODS.Joker {
             gain = 1,
             tag = 'tag_coupon'
         }
+    },
+    attributes = {
+        'mngy_empty_slot',
+        'tag',
+        'chance',
+        'scaling'
     },
 
     loc_vars = function(self, info_queue, card)

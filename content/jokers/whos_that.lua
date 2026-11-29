@@ -5,7 +5,11 @@ SMODS.Joker {
     rarity = 2,
     blueprint_compat = false,
     eternal_compat = false,
-    
+    attributes = {
+        'on_sell',
+        'generation'
+    },
+
     calculate = function(self, card, context)
         if context.selling_self then
 

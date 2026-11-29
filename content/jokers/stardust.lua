@@ -10,6 +10,10 @@ SMODS.Joker {
             chips = 100
         }
     },
+    attributes = {
+        'chips',
+        'mult'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.percent, card.ability.extra.chips } }

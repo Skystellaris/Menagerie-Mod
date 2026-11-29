@@ -4,8 +4,12 @@ SMODS.Joker {
     pos = { x = 5, y = 0 },
     rarity = 2,
     cost = 5,
+    attributes = {
+        'mngy_empty_slot',
+        'food',
+        'passive'
+    },
     blueprint_compat = false,
-    mngy_empty = true,
 
     calculate = function(self, card, context)
         if context.drawing_cards then

@@ -10,6 +10,11 @@ SMODS.Joker {
             xmult = 1,
         }
     },
+    attributes = {
+        'xmult',
+        'jokers',
+        'joker_slot'
+    },
 
     loc_vars = function(self, info_queue, card)
         local xmult = G.jokers and math.max(#G.jokers.cards * card.ability.extra.xmult, 1) or 1

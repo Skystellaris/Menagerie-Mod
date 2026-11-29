@@ -10,6 +10,10 @@ SMODS.Joker {
             hand = 'Straight Flush'
         }
     },
+    attributes = {
+        'hand_type',
+        'destroy_card'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.extra_cards, localize(card.ability.extra.hand, 'poker_hands') } }

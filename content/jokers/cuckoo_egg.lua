@@ -9,6 +9,11 @@ SMODS.Joker {
             scalar = -3
         }
     },
+    attributes = {
+        'scaling',
+        'jokers',
+        'sell_value'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue + 1] = G.P_CENTERS.j_egg

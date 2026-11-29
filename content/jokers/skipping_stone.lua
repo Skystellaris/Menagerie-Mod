@@ -4,6 +4,10 @@ SMODS.Joker {
     pos = { x = 1, y = 0},
     rarity = 2,
     cost = 8,
+    attributes = {
+        'skip',
+        'tag'
+    },
 
     calculate = function(self, card, context)
         if context.skip_blind then

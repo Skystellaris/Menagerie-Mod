@@ -12,13 +12,21 @@ SMODS.Joker {
             card_odds = 7,
         }
     },
+    attributes = {
+        'chance',
+        'economy',
+        'generation',
+        'spectral',
+        'hand_type',
+        ''
+    },
 
     loc_vars = function(self, info_queue, card)
         local money_num, money_den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.money_odds)
         local card_num, card_den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.card_odds)
         return { vars = { money_num, money_den, card.ability.extra.dollars, card_num, card_den } }
     end,
-    
+
     calculate = function(self, card, context)
         if context.before and next(context.poker_hands['Flush']) then
             local all_clubs = true

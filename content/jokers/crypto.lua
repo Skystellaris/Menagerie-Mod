@@ -9,6 +9,12 @@ SMODS.Joker {
             decrease = -1
         }
     },
+    attributes = {
+        'sell_value',
+        'reroll',
+        'shop',
+        'scaling'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.sell_cost, card.ability.extra.decrease } }

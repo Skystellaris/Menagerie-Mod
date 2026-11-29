@@ -9,6 +9,10 @@ SMODS.Joker {
             xmult = 0.5,
         }
     },
+    attributes = {
+        'xmult',
+        'face_down'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xmult } }

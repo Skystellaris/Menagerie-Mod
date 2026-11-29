@@ -10,6 +10,11 @@ SMODS.Joker {
             hands = {}
         }
     },
+    attributes = {
+        'hand_type',
+        'hand_level',
+        'xmult'
+    },
 
     calculate = function(self, card, context)
         if context.before and context.scoring_name and not SMODS.PokerHands[context.scoring_name].visible and not card.ability.extra.hands[context.scoring_name] then

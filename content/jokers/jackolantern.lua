@@ -12,6 +12,13 @@ SMODS.Joker {
             odds = 6
         }
     },
+    attributes = {
+        'xmult',
+        'scaling',
+        'destroying_card',
+        'rank',
+        'jack'
+    },
 
     loc_vars = function(self, info_queue, card)
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)

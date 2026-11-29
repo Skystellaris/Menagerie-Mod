@@ -9,6 +9,11 @@ SMODS.Joker {
             xmult = 3
         }
     },
+    attributes = {
+        'xmult',
+        'hands',
+        'destroying_card'
+    },
     blueprint_compat = true,
 
     loc_vars = function(self, info_queue, card)

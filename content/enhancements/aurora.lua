@@ -1,6 +1,10 @@
 SMODS.Enhancement {
     key = 'aurora',
     pos = { x = 1, y = 0 },
+    attributes = {
+        'xmult',
+        'enhancement'
+    },
 
     calculate = function(self, card, context)
         if context.main_scoring and (context.cardarea == G.play or context.cardarea == G.hand and next(SMODS.find_card('j_mngy_stargazing'))) then

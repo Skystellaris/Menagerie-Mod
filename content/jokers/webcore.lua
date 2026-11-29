@@ -9,6 +9,10 @@ SMODS.Joker {
             xmult = 0.4,
         }
     },
+    attributes = {
+        'xmult',
+        'hand_type'
+    },
 
     loc_vars = function(self, info_queue, card)
         local xmult = G.GAME.mngy_hands_last_ante and  1 + (SMODS.table_size(G.GAME.mngy_hands_last_ante) * card.ability.extra.xmult) or 1

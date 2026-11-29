@@ -14,6 +14,11 @@ SMODS.Joker {
             stop = false
         }
     },
+    attributes = {
+        'xmult',
+        'scaling',
+        'hand_type'
+    },
 
     loc_vars = function(self, info_queue, card)
         local nodes = {}

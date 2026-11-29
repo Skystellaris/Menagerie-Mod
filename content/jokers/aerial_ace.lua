@@ -10,6 +10,12 @@ SMODS.Joker {
             dollars = 1
         }
     },
+    attributes = {
+        'retrigger',
+        'economy',
+        'ace',
+        'rank'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.dollars } }

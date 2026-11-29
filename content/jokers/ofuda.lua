@@ -9,6 +9,9 @@ SMODS.Joker {
             banned_boss = nil
         }
     },
+    attributes = {
+        'boss_blind',
+    },
 
     loc_vars = function(self, info_queue, card)
         local boss_name = card.ability.extra.banned_boss and localize { set = 'Blind', key = card.ability.extra.banned_boss, type = 'name_text'} or localize('k_none')

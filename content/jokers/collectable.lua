@@ -12,6 +12,11 @@ SMODS.Joker {
             perma_hands = {}
         }
     },
+    attributes = {
+        'edition',
+        'mult',
+        'hand_type'
+    },
 
     loc_vars = function(self, info_queue, card)
         local mult = SMODS.table_size(card.ability.extra.hands) * card.ability.extra.hand_mult

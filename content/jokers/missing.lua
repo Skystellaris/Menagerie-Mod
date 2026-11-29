@@ -5,8 +5,11 @@ SMODS.Joker {
     rarity = 2,
     cost = 5,
     blueprint_compat = false,
-    mngy_empty = true,
     config = {
         card_limit = 1
+    },
+    attributes = {
+        'joker_slot',
+        'mngy_empty_slot'
     },
 }

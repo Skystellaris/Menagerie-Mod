@@ -7,6 +7,10 @@ SMODS.Enhancement {
             gain = 0.05
         },
     },
+    attributes = {
+        'xmult',
+        'suit'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.gain, card.ability.extra.xmult, } }

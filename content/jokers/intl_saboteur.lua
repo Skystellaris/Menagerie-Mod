@@ -10,6 +10,9 @@ SMODS.Joker {
             percent = 25
         }
     },
+    attributes = {
+        'xblindsize',
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.percent } }

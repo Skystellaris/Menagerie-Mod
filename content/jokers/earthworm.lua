@@ -9,6 +9,9 @@ SMODS.Joker {
             xchips = 1.25,
         }
     },
+    attributes = {
+        'xchips',
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xchips } }

@@ -5,6 +5,10 @@ SMODS.Joker {
     rarity = 2,
     cost = 7,
     blueprint_compat = false,
+    attributes = {
+        'hand_type',
+        'hands'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { localize('Straight', 'poker_hands'), localize('Flush', 'poker_hands'), localize('Straight Flush', 'poker_hands') } }

@@ -9,6 +9,10 @@ SMODS.Joker {
             repetitions = 1,
         }
     },
+    attributes = {
+        'retrigger',
+        'editions'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.e_holo

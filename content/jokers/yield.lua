@@ -5,4 +5,9 @@ SMODS.Joker {
     pixel_size = { w = 99, h = 98 },
     rarity = 1,
     cost = 5,
+    attributes = {
+        'discard',
+        'hands',
+        'hand_size',
+    },
 }

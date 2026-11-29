@@ -9,6 +9,10 @@ SMODS.Joker {
             xmult = 0.1
         }
     },
+    attributes = {
+        'sell_value',
+        'xmult'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xmult, 1 + (card.ability.extra.xmult * card.sell_cost) } }

@@ -4,6 +4,10 @@ SMODS.Joker {
     pos = { x = 1, y = 0 },
     rarity = 2,
     cost = 7,
+    attributes = {
+        'edition',
+        'passive'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.e_foil

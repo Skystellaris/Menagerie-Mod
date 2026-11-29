@@ -3,6 +3,10 @@ SMODS.Joker {
     atlas = 'placeholders',
     pos = { x = 2, y = 0 },
     rarity = 3,
+    attributes = {
+        'reroll',
+        'destroy_card'
+    },
 
     calculate = function(self, card, context)
         if context.reroll_shop and #G.playing_cards > 0 then

@@ -13,6 +13,11 @@ SMODS.Joker {
             hand = 'Pair'
         }
     },
+    attributes = {
+        'food',
+        'hand_level',
+        'hand_type',
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { localize(card.ability.extra.hand, 'poker_hands'), card.ability.extra.levels, card.ability.extra.rounds } }

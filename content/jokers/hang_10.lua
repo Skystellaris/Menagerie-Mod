@@ -11,6 +11,12 @@ SMODS.Joker {
             gain = 1
         }
     },
+    attributes = {
+        'generation',
+        'tarot',
+        'rank',
+        'ten'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue + 1] = G.P_CENTERS.c_hanged_man

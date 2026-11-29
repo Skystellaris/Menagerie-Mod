@@ -15,6 +15,9 @@ SMODS.Joker {
             }
         }
     },
+    attributes = {
+        'seals',
+    },
 
     calculate = function(self, card, context)
         if context.individual and context.cardarea == G.play and context.other_card.seal and not context.other_card.mngy_pog_marked then

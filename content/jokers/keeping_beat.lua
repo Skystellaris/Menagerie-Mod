@@ -35,6 +35,14 @@ SMODS.Joker {
             }
         }
     },
+    attributes = {
+        'rank',
+        'ace',
+        'two',
+        'three',
+        'four',
+        'scaling'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.gain, card.ability.extra.xmult } }

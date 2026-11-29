@@ -11,6 +11,13 @@ SMODS.Joker {
             odds = 600
         }
     },
+    attributes = {
+        'food',
+        'position',
+        'edition',
+        'destroy_card',
+        'jokers'
+    },
 
     loc_vars = function(self, info_queue, card)
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)
@@ -20,7 +27,7 @@ SMODS.Joker {
     calculate = function(self, card, context)
         if context.before then
             local adjacent_jokers = Menagerie.get_adjacent(card, function(_c) return not _c.edition end)
-            
+
             if next(adjacent_jokers) then
                 local joker_to_affect = pseudorandom_element(adjacent_jokers)
 
@@ -57,7 +64,6 @@ SMODS.Joker {
         if context.end_of_round and context.game_over == false and context.main_eval and not context.blueprint then
             if SMODS.pseudorandom_probability(card, 'mngy_lemnia', card.ability.extra.prob, card.ability.extra.odds) then
                 SMODS.destroy_cards(card, { pinch_anim = true })
-                G.GAME.pool_flags.mngy_concord_extinct = true
                 return {
                     message = localize('k_extinct_ex')
                 }

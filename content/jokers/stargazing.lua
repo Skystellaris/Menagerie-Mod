@@ -4,6 +4,10 @@ SMODS.Joker {
     pos = { x = 1, y = 0},
     rarity = 2,
     cost = 6,
+    attributes = {
+        'enhancement',
+        'passive'
+    },
     blueprint_compat = false,
 
     loc_vars = function(self, info_queue, card)

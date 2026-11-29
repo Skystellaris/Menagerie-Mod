@@ -12,6 +12,12 @@ SMODS.Joker {
             bosses_beat = 0
         }
     },
+    attributes = {
+        'tag',
+        'generation',
+        'economy',
+        'joker',
+    },
 
     loc_vars = function(self, info_queue, card)
         if card.area and card.area.config.collection then

@@ -10,6 +10,12 @@ SMODS.Joker {
             odds = 6
         }
     },
+    attributes = {
+        'chance',
+        'destroy_card',
+        'generation',
+        'tarot'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.c_death

@@ -10,6 +10,13 @@ SMODS.Joker {
             levels = 2,
         }
     },
+    attributes = {
+        'generation',
+        'destroy_card',
+        'hand_level',
+        'enhancement',
+        'seal'
+    },
 
     calculate = function(self, card, context)
         if context.setting_blind then

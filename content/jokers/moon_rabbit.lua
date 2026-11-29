@@ -4,6 +4,11 @@ SMODS.Joker {
     pos = { x = 4, y = 0 },
     rarity = 3,
     cost = 8,
+    attributes = {
+        'generation',
+        'tarot',
+        'joker'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.c_moon

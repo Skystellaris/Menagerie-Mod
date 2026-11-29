@@ -25,6 +25,10 @@ SMODS.Joker {
             repetitions = 1
         }
     },
+    attributes = {
+        'retrigger',
+        'rank'
+    },
 
     loc_vars = function(self, info_queue, card)
         return {

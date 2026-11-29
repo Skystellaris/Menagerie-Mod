@@ -1,5 +1,3 @@
-SMODS.Joker:take_ownership('reserved_parking', { mngy_empty = true }, true)
-
 SMODS.Joker:take_ownership('brainstorm', {
         calculate = function(self, card, context)
             if context.modify_final_cashout and card.ability.mngy_inspired then

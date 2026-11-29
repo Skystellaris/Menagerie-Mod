@@ -4,6 +4,9 @@ SMODS.Joker {
     pos = { x = 4, y = 1 },
     rarity = 2,
     cost = 6,
+    attributes = {
+        'passive'
+    },
 
     calculate = function(self, card, context)
         if context.end_of_round and context.main_eval and not context.blueprint then

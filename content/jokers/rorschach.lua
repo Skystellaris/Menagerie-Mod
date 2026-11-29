@@ -5,4 +5,9 @@ SMODS.Joker {
     rarity = 1,
     blueprint_compat = false,
     cost = 4,
+    attributes = {
+        'passive',
+        'suit',
+        'spades'
+    },
 }

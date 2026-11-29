@@ -12,6 +12,12 @@ SMODS.Joker {
             hand = 'Two Pair'
         }
     },
+    attributes = {
+        'food',
+        'hand_level',
+        'destroy_card',
+        'generation'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.j_mngy_half_pop_l

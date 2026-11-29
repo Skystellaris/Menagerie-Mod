@@ -12,6 +12,13 @@ SMODS.Joker {
             rarity = 'Common'
         }
     },
+    attributes = {
+        'generation',
+        'jokers',
+        'rarity',
+        'on_sell',
+        'ranks'
+    },
 
     loc_vars = function(self, info_queue, card)
         local nodes = {}

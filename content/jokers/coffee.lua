@@ -10,6 +10,11 @@ SMODS.Joker {
             retriggers = 5
         }
     },
+    attributes = {
+        'food',
+        'retrigger',
+        'destroy_card'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.retriggers } }

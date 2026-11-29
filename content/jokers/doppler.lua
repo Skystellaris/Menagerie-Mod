@@ -11,6 +11,9 @@ SMODS.Joker {
             dormant_xmult = 1
         }
     },
+    attributes = {
+        'xmult',
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.scoring_state and card.ability.extra.scoring_xmult or card.ability.extra.dormant_xmult, card.ability.extra.scoring_state and card.ability.extra.dormant_xmult or card.ability.extra.scoring_xmult } }

@@ -12,6 +12,12 @@ SMODS.Joker {
             money = 5
         }
     },
+    attributes = {
+        'hands',
+        'chips',
+        'mult',
+        'economy'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.chips, card.ability.extra.mult,  card.ability.extra.money } }

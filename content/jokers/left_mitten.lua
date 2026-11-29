@@ -10,6 +10,11 @@ SMODS.Joker {
             mult = 0
         }
     },
+    attributes = {
+        'mult',
+        'scaling',
+        'perma_bonus'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.gain, card.ability.extra.mult } }

@@ -17,6 +17,11 @@ SMODS.Joker {
             luck = 0,
         }
     },
+    attributes = {
+        'mod_chance',
+        'passive',
+        'enhancement'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.m_lucky

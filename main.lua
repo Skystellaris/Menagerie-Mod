@@ -7,6 +7,8 @@ for _, v in pairs(NFS.getDirectoryItems(path)) do
     assert(SMODS.load_file('src/' .. v))()
 end
 
+assert(SMODS.load_file('content/attributes.lua'))()
+
 local enabled_jokers = {
 	-- Commons
 	'jollibee',
