@@ -193,6 +193,7 @@ local enabled_consumables = {
 
 	-- Spectrals
 	'spectrometer',
+	'possession',
 	'reincarnation',
 	'dowsing_rod',
 }

@@ -298,6 +298,14 @@ return {
 					'{C:attention}#1#{} selected card'
 				}
 			},
+
+			c_mngy_possession = {
+				name = 'Possession',
+				text = {
+					'Add {C:dark_edition}Negative{} to',
+					'a random {C:attention}Consumable'
+				}
+			}
 		},
 
 		Joker = {
