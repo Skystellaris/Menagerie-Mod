@@ -34,7 +34,7 @@ function Menagerie.ofuda_menu(card)
                             selected_colour = lighten(G.C.BLACK, 0.1)
                         }
                     }},
-                    {n = G.UIT.R, config = {id = "overlay_menu_back_button", align = "cm", minw = 2.5, padding = 0.1, r = 0.1, hover = true, colour = G.C.RED, button = "exit_overlay_menu_mngy_ofuda", shadow = true, focus_args = { nav = "wide", button = "b" }}, nodes = {
+                    {n = G.UIT.R, config = {id = "overlay_menu_back_button", ref_table = card, align = "cm", minw = 2.5, padding = 0.1, r = 0.1, hover = true, colour = G.C.RED, button = "exit_overlay_menu_mngy_ofuda", func = "mngy_can_ban_blind", shadow = true, focus_args = { nav = "wide", button = "b" }}, nodes = {
                         {n = G.UIT.R, config = { align = "cm", padding = 0, no_fill = true }, nodes = {
                             {n = G.UIT.T, config = {text = localize("b_mngy_ban_it"), scale = 0.65, colour = G.C.UI.TEXT_LIGHT, shadow = true}},
                         }},
@@ -57,4 +57,14 @@ G.FUNCS.exit_overlay_menu_mngy_ofuda = function()
             G.FUNCS.reroll_boss()
         end
     end
+end
+
+G.FUNCS.mngy_can_ban_blind = function(e)
+  if e.config.ref_table.ability.extra.banned_boss and e.config.ref_table.ability.extra.banned_boss ~= '' then
+      e.config.colour = G.C.RED
+      e.config.button = 'exit_overlay_menu_mngy_ofuda'
+  else
+    e.config.colour = G.C.UI.BACKGROUND_INACTIVE
+    e.config.button = nil
+  end
 end
