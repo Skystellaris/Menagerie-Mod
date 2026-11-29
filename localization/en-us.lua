@@ -1196,7 +1196,15 @@ return {
 
 			j_mngy_pot_of_gold = {
 				name = 'Pot of Gold',
-				text = {}
+				text = {
+					{'Playing a card with a {C:attention}Seal{}',
+					'cycles it through the colors',
+					'of the rainbow',
+					'{C:inactive,s:0.8}(Red > Orange > Gold > Green >', '{C:inactive,s:0.8} Blue > Purple > Red)'},
+					{'Adds a {C:attention}Gold Seal{} to a',
+					'random held card on',
+					'the {C:attention}final hand{} of round'}
+				}
 			},
 
 			j_mngy_shining_star = {

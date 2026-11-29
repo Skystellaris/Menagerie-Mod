@@ -109,7 +109,7 @@ local enabled_jokers = {
 	'webcore',
 	'ringleader',
 	'back_to_the_past',
-	-- 'pot_of_gold',
+	'pot_of_gold',
 	'emergency_evac',
 	-- 'shining_star',
 	'egg_registry',
