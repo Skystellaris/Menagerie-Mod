@@ -3,30 +3,40 @@ SMODS.Enhancement {
     pos = { x = 1, y = 0 },
     config = {
         extra = {
-            xmult = 0.2
+            xmult = 1,
+            gain = 0.05
         },
     },
 
     loc_vars = function(self, info_queue, card)
-        local highlighted = G.hand and #G.hand.highlighted or 1
-        local num, denom = SMODS.get_probability_vars(card, 1, highlighted)
-        return { vars = { card.ability.extra.xmult, num, denom } }
+        return { vars = { card.ability.extra.gain, card.ability.extra.xmult, } }
     end,
 
     calculate = function(self, card, context)
+
         if context.main_scoring and context.cardarea == G.play then
-            if not SMODS.pseudorandom_probability(card, 'mngy_confetti', 1, #context.full_hand) then
-                return {
-                    xmult = 1 + (card.ability.extra.xmult * #G.hand.cards)
-                }
-            else
-                return {
-                    message = localize('k_nope_ex'),
-                    colour = G.C.SECONDARY_SET.Tarot,
-                    sound = 'tarot2',
-                    pitch = 0.76,
-                }
+            local valid_suits = {}
+            for _, v in pairs(SMODS.Suits) do
+                if SMODS.add_to_pool(v, {suit = v.key}) and v.key ~= card.base.suit then
+                    table.insert(valid_suits, v.key)
+                end
             end
+
+            local chosen_suit = pseudorandom_element(valid_suits, 'mngy_confetti')
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    SMODS.change_base(card, chosen_suit)
+                    return true;
+                end
+            }))
+            SMODS.scale_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = "xmult",
+                scalar_value = "gain"
+            })
+            return {
+                xmult = card.ability.extra.xmult
+            }
         end
     end,
 }

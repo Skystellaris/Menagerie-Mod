@@ -225,11 +225,10 @@ return {
 			m_mngy_confetti = {
 				name = 'Confetti Card',
 				text = {
-					'Gives {X:red,C:white}X#1#{} per card',
-					'held in hand when scored.',
-					'{C:green}#2# in #3#{} chance to not give {C:mult}Xmult{}',
-					'where {C:green}denominator{} is equal to',
-					'amount of played cards'
+					'When scored, changes to a',
+					'random {C:attention)Suit{}.',
+					'Gives {X:red,C:white}X#1#{} per change',
+					'{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive} Mult)',
 				}
 			}
 		},
