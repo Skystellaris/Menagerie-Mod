@@ -1285,7 +1285,10 @@ return {
 
 			j_mngy_acedo = {
 				name = 'Acedo',
-				text = {},
+				text = {
+					'All owned {C:attention}Aces{}',
+					'are scored'
+				},
                 unlock={
                     "{E:1,s:1.3}?????",
                 },

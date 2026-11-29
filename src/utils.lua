@@ -3,6 +3,7 @@ Menagerie.mod.optional_features = function()
         retrigger_joker = true,
         quantum_enhancements = true,
         object_weights = true,
+        cardareas = { deck = true }
     }
 end
 

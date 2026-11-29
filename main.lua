@@ -122,7 +122,7 @@ local enabled_jokers = {
 
 	-- Legendaries
 	-- 'armstrong',
-	-- 'acedo',
+	'acedo',
 	-- 'sommers',
 	'foole',
 	'stanczyk',
