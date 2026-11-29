@@ -15,7 +15,7 @@ SMODS.Joker {
 
     loc_vars = function(self, info_queue, card)
         local boss_name = localize('k_none')
-        if card.ability.extra.banned_boss then
+        if card.ability.extra.banned_boss and card.ability.extra.banned_boss ~= '' then
             info_queue[#info_queue+1] = G.P_BLINDS[card.ability.extra.banned_boss]
             boss_name = localize { set = 'Blind', key = card.ability.extra.banned_boss, type = 'name_text'}
         end
