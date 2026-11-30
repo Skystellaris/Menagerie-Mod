@@ -1434,12 +1434,19 @@ return {
 
 			v_mngy_sketchy_contract = {
 				name = 'Sketchy Contract',
-				text = {}
+				text = {
+					'{C:attention}+#1#{} Joker slot',
+					'for the next {C:attention}#2#{} Rounds'
+				}
 			},
 
 			v_mngy_devils_deal = {
 				name = 'Devil\'s Deal',
-				text = {}
+				text = {
+					'{C:red}-#1#{} Joker Slot',
+					'{C:attention}+#1# {C:blue}Hand{}, {C:attention}Hand Size{},',
+					'and {C:attention}Consumable Slot{}'
+				}
 			},
 
 			v_mngy_shortcut = {

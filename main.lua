@@ -225,8 +225,8 @@ local enabled_vouchers = {
 	'freebie',
 	'giveaway',
 
-	-- 'sketchy_contract',
-	-- 'devils_deal',
+	'sketchy_contract',
+	'devils_deal',
 
 	-- 'shortcut',
 	-- 'cut_corners',
