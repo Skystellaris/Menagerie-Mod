@@ -2,6 +2,7 @@ SMODS.Voucher {
     key = 'world_record',
     atlas = 'placeholders',
     pos = { x = 1, y = 3 },
+    requires = { 'v_mngy_speedrun' },
     config = {
         extra = {
             joker_slots = 2

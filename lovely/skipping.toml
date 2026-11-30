@@ -1,0 +1,71 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+pattern = "SMODS.calculate_context({skip_blind = true, skipped_blind = G.GAME.round_resets.blind_choices[skipped], skip_to = G.GAME.round_resets.blind_choices[skip_to]})"
+position = "at"
+match_indent = true
+payload = '''
+SMODS.calculate_context({skip_blind = true, skipped_blind = G.GAME.round_resets.blind_choices[skipped], skip_to = G.GAME.round_resets.blind_choices[skip_to], mngy_skip_tag = _tag.config.ref_table, mngy_skipped_round = skipped})
+'''
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+pattern = '''
+for i = 1, #G.GAME.tags do
+  G.GAME.tags[i]:apply_to_run({type = 'immediate'})
+end
+for i = 1, #G.GAME.tags do
+  if G.GAME.tags[i]:apply_to_run({type = 'new_blind_choice'}) then break end
+end
+'''
+position = 'at'
+payload = '''
+if not G.GAME.mngy_suppress_skip_trigger then
+    for i = 1, #G.GAME.tags do
+    G.GAME.tags[i]:apply_to_run({type = 'immediate'})
+    end
+    for i = 1, #G.GAME.tags do
+    if G.GAME.tags[i]:apply_to_run({type = 'new_blind_choice'}) then break end
+    end
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = 'functions/button_callbacks.lua'
+pattern = '''
+local _tag = e.UIBox:get_UIE_by_ID('tag_container')
+'''
+position = 'at'
+payload = '''
+local _tag
+if e.UIBox then
+    _tag = e.UIBox:get_UIE_by_ID('tag_container')
+end
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = 'functions/button_callbacks.lua'
+pattern = '''
+G.GAME.round_resets.blind = e.config.ref_table
+'''
+position = 'after'
+payload = '''
+if G.GAME.mngy_forced_blind_key then
+    G.GAME.round_resets.blind = G.P_BLINDS[G.GAME.mngy_forced_blind_key]
+    G.GAME.mngy_forced_blind_key = nil
+end
+'''
+match_indent = true
+times = 1

@@ -153,7 +153,6 @@ local enabled_decks = {
 	'splatterpaint',
 	'clown_car',
 	'perfection',
-	-- 'hopscotch',
 	'mechanical',
 	'sunken',
 	'hollow',
@@ -228,8 +227,8 @@ local enabled_vouchers = {
 	'sketchy_contract',
 	'devils_deal',
 
-	-- 'shortcut',
-	-- 'cut_corners',
+	'shortcut',
+	'cut_corners',
 
 	'tech_upgrade',
 	'overcharge',
