@@ -5,18 +5,6 @@ SMODS.Back {
     include_shields = true,
 
     apply = function(self, back)
-        local janky_weighted_modifications = {
-            'enh',
-            'enh',
-            'enh',
-            'enh',
-            'enh',
-            'edi',
-            'edi',
-            'edi',
-            'seal',
-            'seal',
-        }
         G.E_MANAGER:add_event(Event({
             func = function()
                 local chosen_cards = {}
@@ -40,17 +28,16 @@ SMODS.Back {
                 end
 
                 for i, v in ipairs(chosen_cards) do
-                    local chosen_mod = pseudorandom_element(janky_weighted_modifications, 'mod_choice'..i)
+                    local chosen_mod = Menagerie.get_random_card_modifier(v, true)
 
-                    if chosen_mod == 'enh' then
-                        local enh = SMODS.poll_enhancement({key = 'padded_enh_'..i, guaranteed = true})
-                        v:set_ability(enh)
-                    elseif chosen_mod == 'edi' then
-                        local edi = SMODS.poll_edition({key = 'padded_edi_'..i, guaranteed = true, no_negative = true})
-                        v:set_edition(edi, true, true)
-                    elseif chosen_mod == 'seal' then
-                        local seal = SMODS.poll_seal({key = 'padded_seal_'..i, guaranteed = true})
-                        v:set_seal(seal, true, true)
+                    if chosen_mod then
+                        if G.P_SEALS[chosen_mod] then
+                            v:set_seal(chosen_mod, true, true)
+                        elseif G.P_CENTERS[chosen_mod].set == 'Edition' then
+                            v:set_edition(chosen_mod, true, true)
+                        elseif G.P_CENTERS[chosen_mod].set == 'Enhanced' then
+                            v:set_ability(G.P_CENTERS[chosen_mod])
+                        end
                     end
                 end
                 return true;

@@ -234,3 +234,11 @@ function Menagerie.are_cards_colliding(card1_T, card2_T)
            card1_T.y < card2_T.y + card2_T.h and
            card2_T.y < card1_T.y + card1_T.h
 end
+
+function Menagerie.get_random_card_modifier(card, can_replace)
+    local key
+    if can_replace or not card.edition and card.ability.set ~= 'Enhanced' and not card.seal then
+        key = SMODS.poll_object({types = {(can_replace or not card.edition) and 'Edition', (can_replace or card.ability.set) ~= 'Enhanced' and 'Enhanced', (can_replace or not card.seal) and 'Seal'}, guaranteed = true})
+    end
+    return key
+end
