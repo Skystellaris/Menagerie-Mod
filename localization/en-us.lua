@@ -1443,9 +1443,9 @@ return {
 			v_mngy_devils_deal = {
 				name = 'Devil\'s Deal',
 				text = {
-					'{C:red}-#1#{} Joker Slot',
+					'{C:red}-#1#{} Joker slot',
 					'{C:attention}+#1# {C:blue}Hand{}, {C:attention}Hand Size{},',
-					'and {C:attention}Consumable Slot{}'
+					'and {C:attention}Consumable slot{}'
 				}
 			},
 
@@ -1479,12 +1479,18 @@ return {
 
 			v_mngy_speedrun = {
 				name = 'Speedrun',
-				text = {}
+				text = {
+					'{C:attention}+#1#{} Ante',
+					'Skipping gives {C:attention}2{} Tags'
+				}
 			},
 
 			v_mngy_world_record = {
 				name = 'World Record',
-				text = {}
+				text = {
+					'{C:attention}+#1#{} Joker slots until',
+					'a {C:attention}Finisher Blind{} is defeated'
+				}
 			},
 		},
 

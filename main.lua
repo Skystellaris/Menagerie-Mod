@@ -234,8 +234,8 @@ local enabled_vouchers = {
 	'tech_upgrade',
 	'overcharge',
 
-	-- 'speedrun',
-	-- 'world_record',
+	'speedrun',
+	'world_record',
 
 	-- 'rabbits_fool',
 	-- 'jackpot',
