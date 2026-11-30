@@ -1303,7 +1303,11 @@ return {
 			-- Legendary
 			j_mngy_armstrong = {
 				name = 'Armstrong',
-				text = {},
+				text = {
+					'{C:attention}+1{} Consumable slot',
+					'An extra {C:tarot}Arcana Pack{}',
+					'spawns in each {C:attention}Shop'
+				},
                 unlock={
                     "{E:1,s:1.3}?????",
                 },

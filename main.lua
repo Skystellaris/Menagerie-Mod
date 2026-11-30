@@ -121,7 +121,7 @@ local enabled_jokers = {
 	-- 'shooting_gallery',
 
 	-- Legendaries
-	-- 'armstrong',
+	'armstrong',
 	'acedo',
 	-- 'sommers',
 	'foole',
