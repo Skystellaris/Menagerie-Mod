@@ -219,8 +219,8 @@ local enabled_vouchers = {
 	'rations',
 	'feast',
 
-	-- 'exotic_attraction',
-	-- 'menagerie',
+	'exotic_attraction',
+	'menagerie',
 
 	-- 'freebie',
 	-- 'giveaway',

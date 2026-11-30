@@ -1396,6 +1396,22 @@ return {
 					'are {C:money}$#1#{} less'
 				}
 			},
+
+			v_mngy_exotic_attraction = {
+				name = 'Exotic Attraction',
+				text = {
+					'{C:common}Common{} Jokers are {C:attention}less{} likely',
+					'to appear in the {C:attention}Shop{}'
+				}
+			},
+
+			v_mngy_menagerie = {
+				name = 'Menagerie',
+				text = {
+					'{C:rare}Rare{} Jokers are {C:attention}more{} likely',
+					'to appear in the {C:attention}Shop{}'
+				}
+			},
 		},
 
 		Other = {
