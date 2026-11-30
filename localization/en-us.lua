@@ -1455,12 +1455,19 @@ return {
 
 			v_mngy_shortcut = {
 				name = 'Shortcut',
-				text = {}
+				text = {
+					'Skipping the first {C:attention}Blind',
+					'of an Ante opens the {C:attention}Shop'
+				}
 			},
 
 			v_mngy_cut_corners = {
 				name = 'Cut Corners',
-				text = {}
+				text = {
+					'Skipping the second {C:attention}Blind',
+					'of an Ante will still',
+					'{C:attention}set{} the blind'
+				}
 			},
 
 			v_mngy_tech_upgrade = {
