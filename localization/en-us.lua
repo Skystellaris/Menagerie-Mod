@@ -1461,12 +1461,20 @@ return {
 
 			v_mngy_tech_upgrade = {
 				name = 'Tech Upgrade',
-				text = {}
+				text = {
+					'Playing cards in {C:attention}Booster Packs{}',
+					'are guaranteed to have',
+					'at least {C:attention}1{} modifier'
+				}
 			},
 
 			v_mngy_overcharge = {
 				name = 'Overcharge',
-				text = {}
+				text = {
+					'Playing cards in {C:attention}Booster Packs{}',
+					'are guaranteed to have',
+					'at least {C:attention}2{} modifiers'
+				}
 			},
 
 			v_mngy_speedrun = {

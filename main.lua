@@ -231,8 +231,8 @@ local enabled_vouchers = {
 	-- 'shortcut',
 	-- 'cut_corners',
 
-	-- 'tech_upgrade',
-	-- 'overcharge',
+	'tech_upgrade',
+	'overcharge',
 
 	-- 'speedrun',
 	-- 'world_record',
