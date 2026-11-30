@@ -46,7 +46,7 @@ SMODS.Seal {
                         end
                     }))
                     return {
-                        message = localize('k_upgrade_ex'),
+                        message = localize('k_mngy_enhanced_ex'),
                         message_card = card_to_affect
                     }
                 end

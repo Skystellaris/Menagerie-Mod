@@ -222,8 +222,8 @@ local enabled_vouchers = {
 	'exotic_attraction',
 	'menagerie',
 
-	-- 'freebie',
-	-- 'giveaway',
+	'freebie',
+	'giveaway',
 
 	-- 'sketchy_contract',
 	-- 'devils_deal',

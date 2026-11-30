@@ -1412,6 +1412,65 @@ return {
 					'to appear in the {C:attention}Shop{}'
 				}
 			},
+
+			v_mngy_freebie = {
+				name = 'Freebie',
+				text = {
+					'After {C:attention}first hand{} is drawn,',
+					'draw {C:attention}1{} extra card of',
+					'a random {C:attention}Rank{}',
+					'already in hand',
+					'{C:inactive,s:0.8}(If possible)'
+				}
+			},
+
+			v_mngy_giveaway = {
+				name = 'Giveaway',
+				text = {
+					'Cards drawn by {C:attention}Freebie{}',
+					'gain a random {C:attention}modifier{}'
+				}
+			},
+
+			v_mngy_sketchy_contract = {
+				name = 'Sketchy Contract',
+				text = {}
+			},
+
+			v_mngy_devils_deal = {
+				name = 'Devil\'s Deal',
+				text = {}
+			},
+
+			v_mngy_shortcut = {
+				name = 'Shortcut',
+				text = {}
+			},
+
+			v_mngy_cut_corners = {
+				name = 'Cut Corners',
+				text = {}
+			},
+
+			v_mngy_tech_upgrade = {
+				name = 'Tech Upgrade',
+				text = {}
+			},
+
+			v_mngy_overcharge = {
+				name = 'Overcharge',
+				text = {}
+			},
+
+			v_mngy_speedrun = {
+				name = 'Speedrun',
+				text = {}
+			},
+
+			v_mngy_world_record = {
+				name = 'World Record',
+				text = {}
+			},
 		},
 
 		Other = {
@@ -1487,6 +1546,7 @@ return {
 			k_mngy_posted_ex = 'Posted!',
 			k_mngy_infected_ex = 'Infected!',
 			k_mngy_banned_ex = 'Banned!',
+			k_mngy_enhanced_ex = 'Enhanced!',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
