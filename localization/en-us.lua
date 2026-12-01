@@ -990,7 +990,20 @@ return {
 
 			j_mngy_post_it = {
 				name = 'Post-It Joker',
-				text = {}
+				text = {
+					'{C:attention}Use{} this Joker to',
+					'{C:attention}save{} a selected Consumable',
+					'created by a {C:attention}Booster{}'
+				}
+			},
+
+			j_mngy_post_it_stored = {
+				name = 'Post-It Joker',
+				text = {
+					'{C:attention}Use{} this Joker to',
+					'create its saved {C:attention}Consumable',
+					'{C:inactive}(Stored: #1#)'
+				}
 			},
 
 			j_mngy_bonus_tickets = {

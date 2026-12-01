@@ -80,7 +80,7 @@ local enabled_jokers = {
 	'ancestral',
 	'skipping_stone',
 	'balancing_act',
-	-- 'post_it',
+	'post_it',
 	'bonus_tickets',
 	'package_delivery',
 	'fashionista',
