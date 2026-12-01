@@ -3,7 +3,7 @@ SMODS.Joker {
     atlas = 'placeholders',
     pos = { x = 1, y = 0 },
     rarity = 2,
-    cost = 6,
+    cost = 7,
     config = {
         extra = {
             stored_consumable = nil,
