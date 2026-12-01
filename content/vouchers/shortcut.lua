@@ -40,6 +40,9 @@ SMODS.Voucher {
                             G.GAME.shop_d6ed = nil
                             G.STATE_COMPLETE = false
                             G.GAME.mngy_suppress_skip_trigger = nil
+                            for i = 1, #G.GAME.tags do
+                            G.GAME.tags[i]:apply_to_run({type = 'immediate'})
+                            end
                             save_run()
                             return true;
                         end
