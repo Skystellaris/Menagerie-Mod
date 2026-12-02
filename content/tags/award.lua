@@ -4,10 +4,6 @@ SMODS.Tag {
     atlas = 'tag_placeholder',
     pos = { x = 0, y = 0 },
 
-    loc_vars = function(self, info_queue, tag)
-        info_queue[#info_queue + 1] = {set = 'Other', key = 'mngy_empty'}
-    end,
-
     apply = function(self, tag, context)
         if context.type == 'immediate' then
             local lock = tag.ID

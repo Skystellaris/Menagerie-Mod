@@ -1560,7 +1560,10 @@ return {
 
 			tag_mngy_think = {
 				name = 'Think Tag',
-				text = {}
+				text = {
+					'Shop has an {C:attention}Inspiration{}',
+					'or a {C:perishable}Perishable {C:attention}Brainstorm'
+				}
 			},
 
 			tag_mngy_overpacked = {

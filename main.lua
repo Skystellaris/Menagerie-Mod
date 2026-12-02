@@ -251,7 +251,7 @@ local enabled_tags = {
 	'hollow',
 	-- 'sandstone',
 	'award',
-	-- 'think',
+	'think',
 	-- 'overpacked',
 	-- 'duo',
 }
