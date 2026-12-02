@@ -364,3 +364,18 @@ function Card:set_cost_value()
         self.cost = math.max(self.cost - self.mngy_feast, 0)
     end
 end
+
+local get_card_areas_ref = SMODS.get_card_areas
+function SMODS.get_card_areas(_type, _context)
+    local t = get_card_areas_ref(_type, _context)
+    if _type == 'playing_cards' and G.GAME.blind and G.GAME.blind.name == 'bl_mngy_stasis' and not G.GAME.blind.disabled then
+        local new_t = {}
+        for i = 1, #t do
+            if t[i] ~= G.hand then
+                new_t[#new_t+1] = t[i]
+            end
+        end
+        return new_t
+    end
+    return t
+end

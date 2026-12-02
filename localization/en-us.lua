@@ -1580,6 +1580,72 @@ return {
 			},
 		},
 
+		Blind = {
+			bl_mngy_ocelot = {
+				name = 'The Ocelot',
+				text = {
+					'Discards a random card',
+					'from the Deck for',
+					'every card played'
+				}
+			},
+
+			bl_mngy_thread = {
+				name = 'The Thread',
+				text = {
+					
+				}
+			},
+
+			bl_mngy_sol = {
+				name = 'The Sol',
+				text = {
+					'Played cards',
+					'lose enhancements'
+				}
+			},
+
+			bl_mngy_luna = {
+				name = 'The Luna',
+				text = {
+					'Discarded cards',
+					'lose enhancements'
+				}
+			},
+
+			bl_mngy_pilum = {
+				name = 'The Pilum',
+				text = {
+					'All Shield cards',
+					'are debuffed'
+				}
+			},
+
+			bl_mngy_stasis = {
+				name = 'The Stasis',
+				text = {
+					'Held in Hand effects',
+					'do not trigger'
+				}
+			},
+
+			bl_mngy_ship = {
+				name = 'The Ship',
+				text = {
+					'Cards cannot be',
+					'retriggered'
+				}
+			},
+
+			bl_mngy_iridescent_menagerie = {
+				name = 'Iridescent Menagerie',
+				text = {
+					'Must play at least',
+					'three unique suits'
+				}
+			},
+		},
+
 		Other = {
 			mngy_empty = {
 				name = 'Empty Slot',

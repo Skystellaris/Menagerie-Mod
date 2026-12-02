@@ -260,5 +260,20 @@ for i = 1, #enabled_tags do
     assert(SMODS.load_file('content/tags/' .. enabled_tags[i] .. '.lua'))()
 end
 
+local enabled_blinds = {
+	-- 'ocelot',
+	-- 'thread',
+	-- 'sol',
+	-- 'luna',
+	-- 'pilum',
+	'stasis',
+	-- 'ship',
+	-- 'iridescent_menagerie',
+}
+
+for i = 1, #enabled_blinds do
+    assert(SMODS.load_file('content/blinds/' .. enabled_blinds[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion
