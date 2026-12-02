@@ -1552,7 +1552,10 @@ return {
 
 			tag_mngy_award = {
 				name = 'Award Tag',
-				text = {}
+				text = {
+					'Gives a random {C:attention}Joker',
+					'a random {C:dark_edition}Edition'
+				}
 			},
 
 			tag_mngy_think = {

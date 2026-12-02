@@ -250,7 +250,7 @@ local enabled_tags = {
 	-- 'wild',
 	'hollow',
 	-- 'sandstone',
-	-- 'award',
+	'award',
 	-- 'think',
 	-- 'overpacked',
 	-- 'duo',
