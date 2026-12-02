@@ -1534,7 +1534,10 @@ return {
 
 			tag_mngy_wild = {
 				name = 'Wild Tag',
-				text = {}
+				text = {
+					'The {C:attention}first {C:red}Discard',
+					'of a round becomes {C:attention}Wild'
+				}
 			},
 
 			tag_mngy_hollow = {

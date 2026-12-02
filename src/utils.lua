@@ -163,6 +163,12 @@ Menagerie.mod.calculate = function(self, context)
             }
         }
     end
+
+    if context.pre_discard then
+        for i = 1, #G.GAME.tags do
+            G.GAME.tags[i]:apply_to_run({ type = 'mngy_pre_discard', cards = context.full_hand })
+        end
+    end
 end
 
 Menagerie.mod.menu_cards = function()
