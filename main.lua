@@ -265,7 +265,7 @@ local enabled_blinds = {
 	-- 'thread',
 	-- 'sol',
 	-- 'luna',
-	-- 'pilum',
+	'pilum',
 	'stasis',
 	'ship',
 	-- 'iridescent_menagerie',
