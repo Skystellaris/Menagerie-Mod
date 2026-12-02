@@ -244,5 +244,21 @@ for i = 1, #enabled_vouchers do
     assert(SMODS.load_file('content/vouchers/' .. enabled_vouchers[i] .. '.lua'))()
 end
 
+local enabled_tags = {
+	-- 'chameleon',
+	-- 'shrink',
+	-- 'wild',
+	'hollow',
+	-- 'sandstone',
+	-- 'award',
+	-- 'think',
+	-- 'overpacked',
+	-- 'duo',
+}
+
+for i = 1, #enabled_tags do
+    assert(SMODS.load_file('content/tags/' .. enabled_tags[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion

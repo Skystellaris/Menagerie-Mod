@@ -1518,6 +1518,31 @@ return {
 			},
 		},
 
+		Tag = {
+			tag_mngy_chameleon = {
+				name = 'Chameleon Tag',
+				text = {}
+			},
+
+			tag_mngy_shrink = {
+				name = 'Shrink Tag',
+				text = {}
+			},
+
+			tag_mngy_wild = {
+				name = 'Wild Tag',
+				text = {}
+			},
+
+			tag_mngy_hollow = {
+				name = 'Hollow Tag',
+				text = {
+					'Create a {C:attention}Joker with',
+					'the {C:attention}Empty Slot{} attribute'
+				}
+			},
+		},
+
 		Other = {
 			mngy_empty = {
 				name = 'Empty Slot',

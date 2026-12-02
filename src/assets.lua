@@ -149,11 +149,29 @@ SMODS.Atlas {
 	py = 18
 }
 
+-- Placeholders
+
 SMODS.Atlas {
 	key = 'placeholders',
 	path = 'placeholders.png',
 	px = 71,
 	py = 95
+}
+
+SMODS.Atlas {
+	key = 'tag_placeholder',
+	path = 'tag_placeholder.png',
+	px = 34,
+	py = 34
+}
+
+SMODS.Atlas {
+    key = 'blind_placeholder',
+    path = "blind_placeholder.png",
+    atlas_table = 'ANIMATION_ATLAS',
+    frames = 21,
+    px = 34,
+    py = 34
 }
 
 --#endregion
