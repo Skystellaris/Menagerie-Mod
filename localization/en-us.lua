@@ -1526,7 +1526,10 @@ return {
 
 			tag_mngy_shrink = {
 				name = 'Shrink Tag',
-				text = {}
+				text = {
+					'{C:attention}Halves{} the {C:purple}Blind Size',
+					'of the next set {C:attention}Blind'
+				}
 			},
 
 			tag_mngy_wild = {
@@ -1540,6 +1543,31 @@ return {
 					'Create a {C:attention}Joker with',
 					'the {C:attention}Empty Slot{} attribute'
 				}
+			},
+
+			tag_mngy_sandstone = {
+				name = 'Sandstone Tag',
+				text = {}
+			},
+
+			tag_mngy_award = {
+				name = 'Award Tag',
+				text = {}
+			},
+
+			tag_mngy_think = {
+				name = 'Think Tag',
+				text = {}
+			},
+
+			tag_mngy_overpacked = {
+				name = 'Overpacked Tag',
+				text = {}
+			},
+
+			tag_mngy_duo = {
+				name = 'Duo Tag',
+				text = {}
 			},
 		},
 

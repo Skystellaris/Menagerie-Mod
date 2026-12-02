@@ -246,7 +246,7 @@ end
 
 local enabled_tags = {
 	-- 'chameleon',
-	-- 'shrink',
+	'shrink',
 	-- 'wild',
 	'hollow',
 	-- 'sandstone',
