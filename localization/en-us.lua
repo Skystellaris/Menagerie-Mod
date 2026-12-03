@@ -569,8 +569,9 @@ return {
             j_mngy_jeanie = {
                 name = 'Jeanie',
                 text = {
-                    'Every {C:attention}3{} hands,',
-                    'give {C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult,',
+                    'In the first {C:attention}3{} hands',
+					'of a round, give',
+                    '{C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult,',
                     'and {C:money}$#3#{} respectively'
                 }
             },
