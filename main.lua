@@ -202,7 +202,7 @@ local enabled_consumables = {
 
 	-- Planets
 	'falling_star',
-	-- 'sedna',
+	'sedna',
 	-- 'rogue_planet',
 	-- 'white_hole',
 }
