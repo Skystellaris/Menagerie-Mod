@@ -13,7 +13,7 @@ SMODS.Consumable {
         local lowest_level
         for k, v in pairs(G.GAME.hands) do
             if SMODS.is_poker_hand_visible(k) then
-                if not lowest_level or lowest_level < v.level then
+                if not lowest_level or lowest_level > v.level then
                     lowest_level = v.level
                 end
             end
