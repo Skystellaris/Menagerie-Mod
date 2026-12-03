@@ -1574,9 +1574,12 @@ return {
 				text = {}
 			},
 
-			tag_mngy_duo = {
-				name = 'Duo Tag',
-				text = {}
+			tag_mngy_double_bag = {
+				name = 'Double Bag Tag',
+				text = {
+					'Creates {C:attention}2',
+					'Booster Pack Tags'
+				}
 			},
 		},
 

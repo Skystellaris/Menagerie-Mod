@@ -256,7 +256,7 @@ local enabled_tags = {
 	'award',
 	'think',
 	-- 'overpacked',
-	-- 'double_bag',
+	'double_bag',
 	-- 'theme',
 }
 
