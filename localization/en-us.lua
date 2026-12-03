@@ -347,6 +347,17 @@ return {
                     "card in your hand",
                 },
             },
+
+			c_mngy_white_hole = {
+				name = 'White Hole',
+				text = {
+					'{C:red}Downgrade{} every {C:attention}poker hand',
+					'by {C:attention}1{} level and upgrade your',
+					'{C:attention}most played{} poker hand by',
+					'number of levels {C:attention}decreased',
+					'{C:inactive}(Currently: #1#)'
+				}
+			}
 		},
 
 		Joker = {

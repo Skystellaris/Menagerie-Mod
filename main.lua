@@ -199,12 +199,12 @@ local enabled_consumables = {
 	'ambrosia',
 	'reincarnation',
 	'dowsing_rod',
+	'white_hole',
 
 	-- Planets
 	'falling_star',
 	'sedna',
 	'rogue_planet',
-	-- 'white_hole',
 }
 
 for i = 1, #enabled_consumables do
