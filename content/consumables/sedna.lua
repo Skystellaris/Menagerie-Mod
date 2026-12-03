@@ -55,7 +55,7 @@ SMODS.Consumable {
                 _handname = k
             end
         end
-        SMODS.upgrade_poker_hands({ hands = {_handname}, level_up = lowest_level, from = card })
+        SMODS.upgrade_poker_hands({ hands = {_handname}, level_up = to_number(lowest_level), from = card })
     end,
 
     can_use = function(self, card)

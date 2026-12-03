@@ -328,6 +328,10 @@ to_big = to_big or function(num)
     return num
 end
 
+to_number = to_number or function(num)
+    return num
+end
+
 -- Classic init_game_object hook
 local igo = Game.init_game_object
 Game.init_game_object = function(self)
