@@ -255,7 +255,7 @@ local enabled_tags = {
 	'sandstone',
 	'award',
 	'think',
-	-- 'overpacked',
+	'overpacked',
 	'double_bag',
 	-- 'theme',
 }

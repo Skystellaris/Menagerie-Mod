@@ -1576,7 +1576,11 @@ return {
 
 			tag_mngy_overpacked = {
 				name = 'Overpacked Tag',
-				text = {}
+				text = {
+					'Next {C:attention}Ante{} will have',
+					'{C:attention}1{} additional Booster Pack',
+					'slot in the {C:attention}Shop'
+				}
 			},
 
 			tag_mngy_double_bag = {
