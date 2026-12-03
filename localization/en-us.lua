@@ -174,11 +174,11 @@ return {
 			b_mngy_mechanical = {
 				name = 'Mechanical Deck',
 				text = {
+					'Start run with a',
+					'{C:attention,T:tag_buffoon}Buffoon Tag{}.',
 					'{C:attention}+#1#{} Consumable Slots.',
 					'{C:attention}Jokers{} cannot appear',
-					'in the shop.',
-					'An extra {C:attention,T:p_buffoon_normal_1}Buffoon Pack{}',
-					'is guaranteed in the shop'
+					'in the shop',
 				}
 			},
 
