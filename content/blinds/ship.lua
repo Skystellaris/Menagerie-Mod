@@ -1,10 +1,12 @@
 SMODS.Blind {
     key = 'ship',
+    dollars = 5,
+    mult = 2,
     boss = {
         min = 4
     },
     atlas = 'blind_placeholder',
     pos = { x = 0,  y = 0 },
 
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('909090')
 }

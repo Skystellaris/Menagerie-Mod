@@ -1,5 +1,7 @@
 SMODS.Blind {
     key = 'stasis',
+    dollars = 5,
+    mult = 2,
     boss = {
         min = 4
     },

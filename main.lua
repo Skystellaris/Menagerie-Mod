@@ -268,7 +268,7 @@ local enabled_blinds = {
 	'pilum',
 	'stasis',
 	'ship',
-	-- 'iridescent_menagerie',
+	'iridescent_menagerie',
 }
 
 for i = 1, #enabled_blinds do
