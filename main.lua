@@ -156,6 +156,9 @@ local enabled_decks = {
 	'mechanical',
 	'sunken',
 	'hollow',
+	-- 'retro',
+	-- 'tilled',
+	-- 'strata',
 
 	-- Scrapped
 	-- 'hopscotch',
@@ -253,7 +256,8 @@ local enabled_tags = {
 	'award',
 	'think',
 	-- 'overpacked',
-	-- 'duo',
+	-- 'double_bag',
+	-- 'theme',
 }
 
 for i = 1, #enabled_tags do

@@ -3,6 +3,9 @@ SMODS.Tag {
     min_ante = 2,
     atlas = 'tag_placeholder',
     pos = { x = 0, y = 0 },
+    attributes = {
+        'editions'
+    },
 
     apply = function(self, tag, context)
         if context.type == 'immediate' then

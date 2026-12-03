@@ -3,6 +3,10 @@ SMODS.Tag {
     min_ante = 2,
     atlas = 'tag_placeholder',
     pos = { x = 0, y = 0 },
+    attributes = {
+        'generation',
+        'joker'
+    },
 
     loc_vars = function(self, info_queue, tag)
         info_queue[#info_queue + 1] = {set = 'Other', key = 'mngy_empty'}

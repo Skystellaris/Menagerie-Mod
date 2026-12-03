@@ -8,6 +8,12 @@ SMODS.Voucher {
             bonuses = 1
         }
     },
+    attributes = {
+        'joker_slot',
+        'consumable_slot',
+        'hand_size',
+        'hands'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.bonuses } }

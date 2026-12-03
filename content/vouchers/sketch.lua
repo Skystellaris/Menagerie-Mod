@@ -7,6 +7,10 @@ SMODS.Voucher {
             limit = 1
         }
     },
+    attributes = {
+        'hands',
+        'discard'
+    },
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.limit } }

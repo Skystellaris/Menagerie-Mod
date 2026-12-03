@@ -3,6 +3,9 @@ SMODS.Voucher {
     atlas = 'placeholders',
     pos = { x = 1, y = 3 },
     requires = {'v_mngy_exotic_attraction'},
+    attributes = {
+        'editions'
+    },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.v_mngy_freebie

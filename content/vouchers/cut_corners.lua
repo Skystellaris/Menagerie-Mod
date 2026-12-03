@@ -3,6 +3,9 @@ SMODS.Voucher {
     atlas = 'placeholders',
     pos = { x = 1, y = 3 },
     requires = { 'v_mngy_shortcut' },
+    attributes = {
+        'skip'
+    },
 
     calculate = function(self, card, context)
         if context.skip_blind and context.mngy_skipped_round == 'Big' then

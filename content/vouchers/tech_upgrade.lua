@@ -2,6 +2,11 @@ SMODS.Voucher {
     key = 'tech_upgrade',
     atlas = 'placeholders',
     pos = { x = 0, y = 3 },
+    attributes = {
+        'editions',
+        'enhancements',
+        'seals'
+    },
 
     calculate = function(self, card, context)
         if context.modify_booster_card and SMODS.is_playing_card(context.card) and not G.GAME.used_vouchers['v_mngy_overcharge'] then

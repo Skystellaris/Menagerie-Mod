@@ -3,6 +3,11 @@ SMODS.Voucher {
     atlas = 'placeholders',
     pos = { x = 1, y = 3 },
     requires = { 'v_mngy_tech_upgrade' },
+    attributes = {
+        'editions',
+        'enhancements',
+        'seals'
+    },
 
     calculate = function(self, card, context)
         if context.modify_booster_card and SMODS.is_playing_card(context.card) then

@@ -10,6 +10,10 @@ SMODS.Blind {
     },
     atlas = 'blind_placeholder',
     pos = { x = 0,  y = 0 },
+    attributes = {
+        'suit',
+        'mngy_shields',
+    },
     boss_colour = HEX('909090'),
 
     in_pool = function(self, args)

@@ -7,7 +7,9 @@ SMODS.Blind {
     },
     atlas = 'blind_placeholder',
     pos = { x = 0,  y = 0 },
-
+    attributes = {
+        'hands'
+    },
     boss_colour = HEX('909090'),
 
     calculate = function(self, blind, context)

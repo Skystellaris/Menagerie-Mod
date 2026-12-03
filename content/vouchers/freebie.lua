@@ -2,6 +2,9 @@ SMODS.Voucher {
     key = 'freebie',
     atlas = 'placeholders',
     pos = { x = 0, y = 3 },
+    attributes = {
+        'rank'
+    },
 
     calculate = function(self, card, context)
         if context.hand_drawn and context.first_hand_drawn and #G.deck.cards > 0 then

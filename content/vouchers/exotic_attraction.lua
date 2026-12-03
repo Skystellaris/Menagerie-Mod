@@ -2,6 +2,9 @@ SMODS.Voucher {
     key = 'exotic_attraction',
     atlas = 'placeholders',
     pos = { x = 0, y = 3 },
+    attributes = {
+        'rarity'
+    },
 
     calculate = function(self, card, context)
         if context.modify_weights and context.pool_types['Joker'] and context.args and context.args.append == 'sho' then
