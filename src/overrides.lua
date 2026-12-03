@@ -395,3 +395,13 @@ function SMODS.calculate_retriggers(card, context, _ret)
     end
     return calc_rets_ref(card, context, _ret)
 end
+
+-- after_scoring hook; derived from Ortalab
+local draw_discard = G.FUNCS.draw_from_play_to_discard
+G.FUNCS.draw_from_play_to_discard = function(e)
+    local obj = G.GAME.blind.config.blind
+    if obj.after_scoring and not G.GAME.blind.disabled then
+        obj:after_scoring()
+    end
+    draw_discard(e)
+end

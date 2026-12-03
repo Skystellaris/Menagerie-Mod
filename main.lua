@@ -263,7 +263,7 @@ end
 local enabled_blinds = {
 	-- 'ocelot',
 	-- 'thread',
-	-- 'sol',
+	'sol',
 	-- 'luna',
 	'pilum',
 	'stasis',
