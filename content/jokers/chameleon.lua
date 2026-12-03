@@ -40,7 +40,6 @@ SMODS.Joker {
                 end
                 new_key = pseudorandom_element(owned_jokers)
             else
-
                 local adjacent_rarities = {}
                 for _, v in pairs(adjacent_cards) do
                     table.insert(adjacent_rarities, v.config.center.rarity)

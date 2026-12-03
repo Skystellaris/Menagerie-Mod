@@ -271,6 +271,16 @@ return {
 			},
 		},
 
+		Planet = {
+			c_mngy_falling_star = {
+				name = 'Falling Star',
+				text = {
+					'{C:green}#1# in #2#{} chance to create a',
+					'random {C:dark_edition}Negative {C:planet}Planet{} card'
+				}
+			}
+		},
+
 		Spectral = {
 			c_mngy_spectrometer = {
 				name = 'Spectrometer',
