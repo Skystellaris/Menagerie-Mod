@@ -21,7 +21,7 @@ SMODS.Joker {
         end
         return { vars = { card.ability.mngy_fake_copy and localize({type = 'name_text', set = 'Joker', key = card.ability.mngy_fake_copy.key}) or localize('k_none') } }
     end,
-    
+
     calculate = function(self, card, context)
         if context.setting_blind then
             if card.ability.mngy_fake_copy then
@@ -29,8 +29,9 @@ SMODS.Joker {
             end
 
             local new_key
+            local adjacent_cards = Menagerie.get_adjacent(card)
 
-            if SMODS.pseudorandom_probability(card, 'mngy_cham_owned_jkrs', 1, 2, nil, true) then
+            if SMODS.pseudorandom_probability(card, 'mngy_cham_owned_jkrs', 1, 2, nil, true) and next(adjacent_cards) then
                 local owned_jokers = {}
                 for _, v in pairs(G.jokers.cards) do
                     if not self.ban_list[v.config.center_key] then
@@ -39,13 +40,13 @@ SMODS.Joker {
                 end
                 new_key = pseudorandom_element(owned_jokers)
             else
-                local adjacent_cards = Menagerie.get_adjacent(card)
 
                 local adjacent_rarities = {}
                 for _, v in pairs(adjacent_cards) do
                     table.insert(adjacent_rarities, v.config.center.rarity)
                 end
-                
+                if not next(adjacent_rarities) then adjacent_rarities = nil end
+
                 local cham_filter = function(pool)
                         local all_unavailable = true
                         for _, v in ipairs(pool) do
@@ -117,6 +118,10 @@ SMODS.Joker {
         if card.ability.mngy_fake_copy then
             Card.remove_from_deck(card.ability.mngy_fake_copy)
         end
+    end,
+
+    in_pool = function()
+        return false
     end,
 
     ban_list = {

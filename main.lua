@@ -248,7 +248,7 @@ for i = 1, #enabled_vouchers do
 end
 
 local enabled_tags = {
-	-- 'chameleon',
+	'chameleon',
 	'shrink',
 	'wild',
 	'hollow',

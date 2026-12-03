@@ -1522,7 +1522,11 @@ return {
 		Tag = {
 			tag_mngy_chameleon = {
 				name = 'Chameleon Tag',
-				text = {}
+				text = {
+					'Creates a',
+					'{C:attention}Chameleon Joker',
+					'{C:inactive,S:0.8}(WIP Tag)'
+				}
 			},
 
 			tag_mngy_shrink = {
@@ -1544,7 +1548,7 @@ return {
 			tag_mngy_hollow = {
 				name = 'Hollow Tag',
 				text = {
-					'Create a {C:attention}Joker with',
+					'Creates a {C:attention}Joker with',
 					'the {C:attention}Empty Slot{} attribute'
 				}
 			},
