@@ -88,6 +88,18 @@ Menagerie.mod.calculate = function(self, context)
         if not SMODS.PokerHands[context.scoring_name].visible then
             G.GAME.pool_flags.mngy_secret_hand_played = true
         end
+
+        if G.GAME.mngy_rogue_levels > 0 then
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    G.GAME.mngy_rogue_levels = 0
+                    return true;
+                end
+            }))
+            return {
+                level_up = G.GAME.mngy_rogue_levels
+            }
+        end
     end
 
     if context.pseudorandom_result and context.identifier == 'wheel_of_fortune' and context.numerator == 0 then

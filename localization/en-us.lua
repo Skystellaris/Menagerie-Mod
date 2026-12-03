@@ -292,6 +292,14 @@ return {
                     "{C:mult}+#3#{} Mult and",
                     "{C:chips}+#4#{} chips",
 				}}
+			},
+
+			c_mngy_rogue_planet = {
+				name = 'Rogue Planet',
+				text = {
+					'{C:attention}+1{} level to the',
+					'{C:attention}next{} played Poker Hand'
+				}
 			}
 		},
 

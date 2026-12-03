@@ -336,6 +336,7 @@ Game.init_game_object = function(self)
     ret.mngy_hands_this_ante = {}
     ret.mngy_postcards_sold = 0
     ret.mngy_seen_jokers = {}
+    ret.mngy_rogue_levels = 0
 
     return ret
 end
