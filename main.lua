@@ -261,7 +261,7 @@ for i = 1, #enabled_tags do
 end
 
 local enabled_blinds = {
-	-- 'ocelot',
+	'ocelot',
 	'thread',
 	'sol',
 	'luna',
