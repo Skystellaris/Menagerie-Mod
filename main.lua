@@ -252,7 +252,7 @@ local enabled_tags = {
 	'shrink',
 	'wild',
 	'hollow',
-	-- 'sandstone',
+	'sandstone',
 	'award',
 	'think',
 	-- 'overpacked',

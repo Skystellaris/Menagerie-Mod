@@ -169,6 +169,18 @@ Menagerie.mod.calculate = function(self, context)
             G.GAME.tags[i]:apply_to_run({ type = 'mngy_pre_discard', cards = context.full_hand })
         end
     end
+
+    if context.individual and context.cardarea == G.play and SMODS.has_enhancement(context.other_card, 'm_stone') then
+        for i = 1, #G.GAME.tags do
+            G.GAME.tags[i]:apply_to_run({ type = 'mngy_stone_trigger', card = context.other_card })
+        end
+    end
+
+    if context.ante_change and context.ante_end then
+        for i = 1, #G.GAME.tags do
+            G.GAME.tags[i]:apply_to_run({ type = 'mngy_new_ante_apply' })
+        end
+    end
 end
 
 Menagerie.mod.menu_cards = function()

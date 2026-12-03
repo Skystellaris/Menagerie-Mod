@@ -1551,7 +1551,11 @@ return {
 
 			tag_mngy_sandstone = {
 				name = 'Sandstone Tag',
-				text = {}
+				text = {
+					'Played {C:attention}Stone{} cards give',
+					'{C:money}$#1#{} when scored during',
+					'the next {C:attention}Blind'
+				}
 			},
 
 			tag_mngy_award = {
