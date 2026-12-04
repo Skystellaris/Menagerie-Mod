@@ -199,6 +199,12 @@ local enabled_consumables = {
 	'ambrosia',
 	'reincarnation',
 	'dowsing_rod',
+	'white_hole',
+
+	-- Planets
+	'falling_star',
+	'sedna',
+	'rogue_planet',
 }
 
 for i = 1, #enabled_consumables do
@@ -248,14 +254,14 @@ for i = 1, #enabled_vouchers do
 end
 
 local enabled_tags = {
-	-- 'chameleon',
+	'chameleon',
 	'shrink',
 	'wild',
 	'hollow',
-	-- 'sandstone',
+	'sandstone',
 	'award',
 	'think',
-	-- 'overpacked',
+	'overpacked',
 	'double_bag',
 	-- 'theme',
 }

@@ -17,19 +17,11 @@ SMODS.Back {
             func = function()
                 G.GAME.joker_rate = 0
                 G.consumeables.config.card_limit = G.consumeables.config.card_limit + self.config.extra.c_slots
+                add_tag(Tag('tag_buffoon'))
+                play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
+                play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
                 return true;
             end
         }))
-    end,
-
-    calculate = function(self, back, context)
-        if context.starting_shop then
-            G.E_MANAGER:add_event(Event({
-                func = function()
-                    SMODS.add_booster_to_shop('p_buffoon_normal_'..pseudorandom('mngy_mechanical', 1, 2))
-                    return true;
-                end
-            }))
-        end
     end,
 }

@@ -174,11 +174,11 @@ return {
 			b_mngy_mechanical = {
 				name = 'Mechanical Deck',
 				text = {
+					'Start run with a',
+					'{C:attention,T:tag_buffoon}Buffoon Tag{}.',
 					'{C:attention}+#1#{} Consumable Slots.',
 					'{C:attention}Jokers{} cannot appear',
-					'in the shop.',
-					'An extra {C:attention,T:p_buffoon_normal_1}Buffoon Pack{}',
-					'is guaranteed in the shop'
+					'in the shop',
 				}
 			},
 
@@ -271,6 +271,38 @@ return {
 			},
 		},
 
+		Planet = {
+			c_mngy_falling_star = {
+				name = 'Falling Star',
+				text = {
+					'{C:green}#1# in #2#{} chance to create a',
+					'random {C:dark_edition}Negative {C:planet}Planet{} card'
+				}
+			},
+
+			c_mngy_sedna = {
+				name = 'Sedna',
+				text = {{
+					'Adds the levels of the',
+					'{C:attention}lowest level{} poker hand to',
+					'the {C:attention}most played{} poker hand'
+				}, {
+                    "{S:0.8}({S:0.8,V:1}lvl.#1#{S:0.8}){} Level up",
+                    "{C:attention}#2#",
+                    "{C:mult}+#3#{} Mult and",
+                    "{C:chips}+#4#{} chips",
+				}}
+			},
+
+			c_mngy_rogue_planet = {
+				name = 'Rogue Planet',
+				text = {
+					'{C:attention}+1{} level to the',
+					'{C:attention}next{} played Poker Hand'
+				}
+			}
+		},
+
 		Spectral = {
 			c_mngy_spectrometer = {
 				name = 'Spectrometer',
@@ -315,6 +347,17 @@ return {
                     "card in your hand",
                 },
             },
+
+			c_mngy_white_hole = {
+				name = 'White Hole',
+				text = {
+					'{C:red}Downgrade{} every {C:attention}poker hand',
+					'by {C:attention}1{} level and upgrade your',
+					'{C:attention}most played{} poker hand by',
+					'number of levels {C:attention}decreased',
+					'{C:inactive}(Currently: #1#)'
+				}
+			}
 		},
 
 		Joker = {
@@ -569,8 +612,9 @@ return {
             j_mngy_jeanie = {
                 name = 'Jeanie',
                 text = {
-                    'Every {C:attention}3{} hands,',
-                    'give {C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult,',
+                    'In the first {C:attention}3{} hands',
+					'of a round, give',
+                    '{C:chips}+#1#{} Chips, {C:mult}+#2#{} Mult,',
                     'and {C:money}$#3#{} respectively'
                 }
             },
@@ -1521,7 +1565,11 @@ return {
 		Tag = {
 			tag_mngy_chameleon = {
 				name = 'Chameleon Tag',
-				text = {}
+				text = {
+					'Creates a',
+					'{C:attention}Chameleon Joker',
+					'{C:inactive,S:0.8}(WIP Tag)'
+				}
 			},
 
 			tag_mngy_shrink = {
@@ -1543,14 +1591,18 @@ return {
 			tag_mngy_hollow = {
 				name = 'Hollow Tag',
 				text = {
-					'Create a {C:attention}Joker with',
+					'Creates a {C:attention}Joker with',
 					'the {C:attention}Empty Slot{} attribute'
 				}
 			},
 
 			tag_mngy_sandstone = {
 				name = 'Sandstone Tag',
-				text = {}
+				text = {
+					'Played {C:attention}Stone{} cards give',
+					'{C:money}$#1#{} when scored during',
+					'the next {C:attention}Blind'
+				}
 			},
 
 			tag_mngy_award = {
@@ -1571,7 +1623,11 @@ return {
 
 			tag_mngy_overpacked = {
 				name = 'Overpacked Tag',
-				text = {}
+				text = {
+					'Next {C:attention}Ante{} will have',
+					'{C:attention}1{} additional Booster Pack',
+					'slot in the {C:attention}Shop'
+				}
 			},
 
 			tag_mngy_double_bag = {
