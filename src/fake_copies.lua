@@ -1,3 +1,19 @@
+local mngy_find_card = SMODS.find_card
+function SMODS.find_card(key, count_debuffed)
+    local results = mngy_find_card(key, count_debuffed)
+    if not G.jokers or not G.jokers.cards then return {} end
+    for _, area in ipairs(SMODS.get_card_areas('jokers')) do
+        if area.cards then
+            for _, v in pairs(area.cards) do
+                if v and type(v) == 'table' and v.ability and v.ability.mngy_fake_copy and v.ability.mngy_fake_copy.key == key and (count_debuffed or not v.debuff) then
+                    table.insert(results, v)
+                end
+            end
+        end
+    end
+    return results
+end
+
 -- Derived from Ortalab's Pinkprint
 Menagerie.fake_copy = Card:extend()
 
