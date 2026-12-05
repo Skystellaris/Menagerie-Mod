@@ -50,7 +50,7 @@ SMODS.Joker {
             end
         end
 
-        if context.mod_probability then
+        if context.mod_probability and context.trigger_obj and context.trigger_obj.is and context.trigger_obj:is(Card) and SMODS.has_enhancement(context.trigger_obj, 'm_lucky') then
             return {
                 numerator = context.numerator + card.ability.extra.luck
             }
