@@ -199,6 +199,24 @@ return {
 				}
 			},
 
+			b_mngy_retro = {
+				name = 'Retro Deck',
+				text = {
+					'{C:attention}+#1#{} Boosters in Shop.',
+					'Shop Boosters are {C:attention}flipped{}',
+					'and {C:attention}shuffled{}'
+				}
+			},
+
+			b_mngy_tilled = {
+				name = 'Tilled Deck',
+				text = {}
+			},
+
+			b_mngy_strata = {
+				name = 'Strata Deck',
+				text = {}
+			},
 		},
 
 		Enhanced = {

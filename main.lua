@@ -156,7 +156,7 @@ local enabled_decks = {
 	'mechanical',
 	'sunken',
 	'hollow',
-	-- 'retro',
+	'retro',
 	-- 'tilled',
 	-- 'strata',
 
