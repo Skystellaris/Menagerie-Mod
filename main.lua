@@ -245,8 +245,8 @@ local enabled_vouchers = {
 	'speedrun',
 	'world_record',
 
-	-- 'rabbits_fool',
-	-- 'jackpot',
+	'rabbits_foot',
+	'jackpot',
 }
 
 for i = 1, #enabled_vouchers do

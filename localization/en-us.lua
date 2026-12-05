@@ -1560,6 +1560,25 @@ return {
 					'a {C:attention}Finisher Blind{} is defeated'
 				}
 			},
+
+			v_mngy_rabbits_foot = {
+				name = 'Rabbit\'s Foot',
+				text = {
+                    "{C:green}+#1#{} to all {C:attention}listed",
+                    "{C:green,E:1,S:1.1}probabilities",
+				}
+			},
+
+			v_mngy_jackpot = {
+				name = 'Jackpot',
+				text = {
+					'{C:tarot}Wheel of Fortune{} can now',
+					'give {C:attention}every {C:dark_edition}Edition{},',
+					'and can {C:attention}upgrade{} Editions',
+					'when possible',
+					'{C:inactive,s:0.8}(Holo -> Polychrome; Foil -> Limited;', '{C:inactive,s:0.8}Ghost -> Negative)'
+				}
+			}
 		},
 
 		Tag = {

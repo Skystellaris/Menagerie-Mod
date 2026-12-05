@@ -1,0 +1,18 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+# Remove hardcoded pool when Jackpot is active
+[[patches]]
+[patches.pattern]
+target   = '=[SMODS _ "src/overrides.lua"]'
+pattern  = "_options = { 'e_negative', 'e_polychrome', 'e_holo', 'e_foil' }"
+position = "after"
+payload  = '''
+if key == 'wheel_of_fortune' and G.GAME and G.GAME.used_vouchers['v_mngy_jackpot'] then
+    _options = nil
+end
+'''
+match_indent = true
+times = 1
