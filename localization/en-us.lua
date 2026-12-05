@@ -221,7 +221,11 @@ return {
 
 			b_mngy_strata = {
 				name = 'Strata Deck',
-				text = {}
+				text = {
+					'{C:attention,T:m_stone}Stone Cards{} are',
+					'retriggered {C:attention}1{} time.',
+					'{C:tarot,T:c_tower}The Tower{} is more common'
+				}
 			},
 		},
 

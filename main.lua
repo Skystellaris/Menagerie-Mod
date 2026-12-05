@@ -158,7 +158,7 @@ local enabled_decks = {
 	'hollow',
 	'retro',
 	'tilled',
-	-- 'strata',
+	'strata',
 
 	-- Scrapped
 	-- 'hopscotch',
