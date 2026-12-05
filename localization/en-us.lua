@@ -210,7 +210,13 @@ return {
 
 			b_mngy_tilled = {
 				name = 'Tilled Deck',
-				text = {}
+				text = {
+					'Start with {C:attention,T:j_mngy_sowing_seeds}#1#',
+					'and {C:money}$#2#{}.',
+					'Earn {C:red}no money{} from',
+					'{C:attention}beating blinds{}, {C:attention}interest{},',
+					'or {C:attention}remaining hands'
+				}
 			},
 
 			b_mngy_strata = {

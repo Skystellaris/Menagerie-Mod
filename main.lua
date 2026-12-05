@@ -157,7 +157,7 @@ local enabled_decks = {
 	'sunken',
 	'hollow',
 	'retro',
-	-- 'tilled',
+	'tilled',
 	-- 'strata',
 
 	-- Scrapped
