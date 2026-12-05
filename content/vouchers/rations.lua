@@ -4,7 +4,7 @@ SMODS.Voucher {
     pos = { x = 0, y = 3 },
     config = {
         extra = {
-            decrease = 3
+            decrease = 5
         }
     },
     attributes = {

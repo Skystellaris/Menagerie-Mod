@@ -50,7 +50,7 @@ SMODS.Joker {
 
         local built_string = localize('k_mngy_ranks_left')
         if SMODS.table_size(card.ability.extra.ranks) > 0 then
-            
+
             local sorted_ranks = {}
             for _, v in pairs(card.ability.extra.ranks) do
                 table.insert(sorted_ranks, v)
