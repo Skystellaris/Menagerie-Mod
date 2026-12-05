@@ -93,6 +93,14 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+	key = 'seeds',
+	path = 'sowing_seeds.png',
+	px = 71,
+	py = 95,
+	atlas_table = 'STATE_ATLAS'
+}
+
+SMODS.Atlas {
 	key = 'jokers_uncommon',
 	path = 'jokers_uncommon.png',
 	px = 71,

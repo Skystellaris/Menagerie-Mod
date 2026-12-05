@@ -1,7 +1,32 @@
 SMODS.Joker {
     key = 'sowing_seeds',
-    atlas = 'jokers_common',
-    pos = { x = 8, y = 0 },
+    atlas = 'seeds',
+    pos = { x = 0, y = 0 },
+    sprite_args = {
+        default_state = 'common',
+        states = {
+            common = {
+                start_pos = { x = 0, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            uncommon = {
+                start_pos = { x = 1, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            rare = {
+                start_pos = { x = 2, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            legendary = {
+                start_pos = { x = 3, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+        }
+    },
     rarity = 2,
     cost = 6,
     blueprint_compat = false,
@@ -75,6 +100,17 @@ SMODS.Joker {
         Menagerie.reset_seeds_ranks(card)
     end,
 
+    set_sprites = function(self, card, front)
+        G.E_MANAGER:add_event(Event({
+            func = function()
+                if self.sprite_args.states[card.ability.extra.rarity:lower()] then
+                    card:set_sprite_state(card.ability.extra.rarity:lower())
+                end
+                return true;
+            end
+        }))
+    end,
+
     calculate = function(self, card, context)
         if context.discard then
             if card.ability.extra.ranks[context.other_card.base.value] then
@@ -94,6 +130,14 @@ SMODS.Joker {
                     end
                     if next_rarity_key ~= card.ability.extra.rarity then
                         card.ability.extra.rarity = next_rarity_key
+                        G.E_MANAGER:add_event(Event({
+                            func = function()
+                                if self.sprite_args.states[next_rarity_key:lower()] then
+                                    card:set_sprite_state(next_rarity_key:lower())
+                                end
+                                return true;
+                            end
+                        }))
                         return {
                             message = localize('k_upgrade_ex')
                         }

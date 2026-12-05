@@ -1,7 +1,7 @@
 SMODS.Joker({
     key = 'astral_projection',
     atlas = 'jokers_common',
-    pos = { x = 8, y = 1 },
+    pos = { x = 8, y = 0 },
     rarity = 1,
     cost = 3,
     config = {
