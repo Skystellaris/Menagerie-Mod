@@ -352,6 +352,7 @@ function Card:set_sell_value()
         if self.config.center_key ~= 'j_mngy_egg_registry' and (self.ability.extra_value or 0) > (self.ability.mngy_egg_reg_track or 0) then
             local added_value = self.ability.extra_value - (self.ability.mngy_egg_reg_track or 0)
             self.sell_cost = self.sell_cost - added_value
+            self.ability.extra_value = self.ability.mngy_egg_reg_track
             SMODS.calculate_context({ mngy_gain_sell_val = true, added_value = added_value, card = self })
         elseif self.config.center_key ~= 'j_mngy_egg_registry' and (self.ability.extra_value or 0) < (self.ability.mngy_egg_reg_track or 0) then
             self.ability.mngy_egg_reg_track = self.ability.extra_value
