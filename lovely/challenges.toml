@@ -1,0 +1,40 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "functions/UI_definitions.lua"
+pattern = "{n=G.UIT.T, config={ref_table = G.GAME, ref_value='win_ante', scale = scale, colour = G.C.WHITE, shadow = true}}"
+position = "before"
+match_indent = true
+payload = '''
+G.GAME.modifiers and G.GAME.modifiers.mngy_no_win_ante and {n=G.UIT.T, config={text = "?", scale = scale, colour = G.C.WHITE, shadow = true}} or
+'''
+
+[[patches]]
+[patches.pattern]
+target = "functions/state_events.lua"
+pattern = '''
+if not G.GAME.won and G.GAME.round_resets.ante >= G.GAME.win_ante and G.GAME.blind_on_deck == 'Boss' then
+    game_won = true
+    G.GAME.won = true
+end
+'''
+position = "before"
+payload = '''if not G.GAME.modifiers.mngy_no_win_ante then'''
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "functions/state_events.lua"
+pattern = '''
+if not G.GAME.won and G.GAME.round_resets.ante >= G.GAME.win_ante and G.GAME.blind_on_deck == 'Boss' then
+    game_won = true
+    G.GAME.won = true
+end
+'''
+position = "after"
+payload = '''end'''
+match_indent = true

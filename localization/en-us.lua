@@ -1836,7 +1836,6 @@ return {
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
 			b_mngy_ban_it = 'Ban It!',
 		},
-		v_text = {},
 		labels = {
 			mngy_green_seal = 'Green Seal',
 			mngy_orange_seal = 'Orange Seal'
@@ -1904,7 +1903,15 @@ return {
 		},
 		challenge_names = {
 			c_mngy_lone_royal = 'Lone Royal',
-			
-		}
+			c_mngy_time_is_money = 'Time is Money',
+		},
+		v_text = {
+			ch_c_mngy_no_win_ante = {
+				'No win ante'
+			},
+			ch_c_mngy_money_goal = {
+				'Win by reaching {C:money}$#1#{}'
+			}
+		},
 	}
 }
