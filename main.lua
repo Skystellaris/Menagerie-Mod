@@ -295,7 +295,7 @@ local enabled_challenges = {
 	'fastest_line',
 	'switcheroo',
 	'equilibrium',
-	-- 'business_hours',
+	'business_hours',
 	-- 'big_freeze',
 	-- 'error',
 	-- 'going_bananas',

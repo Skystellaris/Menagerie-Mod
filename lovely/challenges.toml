@@ -62,3 +62,19 @@ if self.GAME.starting_params.winning_ante then
 end
 '''
 match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+pattern = '''
+G.STATE = G.STATES.SHOP
+'''
+position = "at"
+payload = '''
+-- Added by Maximus
+G.STATE = G.GAME.modifiers.mngy_last_shop and G.GAME.blind_on_deck ~= 'Big' and G.STATES.BLIND_SELECT or G.STATES.SHOP
+if G.STATE ~= G.STATES.SHOP then
+    G.CONTROLLER.locks.toggle_shop = nil
+end
+'''
+match_indent = true

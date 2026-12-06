@@ -1911,6 +1911,7 @@ return {
 			c_mngy_fastest_line = 'The Fastest Line',
 			c_mngy_switcheroo = 'Switcheroo',
 			c_mngy_equilibrium = 'Equilibrium',
+			c_mngy_business_hours = 'Business Hours',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -1919,6 +1920,7 @@ return {
 			ch_c_mngy_only_buffoons = { 'Only {C:attention}Buffoon Packs{} can appear in the shop' },
 			ch_c_mngy_free_rerolls = { 'All rerolls are {C:green}free' },
 			ch_c_mngy_only_straights = { 'Only {C:attention}Straights{} score' },
+			ch_c_mngy_last_shop = { 'Only visit the {C:attention}last Shop{} each Ante' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},
