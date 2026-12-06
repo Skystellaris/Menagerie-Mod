@@ -157,5 +157,12 @@ SMODS.Joker {
                 end
             }))
         end
+
+        if context.end_of_round and context.main_eval then
+            Menagerie.reset_seeds_ranks(card)
+            return {
+                message = localize('k_reset')
+            }
+        end
     end,
 }

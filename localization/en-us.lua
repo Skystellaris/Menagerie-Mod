@@ -726,9 +726,10 @@ return {
 				name = 'Sowing Seeds',
 				text = {
 					'When {C:money}sold{}, create a',
-					'random {V:1}#1#{} Joker',
-					'Rarity {C:attention}increases{} after',
-					'every rank is {C:red}discarded{} once'
+					'{V:1}#1#{} Joker.',
+					'Rarity {C:attention}increases{} if',
+					'every rank is {C:red}discarded{}',
+					'in a single round'
 				}
 			},
 
