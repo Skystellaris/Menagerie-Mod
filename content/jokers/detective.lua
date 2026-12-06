@@ -43,7 +43,7 @@ SMODS.Joker {
         if context.individual and context.cardarea == G.play and context.other_card.mngy_detective_score then
             context.other_card.mngy_detective_score = nil
             return {
-                xmult = 1 + (card.ability.extra.xmult * #context.scoring_hand)
+                xmult = card.ability.extra.xmult * #context.scoring_hand
             }
         end
 
