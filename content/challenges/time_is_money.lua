@@ -11,7 +11,8 @@ SMODS.Challenge {
         type = 'Challenge Deck'
     },
     calculate = function(self, context)
-        if context.money_altered and G.GAME.dollars >= G.GAME.modifiers.mngy_money_goal then
+        if context.money_altered and G.GAME.dollars >= G.GAME.modifiers.mngy_money_goa and not G.GAME.mngy_time_chal_beat then
+            G.GAME.mngy_time_chal_beat = true
             G.E_MANAGER:add_event(Event({
                 trigger = 'immediate',
                 blocking = false,
