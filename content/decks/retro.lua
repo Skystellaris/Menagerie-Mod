@@ -26,12 +26,31 @@ SMODS.Back {
                     if #G.shop_booster.cards > 0 then
                         G.shop_booster:unhighlight_all()
                         for _, booster in ipairs(G.shop_booster.cards) do
-                            booster:flip()
+                            G.E_MANAGER:add_event(Event({
+                                trigger = 'after',
+                                delay = 0.2,
+                                func = function()
+                                    booster:juice_up()
+                                    play_sound('tarot2')
+                                    return true;
+                                end
+                            }))
+                        end
+                        delay(0.35 * G.SPEEDFACTOR)
+                        for _, booster in ipairs(G.shop_booster.cards) do
+                            G.E_MANAGER:add_event(Event({
+                            trigger = 'after',
+                                delay = 0.2,
+                                func = function()
+                                    booster:flip()
+                                    return true;
+                                end
+                            }))
                         end
                         if #G.shop_booster.cards > 1 then
                             G.E_MANAGER:add_event(Event({
                                 trigger = 'after',
-                                delay = 0.2,
+                                delay = 0.2 * G.SPEEDFACTOR,
                                 func = function()
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
@@ -40,7 +59,7 @@ SMODS.Back {
                                             return true
                                         end,
                                     }))
-                                    delay(0.15)
+                                    delay(0.15 * G.SPEEDFACTOR)
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
                                             G.shop_booster:shuffle('mngy_retro')
@@ -48,7 +67,7 @@ SMODS.Back {
                                             return true
                                         end
                                     }))
-                                    delay(0.15)
+                                    delay(0.15 * G.SPEEDFACTOR)
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
                                             G.shop_booster:shuffle('mngy_retro')
@@ -56,7 +75,7 @@ SMODS.Back {
                                             return true
                                         end
                                     }))
-                                    delay(0.5)
+                                    delay(0.5 * G.SPEEDFACTOR)
                                     return true
                                 end
                             }))
