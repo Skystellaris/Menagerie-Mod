@@ -1901,6 +1901,10 @@ return {
 			ach_mngy_loan_shark_hidden = 'On the run with Vagabond',
 			ach_mngy_harvest_hidden = 'Planted from Spring to Winter',
 			ach_mngy_around_the_world_hidden = 'Express shipping in 8 Antes or your money back!',
+		},
+		challenge_names = {
+			c_mngy_lone_royal = 'Lone Royal',
+			
 		}
 	}
 }

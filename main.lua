@@ -285,5 +285,30 @@ for i = 1, #enabled_blinds do
     assert(SMODS.load_file('content/blinds/' .. enabled_blinds[i] .. '.lua'))()
 end
 
+local enabled_challenges = {
+	'lone_royal',
+	-- 'time_is_money',
+	-- 'road_to_rome',
+	-- 'only_jokes',
+	-- 'starvation',
+	-- 'temptation',
+	-- 'fastest_line',
+	-- 'switcheroo',
+	-- 'equilibrium',
+	-- 'business_hours',
+	-- 'big_freeze',
+	-- 'error',
+	-- 'going_bananas',
+	-- 'poltergeist',
+	-- 'tournament_legal',
+	-- 'meta_gaming',
+	-- 'boss_rush',
+	-- 'countdown'
+}
+
+for i = 1, #enabled_challenges do
+    assert(SMODS.load_file('content/challenges/' .. enabled_challenges[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion
