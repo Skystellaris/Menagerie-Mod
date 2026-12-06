@@ -3,7 +3,7 @@ SMODS.Challenge {
     deck = {
         type = 'Challenge Deck',
         cards = {
-            { s = "D", r = "K", e = 'm_mult', d = 'polychrome', g = 'Red' },
+            { s = "H", r = "K", e = 'm_mult', d = 'polychrome', g = 'Red' },
         }
     }
 }
