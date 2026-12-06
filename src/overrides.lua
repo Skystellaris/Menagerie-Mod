@@ -411,3 +411,11 @@ G.FUNCS.draw_from_play_to_discard = function(e)
     end
     draw_discard(e)
 end
+
+local reroll_cost_ref = calculate_reroll_cost
+function calculate_reroll_cost(...)
+    reroll_cost_ref(...)
+    if G.GAME.modifiers.mngy_free_rerolls then
+        G.GAME.current_round.reroll_cost = 0
+    end
+end

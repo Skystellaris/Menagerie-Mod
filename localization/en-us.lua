@@ -1906,12 +1906,14 @@ return {
 			c_mngy_time_is_money = 'Time is Money',
 			c_mngy_road_to_rome = 'Road to Rome',
 			c_mngy_only_jokes = 'Only Jokes',
+			c_mngy_temptation = 'Temptation',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
 			ch_c_mngy_money_goal = { 'Win by reaching {C:money}$#1#{}' },
 			ch_c_mngy_only_jokers = { 'Only {C:attention}Jokers{} can appear in the shop' },
 			ch_c_mngy_only_buffoons = { 'Only {C:attention}Buffoon Packs{} can appear in the shop' },
+			ch_c_mngy_free_rerolls = { 'All rerolls are {C:green}free' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},

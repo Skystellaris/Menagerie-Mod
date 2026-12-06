@@ -291,7 +291,7 @@ local enabled_challenges = {
 	'road_to_rome',
 	'only_jokes',
 	-- 'starvation',
-	-- 'temptation',
+	'temptation',
 	-- 'fastest_line',
 	-- 'switcheroo',
 	-- 'equilibrium',
