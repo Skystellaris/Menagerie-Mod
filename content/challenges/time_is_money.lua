@@ -6,7 +6,6 @@ SMODS.Challenge {
             { id = 'mngy_money_goal', value = 1000 }
         }
     },
-    jokers = {},
     deck = {
         type = 'Challenge Deck'
     },

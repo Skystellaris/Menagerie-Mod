@@ -1904,14 +1904,13 @@ return {
 		challenge_names = {
 			c_mngy_lone_royal = 'Lone Royal',
 			c_mngy_time_is_money = 'Time is Money',
+			c_mngy_road_to_rome = 'Road to Rome',
 		},
 		v_text = {
-			ch_c_mngy_no_win_ante = {
-				'No win ante'
-			},
-			ch_c_mngy_money_goal = {
-				'Win by reaching {C:money}$#1#{}'
-			}
+			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
+			ch_c_mngy_money_goal = { 'Win by reaching {C:money}$#1#{}' },
+
+			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},
 	}
 }

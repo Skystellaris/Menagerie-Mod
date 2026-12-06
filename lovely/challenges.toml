@@ -38,3 +38,27 @@ end
 position = "after"
 payload = '''end'''
 match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "functions/UI_definitions.lua"
+pattern = '''hand_size = {value = starting_params.hand_size, order = 3},'''
+position = "after"
+payload = '''
+winning_ante = {value = (starting_params.winning_ante or 8), order = 8},
+'''
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "game.lua"
+pattern = '''self.GAME.current_round.reroll_cost = self.GAME.base_reroll_cost'''
+position = "after"
+payload = '''
+if self.GAME.starting_params.winning_ante then
+	if type(self.GAME.starting_params.winning_ante) == "number" then
+		self.GAME.win_ante = self.GAME.starting_params.winning_ante
+	end
+end
+'''
+match_indent = true
