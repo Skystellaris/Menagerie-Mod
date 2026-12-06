@@ -1909,6 +1909,8 @@ return {
 			c_mngy_only_jokes = 'Only Jokes',
 			c_mngy_temptation = 'Temptation',
 			c_mngy_fastest_line = 'The Fastest Line',
+			c_mngy_switcheroo = 'Switcheroo',
+			c_mngy_equilibrium = 'Equilibrium',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
