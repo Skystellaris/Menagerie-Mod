@@ -1912,6 +1912,7 @@ return {
 			c_mngy_switcheroo = 'Switcheroo',
 			c_mngy_equilibrium = 'Equilibrium',
 			c_mngy_business_hours = 'Business Hours',
+			c_mngy_big_freeze = 'The Big Freeze',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -1921,6 +1922,7 @@ return {
 			ch_c_mngy_free_rerolls = { 'All rerolls are {C:green}free' },
 			ch_c_mngy_only_straights = { 'Only {C:attention}Straights{} score' },
 			ch_c_mngy_last_shop = { 'Only visit the {C:attention}last Shop{} each Ante' },
+			ch_c_mngy_level_down_boss = { 'Hand Levels {C:red}decrease{} by {C:attention}1{} after every {C:attention}Boss Blind' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},

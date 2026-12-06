@@ -296,7 +296,7 @@ local enabled_challenges = {
 	'switcheroo',
 	'equilibrium',
 	'business_hours',
-	-- 'big_freeze',
+	'big_freeze',
 	-- 'error',
 	-- 'going_bananas',
 	-- 'poltergeist',

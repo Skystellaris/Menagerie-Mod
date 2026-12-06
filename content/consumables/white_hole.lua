@@ -57,7 +57,7 @@ SMODS.Consumable {
                 return true
             end
         }))
-        update_hand_text({ sound = 'button', volume = 0.7, pitch = 0.9, delay = 0 }, { level = '+1' })
+        update_hand_text({ sound = 'button', volume = 0.7, pitch = 0.9, delay = 0 }, { level = '-1' })
         delay(1.3)
         for k, v in pairs(G.GAME.hands) do
             if v.level > 1 then
