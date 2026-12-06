@@ -1835,6 +1835,7 @@ return {
 			-- UI labels
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
 			b_mngy_ban_it = 'Ban It!',
+			b_mngy_only_straights = 'Only Straights can be played'
 		},
 		labels = {
 			mngy_green_seal = 'Green Seal',
@@ -1907,6 +1908,7 @@ return {
 			c_mngy_road_to_rome = 'Road to Rome',
 			c_mngy_only_jokes = 'Only Jokes',
 			c_mngy_temptation = 'Temptation',
+			c_mngy_fastest_line = 'The Fastest Line',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -1914,6 +1916,7 @@ return {
 			ch_c_mngy_only_jokers = { 'Only {C:attention}Jokers{} can appear in the shop' },
 			ch_c_mngy_only_buffoons = { 'Only {C:attention}Buffoon Packs{} can appear in the shop' },
 			ch_c_mngy_free_rerolls = { 'All rerolls are {C:green}free' },
+			ch_c_mngy_only_straights = { 'Only {C:attention}Straights{} score' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},

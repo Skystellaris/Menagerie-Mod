@@ -292,7 +292,7 @@ local enabled_challenges = {
 	'only_jokes',
 	-- 'starvation',
 	'temptation',
-	-- 'fastest_line',
+	'fastest_line',
 	-- 'switcheroo',
 	-- 'equilibrium',
 	-- 'business_hours',
