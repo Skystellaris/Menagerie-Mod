@@ -289,7 +289,7 @@ local enabled_challenges = {
 	'lone_royal',
 	'time_is_money',
 	'road_to_rome',
-	-- 'only_jokes',
+	'only_jokes',
 	-- 'starvation',
 	-- 'temptation',
 	-- 'fastest_line',
