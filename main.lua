@@ -297,7 +297,7 @@ local enabled_challenges = {
 	'equilibrium',
 	'business_hours',
 	'big_freeze',
-	-- 'error',
+	'error',
 	-- 'going_bananas',
 	-- 'poltergeist',
 	-- 'tournament_legal',

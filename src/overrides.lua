@@ -372,42 +372,65 @@ end
 local create_card_ref = create_card
 function create_card(_type, area, legendary, _rarity, skip_materialize, soulable, forced_key, key_append)
     local mngy_hodge_roll
-    if G.GAME and G.GAME.mngy_hodgepodge and _type == 'Joker' then
-        local janky_weighted_choices = {
-            'edi',
-            'edi',
-            'edi',
-            'edi',
-            'sticker',
-            'sticker',
-            'sticker',
-            'sticker',
-            'both',
-            'both',
-        }
-        mngy_hodge_roll = pseudorandom_element(janky_weighted_choices)
-        if G.GAME.mngy_first_hodge then
-            mngy_hodge_roll = 'both'
-            G.GAME.mngy_first_hodge = nil
+    if G.GAME then
+        if G.GAME.mngy_hodgepodge and _type == 'Joker' then
+            local janky_weighted_choices = {
+                'edi',
+                'edi',
+                'edi',
+                'edi',
+                'sticker',
+                'sticker',
+                'sticker',
+                'sticker',
+                'both',
+                'both',
+            }
+            mngy_hodge_roll = pseudorandom_element(janky_weighted_choices)
+            if G.GAME.mngy_first_hodge then
+                mngy_hodge_roll = 'both'
+                G.GAME.mngy_first_hodge = nil
+            end
+            SMODS.bypass_create_card_edition = true
+            G.GAME.mngy_suppress_sticker_rolls = true
         end
-        SMODS.bypass_create_card_edition = true
-        G.GAME.mngy_suppress_sticker_rolls = true
+
+        if G.GAME.modifiers.mngy_error and _type == 'Joker' then
+            forced_key = 'j_mngy_missing'
+        end
+
+        if G.GAME.modifiers.mngy_error and _type == 'Voucher' then
+            forced_key = 'v_blank'
+        end
     end
     local card = create_card_ref(_type, area, legendary, _rarity, skip_materialize, soulable, forced_key, key_append)
     if mngy_hodge_roll then
         SMODS.bypass_create_card_edition = nil
         G.GAME.mngy_suppress_sticker_rolls = nil
-        if mngy_hodge_roll == 'edi' or mngy_hodge_roll == 'both' then
+        if not card.edition and (mngy_hodge_roll == 'edi' or mngy_hodge_roll == 'both') then
             card:set_edition(SMODS.poll_edition({guaranteed = true}))
         end
         if mngy_hodge_roll == 'sticker' or mngy_hodge_roll == 'both' then
             card:add_sticker(Menagerie.hodgepodge_get_guaranteed_sticker(card))
         end
     end
+
+    if G.GAME.modifiers.mngy_error and SMODS.ConsumableTypes[card.ability.set] and not card.edition then
+        card:set_edition(SMODS.poll_edition({guaranteed = true}))
+    end
+
     if G.STAGE == G.STAGES.RUN and card.ability.set == 'Joker' then
         G.GAME.mngy_seen_jokers[card.config.center_key] = true
     end
     return card
+end
+
+local shop_voucher_ref = SMODS.add_voucher_to_shop
+function SMODS.add_voucher_to_shop(key, dont_save)
+    if G.GAME.modifiers.mngy_error then
+        key = 'v_blank'
+    end
+    return shop_voucher_ref(key, dont_save)
 end
 
 to_big = to_big or function(num)

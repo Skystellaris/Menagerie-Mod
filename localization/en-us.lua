@@ -1913,6 +1913,7 @@ return {
 			c_mngy_equilibrium = 'Equilibrium',
 			c_mngy_business_hours = 'Business Hours',
 			c_mngy_big_freeze = 'The Big Freeze',
+			c_mngy_error = 'ERROR',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -1923,6 +1924,7 @@ return {
 			ch_c_mngy_only_straights = { 'Only {C:attention}Straights{} score' },
 			ch_c_mngy_last_shop = { 'Only visit the {C:attention}last Shop{} each Ante' },
 			ch_c_mngy_level_down_boss = { 'Hand Levels {C:red}decrease{} by {C:attention}1{} after every {C:attention}Boss Blind' },
+			ch_c_mngy_error = { '{C:inactive}t3x7 N0t f0Und' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},
