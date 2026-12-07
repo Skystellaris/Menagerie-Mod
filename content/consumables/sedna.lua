@@ -43,22 +43,24 @@ SMODS.Consumable {
         local lowest_hand
         for k, v in pairs(G.GAME.hands) do
             if SMODS.is_poker_hand_visible(k) then
-                if not lowest_level or lowest_level > v.level then
+                if v.level > 0 and (not lowest_level or lowest_level > v.level) then
                     lowest_level = v.level
                     lowest_hand = k
                 end
             end
         end
-        SMODS.upgrade_poker_hands({ hands = {lowest_hand}, level_up = to_number(lowest_level), from = card })
+        if lowest_hand then
+            SMODS.upgrade_poker_hands({ hands = {lowest_hand}, level_up = -1, from = card })
 
-        local _handname, _played, _order = 'High Card', -1, 100
-        for k, v in pairs(G.GAME.hands) do
-            if v.played > _played or (v.played == _played and _order > v.order) then
-                _played = v.played
-                _handname = k
+            local _handname, _played, _order = 'High Card', -1, 100
+            for k, v in pairs(G.GAME.hands) do
+                if v.played > _played or (v.played == _played and _order > v.order) then
+                    _played = v.played
+                    _handname = k
+                end
             end
+            SMODS.upgrade_poker_hands({ hands = {_handname}, level_up = 1, from = card })
         end
-        SMODS.upgrade_poker_hands({ hands = {_handname}, level_up = to_number(lowest_level), from = card })
     end,
 
     can_use = function(self, card)

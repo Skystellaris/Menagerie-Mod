@@ -311,7 +311,7 @@ return {
 			c_mngy_sedna = {
 				name = 'Sedna',
 				text = {{
-					'Transfers the levels of the',
+					'Transfers {C:attention}1{} level of the',
 					'{C:attention}lowest level{} poker hand to',
 					'the {C:attention}most played{} poker hand'
 				}, {
