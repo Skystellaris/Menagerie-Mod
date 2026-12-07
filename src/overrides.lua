@@ -402,6 +402,10 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
         if G.GAME.modifiers.mngy_error and _type == 'Voucher' then
             forced_key = 'v_blank'
         end
+
+        if G.GAME.modifiers.mngy_all_mercury and _type == 'Planet' then
+            forced_key = 'c_mercury'
+        end
     end
     local card = create_card_ref(_type, area, legendary, _rarity, skip_materialize, soulable, forced_key, key_append)
     if mngy_hodge_roll then
@@ -414,9 +418,10 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
             card:add_sticker(Menagerie.hodgepodge_get_guaranteed_sticker(card))
         end
     end
-
-    if G.GAME.modifiers.mngy_error and SMODS.ConsumableTypes[card.ability.set] and not card.edition then
-        card:set_edition(SMODS.poll_edition({guaranteed = true}))
+    if G.GAME then
+        if G.GAME.modifiers.mngy_error and SMODS.ConsumableTypes[card.ability.set] and not card.edition then
+            card:set_edition(SMODS.poll_edition({guaranteed = true}))
+        end
     end
 
     if G.STAGE == G.STAGES.RUN and card.ability.set == 'Joker' then

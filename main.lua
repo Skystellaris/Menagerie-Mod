@@ -301,7 +301,7 @@ local enabled_challenges = {
 	-- 'going_bananas',
 	-- 'poltergeist',
 	-- 'tournament_legal',
-	-- 'meta_gaming',
+	'meta_gaming',
 	-- 'boss_rush',
 	-- 'countdown'
 }
