@@ -157,6 +157,20 @@ SMODS.Atlas {
 	py = 18
 }
 
+SMODS.Atlas {
+	key = 'logo_bg',
+	path = 'Logo_Background.png',
+	px = 500,
+	py = 105
+}
+
+SMODS.Atlas {
+	key = 'logo_wordmark',
+	path = 'Logo_Wording.png',
+	px = 500,
+	py = 91
+}
+
 -- Placeholders
 
 SMODS.Atlas {

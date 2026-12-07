@@ -153,6 +153,92 @@ function Game:main_menu(change_context)
     local ret = oldfunc(self, change_context)
 
     if Menagerie.mod.config.menu then
+        -- Creates Menagerie Logo Sprites
+        local SC_scale = 1.5 * (G.debug_splash_size_toggle and 0.8 or 1)
+        -- Background
+        G.SPLASH_MENAGERIE_LOGO_BG = Sprite(0, 0,
+            6 * SC_scale,
+            6 * SC_scale * (G.ASSET_ATLAS["mngy_logo_bg"].py / G.ASSET_ATLAS["mngy_logo_bg"].px),
+            G.ASSET_ATLAS["mngy_logo_bg"], { x = 0, y = 0 }
+        )
+        G.SPLASH_MENAGERIE_LOGO_BG:set_alignment({
+            major = G.title_top,
+            type = 'cm',
+            bond = 'Strong',
+            offset = { x = 0, y = 3 }
+        })
+        G.SPLASH_MENAGERIE_LOGO_BG:define_draw_steps({ {
+            shader = 'dissolve',
+        } })
+
+        -- Define bg logo properties
+        G.SPLASH_MENAGERIE_LOGO_BG.tilt_var = { mx = 0, my = 0, dx = 0, dy = 0, amt = 0 }
+
+        G.SPLASH_MENAGERIE_LOGO_BG.dissolve_colours = { Menagerie.C.MNGY_OUTSIDE, Menagerie.C.MNGY_INSIDE }
+        G.SPLASH_MENAGERIE_LOGO_BG.dissolve = 1
+
+        -- Wordmark
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK = Sprite(0, 0,
+            6 * SC_scale,
+            6 * SC_scale * (G.ASSET_ATLAS["mngy_logo_wordmark"].py / G.ASSET_ATLAS["mngy_logo_wordmark"].px),
+            G.ASSET_ATLAS["mngy_logo_wordmark"], { x = 0, y = 0 }
+        )
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK:set_alignment({
+            major = G.title_top,
+            type = 'cm',
+            bond = 'Strong',
+            offset = { x = 0, y = 3 }
+        })
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK:define_draw_steps({ {
+            shader = 'dissolve',
+        } })
+
+        -- Define wordmark logo properties
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK.tilt_var = { mx = 0, my = 0, dx = 0, dy = 0, amt = 0 }
+
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK.dissolve_colours = { Menagerie.C.MNGY_OUTSIDE, Menagerie.C.MNGY_INSIDE }
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK.dissolve = 1
+
+        G.SPLASH_MENAGERIE_LOGO_WORDMARK.states.collide.can = true
+
+        -- Define node functions for Menagerie Logo
+        function G.SPLASH_MENAGERIE_LOGO_WORDMARK:click()
+            play_sound('button', 1, 0.3)
+            SMODS.LAST_SELECTED_MOD_TAB = nil
+            G.FUNCS['openModUI_Menagerie']()
+            G.OVERLAY_MENU:get_UIE_by_ID("overlay_menu_back_button").config.button = "exit_overlay_menu_mngy"
+        end
+
+        G.FUNCS.exit_overlay_menu_mngy = function()
+            G.ACTIVE_MOD_UI = nil
+            G.FUNCS.exit_overlay_menu()
+        end
+
+        function G.SPLASH_MENAGERIE_LOGO_WORDMARK:hover()
+            G.SPLASH_MENAGERIE_LOGO_WORDMARK:juice_up(0.05, 0.03)
+            play_sound('paper1', math.random() * 0.2 + 0.9, 0.35)
+            Node.hover(self)
+        end
+
+        function G.SPLASH_MENAGERIE_LOGO_WORDMARK:stop_hover() Node.stop_hover(self) end
+
+        --Logo animation
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = change_context == 'splash' and 3.6 or change_context == 'game' and 4 or 1,
+            blockable = false,
+            blocking = false,
+            func = (function()
+                play_sound('magic_crumple' .. (change_context == 'splash' and 2 or 3),
+                    (change_context == 'splash' and 1 or 1.3), 0.9)
+                play_sound('whoosh1', 0.2, 0.8)
+                ease_value(G.SPLASH_MENAGERIE_LOGO_BG, 'dissolve', -1, nil, nil, nil, change_context == 'splash' and 2.3 or 0.9)
+                ease_value(G.SPLASH_MENAGERIE_LOGO_WORDMARK, 'dissolve', -1, nil, nil, nil, change_context == 'splash' and 2.3 or 0.9)
+                G.VIBRATION = G.VIBRATION + 1.5
+                return true
+            end)
+        }))
+
         -- make the title screen use different background colors, plus a third
         -- blend colour that sits between them (see assets/shaders/menu_bg.fs)
         G.SPLASH_BACK:define_draw_steps({ {
