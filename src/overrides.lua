@@ -533,3 +533,19 @@ function calculate_reroll_cost(...)
         G.GAME.current_round.reroll_cost = 0
     end
 end
+
+local create_blind_pool_ref = SMODS.create_blind_pool
+function SMODS.create_blind_pool(blind_type, skip_cull)
+    if G.GAME and G.GAME.modifiers.mngy_boss_rush then
+        blind_type = 'boss'
+    end
+    return create_blind_pool_ref(blind_type, skip_cull)
+end
+
+local get_new_blind_ref = SMODS.get_new_blind
+function SMODS.get_new_blind(blind_type)
+    if G.GAME and G.GAME.modifiers.mngy_boss_rush then
+        blind_type = 'boss'
+    end
+    return get_new_blind_ref(blind_type)
+end

@@ -1915,6 +1915,7 @@ return {
 			c_mngy_big_freeze = 'The Big Freeze',
 			c_mngy_error = 'ERROR',
 			c_mngy_meta_gaming = 'Meta-Gaming',
+			c_mngy_boss_rush = 'Boss Rush',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -1928,6 +1929,7 @@ return {
 			ch_c_mngy_error = { '{C:inactive}t3x7 N0t f0Und' },
 			ch_c_mngy_all_mercury = { 'All {C:planet}Planet{} cards are {C:attention,T:c_mercury}Mercury' },
 			ch_c_mngy_start_in_shop = { 'Run starts in the {C:attention}Shop' },
+			ch_c_mngy_boss_rush = { 'All {C:attention}Blinds{} are {C:red}Boss Blinds{}' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},
