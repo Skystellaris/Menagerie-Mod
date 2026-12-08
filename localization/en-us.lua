@@ -1791,6 +1791,110 @@ return {
 					'give a random {C:dark_edition}Edition{} instead'
 				}
 			},
+
+			-- Thematic Pack descriptions
+			mngy_themed_contents = {
+				name = 'Pack Contents',
+				text = {
+					'None yet...'
+				}
+			},
+
+			p_mngy_refreshment = {
+				name = 'Refreshment Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_employment = {
+				name = 'Employment Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_intangible = {
+				name = 'Intangible Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_black_market = {
+				name = 'Black Market Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_space_explorer = {
+				name = 'Space Explorer Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_empty = {
+				name = 'Empty Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_supernatural = {
+				name = 'Supernatural Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_roadtrip = {
+				name = 'Roadtrip Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_hidden_past = {
+				name = 'Hidden Past Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_spooky = {
+				name = 'Spooky Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_art = {
+				name = 'Art Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			p_mngy_schooled = {
+				name = 'Schooled! Pack',
+				text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
 		},
 	},
 	misc = {
@@ -1835,7 +1939,8 @@ return {
 			-- UI labels
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
 			b_mngy_ban_it = 'Ban It!',
-			b_mngy_only_straights = 'Only Straights can be played'
+			b_mngy_only_straights = 'Only Straights can be played',
+			k_mngy_themed_pack = 'Themed Pack',
 		},
 		labels = {
 			mngy_green_seal = 'Green Seal',

@@ -310,5 +310,24 @@ for i = 1, #enabled_challenges do
     assert(SMODS.load_file('content/challenges/' .. enabled_challenges[i] .. '.lua'))()
 end
 
+local enabled_packs = {
+	'refreshment',
+	'employment',
+	'intangible',
+	'black_market',
+	'space_explorer',
+	'empty',
+	'supernatural',
+	'roadtrip',
+	'hidden_past',
+	'spooky',
+	'art',
+	'schooled'
+}
+
+for i = 1, #enabled_packs do
+    assert(SMODS.load_file('content/packs/' .. enabled_packs[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion

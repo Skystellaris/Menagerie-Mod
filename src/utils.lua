@@ -438,3 +438,28 @@ function Menagerie.force_shop()
         end
     }))
 end
+
+function Menagerie.themed_list(pulls, rare)
+    local text = {}
+    local text_parsed = {}
+
+    for _, v in ipairs(pulls) do
+        if G.P_CENTERS[v] then
+            text[#text + 1] = localize { type = 'name_text', set = 'Joker', key = v }
+        end
+    end
+    text[#text+1] = '{C:dark_edition}' .. localize { type = 'name_text', set = 'Joker', key = rare }
+
+    for _, v in ipairs(text) do
+        text_parsed[#text_parsed + 1] = loc_parse_string(v)
+    end
+
+    G.localization.descriptions.Other['mngy_themed_contents'] = G.localization.descriptions.Other['mngy_themed_contents'] or {}
+    G.localization.descriptions.Other['mngy_themed_contents'].text = text
+    G.localization.descriptions.Other['mngy_themed_contents'].text_parsed = text_parsed
+
+    return {
+        set = 'Other',
+        key = 'mngy_themed_contents'
+    }
+end

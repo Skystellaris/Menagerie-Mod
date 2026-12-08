@@ -217,3 +217,43 @@ SMODS.Sound {
 }
 
 --#endregion
+
+--#region Prototypes
+
+Menagerie.ThemedBooster = SMODS.Booster:extend {
+	kind = 'Themed',
+	group_key = 'k_mngy_themed_pack',
+	weight = 0.3,
+	atlas = 'mngy_placeholders',
+    pos = { x = 2, y = 3 },
+    config = {
+        extra = 2,
+        choose = 1
+    },
+
+	standard_pulls = {
+		'j_joker',
+		'j_greedy_joker',
+		'j_lusty_joker',
+		'j_wrathful_joker',
+		'j_gluttenous_joker'
+	},
+	rare_pull = 'j_mngy_envious',
+
+    loc_vars = function(self, info_queue, card)
+		info_queue[#info_queue+1] = Menagerie.themed_list(self.standard_pulls, self.rare_pull)
+        return { vars = { math.min(card.ability.choose + (G.GAME.modifiers.booster_choice_mod or 0), math.max(1, card.ability.extra + (G.GAME.modifiers.booster_size_mod or 0))), math.max(1, card.ability.extra + (G.GAME.modifiers.booster_size_mod or 0)) } }
+    end,
+
+	create_card = function(self, card, i)
+		local key = pseudorandom_element(self.standard_pulls, 'mngy_themed_standard_'..i) -- Currently does not block on purpose
+
+		if pseudorandom('mngy_themed_rare_'..i) > 0.997 then
+			key = self.rare_pull
+		end
+
+        return SMODS.create_card({ key = key, area = G.pack_cards, skip_materialize = true })
+    end,
+}
+
+--#endregion
