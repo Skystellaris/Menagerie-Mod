@@ -9,7 +9,8 @@ SMODS.Joker {
         extra = {
             levels = 1,
             rounds = 2,
-            hand = 'Two Pair'
+            hand = 'Two Pair',
+            scalar = 1
         }
     },
     attributes = {
@@ -34,7 +35,13 @@ SMODS.Joker {
         end
 
         if context.end_of_round and context.main_eval and not context.blueprint then
-            card.ability.extra.rounds = card.ability.extra.rounds - 1
+            SMODS.scale_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = "rounds",
+                scalar_value = "scalar",
+                operation = "-",
+                no_message = true,
+            })
             if card.ability.extra.rounds <= 0 then
                 SMODS.destroy_cards(card, { pinch_anim = true })
                 return {

@@ -7,7 +7,8 @@ SMODS.Joker {
     eternal_compat = false,
     config = {
         extra = {
-            retriggers = 5
+            retriggers = 5,
+            scalar = 1
         }
     },
     attributes = {
@@ -35,11 +36,21 @@ SMODS.Joker {
         end
 
         if context.after and not context.blueprint then
-            card.ability.extra.retriggers = card.ability.extra.retriggers - 1
+            SMODS.scale_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = "retriggers",
+                scalar_value = "scalar",
+                operation = "-",
+                no_message = true,
+            })
             if card.ability.extra.retriggers <= 0 then
                 SMODS.destroy_cards(card, {pinch_anim = true})
                 return {
                     message = localize('k_drank_ex')
+                }
+            else
+                return {
+                    message = card.ability.extra.retriggers .. ''
                 }
             end
         end

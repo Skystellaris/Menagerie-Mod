@@ -100,6 +100,10 @@ function SMODS.add_to_pool(prototype_obj, args)
         end
     end
 
+    if prototype_obj.set == 'Joker' and G.GAME.modifiers.mngy_only_food and not SMODS.has_attribute(prototype_obj, 'food') then
+        ret = false
+    end
+
     return ret
 end
 
@@ -421,6 +425,10 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
     if G.GAME then
         if G.GAME.modifiers.mngy_error and SMODS.ConsumableTypes[card.ability.set] and not card.edition then
             card:set_edition(SMODS.poll_edition({guaranteed = true}))
+        end
+
+        if G.GAME.modifiers.mngy_only_food and card:has_attribute('food') then
+            card:set_perishable(true)
         end
     end
 
