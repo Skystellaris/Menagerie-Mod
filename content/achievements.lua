@@ -94,17 +94,24 @@ SMODS.Achievement {
     end
 }
 
---[[ SMODS.Achievement {
+SMODS.Achievement {
     key = 'rainbow',
     hidden_text = true,
     hidden_name = false,
     bypass_all_unlocked = true,
     unlock_condition = function(self, args)
-        if args.type == "modify_deck" then
-            return true
+        if args.type == "mngy_modify_seal" then
+            local seal_types = {}
+            for _, v in pairs(G.playing_cards) do
+                if v.seal then
+                    seal_types[v.seal] = true
+                end
+            end
+
+            return SMODS.table_size(seal_types) >= 6
         end
     end
-} ]]
+}
 
 SMODS.Achievement {
     key = 'perfection',

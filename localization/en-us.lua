@@ -1892,7 +1892,7 @@ return {
 			ach_mngy_fruit_hidden = 'Nothing could be sweeter',
 			ach_mngy_empty_hidden = 'Not quite Empty',
 			ach_mngy_locked_in_hidden = 'Lock it in',
-			ach_mngy_rainbow_hidden = '7 {st:black}Souls{} Seals',
+			ach_mngy_rainbow_hidden = 'Indigo-less Seals',
 			ach_mngy_perfection_hidden = 'The Perfect Solo Run',
 			ach_mngy_sinful_hidden = 'Such common sins...',
 			ach_mngy_rocks_hidden = 'Suit-based Excavation',

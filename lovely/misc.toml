@@ -1,0 +1,21 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = '''
+if self.ability.name == 'Gold Card' and self.seal == 'Gold' and self.playing_card then 
+    check_for_unlock({type = 'double_gold'})
+end
+self:set_cost()
+'''
+position = "after"
+match_indent = true
+payload = '''
+if G.STAGE == G.STAGES.RUN and self.seal and self.playing_card then
+    check_for_unlock({ type = 'mngy_modify_seal' })
+end
+'''
