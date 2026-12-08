@@ -1874,7 +1874,7 @@ return {
 			ach_mngy_fruit = 'Have Lemnia or Concord give a Negative Edition',
 			ach_mngy_empty = 'Have 5 Jokers with the Empty modifier',
 			ach_mngy_locked_in = 'Win a Gold Stake run with 5 Eternal Jokers',
-			ach_mngy_rainbow = 'Have 7 different Seals in the Deck at once',
+			ach_mngy_rainbow = 'Have 6 different Seals in the Deck at once',
 			ach_mngy_perfection = 'Win a run on the Perfection Deck while never having more than 1 Joker',
 			ach_mngy_sinful = 'Have Greedy, Lusty, Wrathful, Gluttonous, and Envious Joker all at once',
 			ach_mngy_rocks = 'Have Arrowhead, Rough Gem, Bloodstone, Onyx Agate, and Bright Geode all at once',
