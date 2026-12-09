@@ -1481,9 +1481,9 @@ return {
 			v_mngy_feast = {
 				name = 'Feast',
 				text = {
-					'{C:attention}Packs{}, {C:attention}Vouchers{}, and',
-					'{C:attention}Food Jokers{} in the Shop',
-					'are {C:money}$#1#{} less'
+					'The first {C:attention}#1#{} bought',
+					'items in every Shop',
+					'are {C:money}free{}'
 				}
 			},
 

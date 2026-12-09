@@ -20,7 +20,7 @@ SMODS.Voucher {
             G.GAME.mngy_rations_purchase = false
         end
 
-        if ((context.buying_card and context.card.config.center_key ~= 'v_mngy_rations') or (context.open_booster and context.from_shop)) and not G.GAME.mngy_rations_purchase then
+        if ((context.buying_card and context.card.config.center_key ~= 'v_mngy_rations') or (context.open_booster and context.from_shop)) and not G.GAME.mngy_rations_purchase and not G.GAME.used_vouchers['v_mngy_feast'] then
             G.GAME.mngy_rations_purchase = true
             for _, v in pairs(G.shop_jokers.cards) do
                 v.mngy_rations = nil
@@ -36,13 +36,12 @@ SMODS.Voucher {
             end
         end
 
-        if context.modify_shop_card and not G.GAME.mngy_rations_purchase then
-            print('getting hit')
+        if context.modify_shop_card and not G.GAME.mngy_rations_purchase and not G.GAME.used_vouchers['v_mngy_feast'] then
             context.card.mngy_rations = card.ability.extra.decrease
             context.card:set_cost()
         end
 
-        if context.starting_shop and not G.GAME.mngy_rations_purchase then
+        if context.starting_shop and not G.GAME.mngy_rations_purchase and not G.GAME.used_vouchers['v_mngy_feast'] then
             for _, v in pairs(G.shop_booster.cards) do
                 v.mngy_rations = card.ability.extra.decrease
                 v:set_cost()

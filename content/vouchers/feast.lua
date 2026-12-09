@@ -5,7 +5,8 @@ SMODS.Voucher {
     requires = {'v_mngy_rations'},
     config = {
         extra = {
-            decrease = 3
+            freebies = 3,
+            reset = 3
         }
     },
     attributes = {
@@ -13,40 +14,60 @@ SMODS.Voucher {
     },
 
     loc_vars = function(self, info_queue, card)
-        return { vars = { card.ability.extra.decrease } }
+        return { vars = { card.ability.extra.reset } }
     end,
 
     calculate = function(self, card, context)
-        if context.modify_shop_card and context.card:has_attribute('food') then
-            context.card.mngy_feast = card.ability.extra.decrease
+        if context.modify_shop_card and card.ability.extra.freebies > 0 then
+            context.card.mngy_feast = true
             context.card:set_cost()
         end
 
         if context.starting_shop then
             for _, v in pairs(G.shop_booster.cards) do
-                v.mngy_feast = card.ability.extra.decrease
+                v.mngy_feast = true
                 v:set_cost()
             end
             for _, v in pairs(G.shop_vouchers.cards) do
-                v.mngy_feast = card.ability.extra.decrease
+                v.mngy_feast = true
                 v:set_cost()
+            end
+        end
+
+        if context.ending_shop then
+            card.ability.extra.freebies = card.ability.extra.reset
+        end
+
+        if ((context.buying_card and context.card.config.center_key ~= 'v_mngy_feast') or (context.open_booster and context.from_shop)) and card.ability.extra.freebies > 0 then
+            card.ability.extra.freebies = card.ability.extra.freebies - 1
+            if card.ability.extra.freebies <= 0 then
+                for _, v in pairs(G.shop_jokers.cards) do
+                    v.mngy_feast = nil
+                    v:set_cost()
+                end
+                for _, v in pairs(G.shop_booster.cards) do
+                    v.mngy_feast = nil
+                    v:set_cost()
+                end
+                for _, v in pairs(G.shop_vouchers.cards) do
+                    v.mngy_feast = nil
+                    v:set_cost()
+                end
             end
         end
     end,
 
     redeem = function(self, card)
         for _, v in pairs(G.shop_jokers.cards) do
-            if v:has_attribute('food') then
-                v.mngy_feast = card.ability.extra.decrease
-                v:set_cost()
-            end
+            v.mngy_feast = true
+            v:set_cost()
         end
         for _, v in pairs(G.shop_booster.cards) do
-            v.mngy_feast = card.ability.extra.decrease
+            v.mngy_feast = true
             v:set_cost()
         end
         for _, v in pairs(G.shop_vouchers.cards) do
-            v.mngy_feast = card.ability.extra.decrease
+            v.mngy_feast = true
             v:set_cost()
         end
     end

@@ -489,7 +489,7 @@ function Card:set_cost_value()
         self.cost = math.max(self.cost - self.mngy_rations, 0)
     end
     if self.mngy_feast then
-        self.cost = math.max(self.cost - self.mngy_feast, 0)
+        self.cost = 0
     end
 end
 
