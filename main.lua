@@ -204,7 +204,7 @@ local enabled_consumables = {
 	-- Planets
 	'falling_star',
 	'sedna',
-	'rogue_planet',
+	'makemake',
 }
 
 for i = 1, #enabled_consumables do
@@ -263,7 +263,7 @@ local enabled_tags = {
 	'think',
 	'overpacked',
 	'double_bag',
-	-- 'theme',
+	'theme',
 }
 
 for i = 1, #enabled_tags do
@@ -303,7 +303,8 @@ local enabled_challenges = {
 	-- 'tournament_legal',
 	'meta_gaming',
 	'boss_rush',
-	-- 'countdown'
+	-- 'countdown',
+	'horrors'
 }
 
 for i = 1, #enabled_challenges do

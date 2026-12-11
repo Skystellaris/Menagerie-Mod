@@ -1,5 +1,5 @@
 SMODS.Consumable {
-    key = 'rogue_planet',
+    key = 'makemake',
     set = 'Planet',
     atlas = 'placeholders',
     pos = { x = 0, y = 2 },
@@ -10,7 +10,7 @@ SMODS.Consumable {
     cost = 3,
 
     use = function(self, card, area, copier)
-        G.GAME.mngy_rogue_levels = G.GAME.mngy_rogue_levels + 1
+        G.GAME.mngy_makemake_levels = G.GAME.mngy_makemake_levels + 1
     end,
 
     can_use = function(self, card)

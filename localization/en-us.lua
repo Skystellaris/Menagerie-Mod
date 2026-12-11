@@ -322,11 +322,12 @@ return {
 				}}
 			},
 
-			c_mngy_rogue_planet = {
-				name = 'Rogue Planet',
+			c_mngy_makemake = {
+				name = 'Makemake',
 				text = {
 					'{C:attention}+1{} level to the',
-					'{C:attention}next{} played Poker Hand'
+					'{C:attention}next{} played or',
+					'discarded Poker Hand'
 				}
 			}
 		},
@@ -1685,6 +1686,14 @@ return {
 					'Booster Pack Tags'
 				}
 			},
+
+			tag_mngy_theme = {
+				name = 'Theme Tag',
+				text = {
+                    "Gives a free",
+                    "{C:green}random {C:attention}Themed Pack",
+				}
+			}
 		},
 
 		Blind = {
@@ -2022,6 +2031,7 @@ return {
 			c_mngy_error = 'ERROR',
 			c_mngy_meta_gaming = 'Meta-Gaming',
 			c_mngy_boss_rush = 'Boss Rush',
+			c_mngy_horrors = 'The Horrors',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },

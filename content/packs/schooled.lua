@@ -5,7 +5,7 @@ Menagerie.ThemedBooster {
         'j_fibonacci',
         'j_flash',
         'j_certificate',
-        'j_apprentice',
+        'j_mngy_apprentice',
         'j_blackboard',
     },
     rare_pull = 'j_brainstorm',

@@ -230,6 +230,9 @@ Menagerie.ThemedBooster = SMODS.Booster:extend {
         extra = 2,
         choose = 1
     },
+	attributes = {
+		'mngy_themed'
+	},
 
 	standard_pulls = {
 		'j_joker',
