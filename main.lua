@@ -303,7 +303,8 @@ local enabled_challenges = {
 	-- 'tournament_legal',
 	'meta_gaming',
 	'boss_rush',
-	-- 'countdown'
+	-- 'countdown',
+	'horrors'
 }
 
 for i = 1, #enabled_challenges do

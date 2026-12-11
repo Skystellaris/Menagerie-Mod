@@ -2031,6 +2031,7 @@ return {
 			c_mngy_error = 'ERROR',
 			c_mngy_meta_gaming = 'Meta-Gaming',
 			c_mngy_boss_rush = 'Boss Rush',
+			c_mngy_horrors = 'The Horrors',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
