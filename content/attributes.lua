@@ -8,3 +8,7 @@ SMODS.Attribute {
 SMODS.Attribute {
     key = 'mngy_shields'
 }
+
+SMODS.Attribute {
+    key = 'mngy_themed'
+}

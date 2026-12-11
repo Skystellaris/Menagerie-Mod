@@ -263,7 +263,7 @@ local enabled_tags = {
 	'think',
 	'overpacked',
 	'double_bag',
-	-- 'theme',
+	'theme',
 }
 
 for i = 1, #enabled_tags do

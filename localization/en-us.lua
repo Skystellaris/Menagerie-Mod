@@ -1686,6 +1686,14 @@ return {
 					'Booster Pack Tags'
 				}
 			},
+
+			tag_mngy_theme = {
+				name = 'Theme Tag',
+				text = {
+                    "Gives a free",
+                    "{C:green}random {C:attention}Themed Pack",
+				}
+			}
 		},
 
 		Blind = {
