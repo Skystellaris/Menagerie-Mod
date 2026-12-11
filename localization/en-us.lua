@@ -322,11 +322,12 @@ return {
 				}}
 			},
 
-			c_mngy_rogue_planet = {
-				name = 'Rogue Planet',
+			c_mngy_makemake = {
+				name = 'Makemake',
 				text = {
 					'{C:attention}+1{} level to the',
-					'{C:attention}next{} played Poker Hand'
+					'{C:attention}next{} played or',
+					'discarded Poker Hand'
 				}
 			}
 		},
