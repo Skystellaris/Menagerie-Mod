@@ -3,7 +3,7 @@ SMODS.Joker {
     atlas = 'placeholders',
     pos = { x = 1, y = 0 },
     rarity = 2,
-    cost = 3,
+    cost = 6,
     config = {
         extra = {
             decrease = -1
@@ -37,6 +37,22 @@ SMODS.Joker {
                 }
             })
             card:set_cost()
+        end
+    end,
+
+    add_to_deck = function(self, card, from_debuff)
+        if G.STATE == G.STATES.SHOP then
+            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase or 0
+            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase - card.sell_cost
+            calculate_reroll_cost(true)
+        end
+    end,
+
+    remove_from_deck = function(self, card, from_debuff)
+        if G.STATE == G.STATES.SHOP then
+            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase or 0
+            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase + card.sell_cost
+            calculate_reroll_cost(true)
         end
     end,
 }

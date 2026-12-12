@@ -1606,7 +1606,7 @@ return {
 					'give {C:attention}every {C:dark_edition}Edition{},',
 					'and can {C:attention}upgrade{} Editions',
 					'when possible',
-					'{C:inactive,s:0.8}(Holo -> Polychrome; Foil -> Limited;', '{C:inactive,s:0.8}Ghost -> Negative)'
+					'{C:inactive,s:0.8}(Holo -> Polychrome; Foil -> Sleeved;', '{C:inactive,s:0.8}Ghost -> Negative)'
 				}
 			}
 		},
