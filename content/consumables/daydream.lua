@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'daydream',
     set = 'Tarot',
-    atlas = 'placeholders',
-    pos = { x = 1, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 2, y = 0 },
     config = {
         max_highlighted = 1,
         mod_conv = 'm_mngy_doodle'

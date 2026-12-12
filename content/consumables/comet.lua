@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'comet',
     set = 'Tarot',
-    atlas = 'placeholders',
-    pos = { x = 1, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 0, y = 0 },
     config = {
         max_highlighted = 3,
         suit_conv = 'mngy_Shields'

@@ -151,6 +151,13 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+	key = 'consumables',
+	path = 'Consumables.png',
+	px = 71,
+	py = 95
+}
+
+SMODS.Atlas {
 	key = 'ui_assets',
 	path = 'ui_assets.png',
 	px = 18,

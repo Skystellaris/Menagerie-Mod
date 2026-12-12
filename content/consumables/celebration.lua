@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'celebration',
     set = 'Tarot',
-    atlas = 'placeholders',
-    pos = { x = 1, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 3, y = 0 },
     config = {
         max_highlighted = 2,
         mod_conv = 'm_mngy_confetti'
