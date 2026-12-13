@@ -167,13 +167,15 @@ Menagerie.mod.calculate = function(self, context)
         end
     end
 
-    if context.create_shop_card and G.GAME.mngy_postcard_primed then
-        G.GAME.mngy_postcard_primed = nil
-        return {
-            shop_create_flags = {
-                key = 'j_mngy_postcard'
+    if context.create_shop_card then
+        if G.GAME.mngy_postcard_primed then
+            G.GAME.mngy_postcard_primed = nil
+            return {
+                shop_create_flags = {
+                    key = 'j_mngy_postcard'
+                }
             }
-        }
+        end
     end
 
     if context.pre_discard then
