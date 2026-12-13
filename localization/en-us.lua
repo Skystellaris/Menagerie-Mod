@@ -322,8 +322,8 @@ return {
 				}}
 			},
 
-			c_mngy_makemake = {
-				name = 'Makemake',
+			c_mngy_rogue_planet = {
+				name = 'Rogue Planet',
 				text = {
 					'{C:attention}+1{} level to the',
 					'{C:attention}next{} played or',

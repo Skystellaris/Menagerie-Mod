@@ -204,7 +204,7 @@ local enabled_consumables = {
 	-- Planets
 	'falling_star',
 	'sedna',
-	'makemake',
+	'rogue_planet',
 }
 
 for i = 1, #enabled_consumables do
