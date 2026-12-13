@@ -1695,7 +1695,7 @@ return {
 			},
 
 			tag_mngy_rogue = {
-				name = 'Rogue Tag',
+				name = 'Rogue Planet Tag',
 				text = {
 					'{C:attention}+1{} level to the',
 					'{C:attention}next{} played or',

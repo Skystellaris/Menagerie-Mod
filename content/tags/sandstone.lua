@@ -34,7 +34,7 @@ SMODS.Tag {
                         align = 'cm',
                     })
 
-                    tag.pos = { x = 1, y = 2 }
+                    tag.tag_sprite:set_sprite_pos({x = 1, y = 2})
                     tag:juice_up(0.3, 0.4)
                     play_sound('foil1', 1.2 + math.random() * 0.1, 0.4)
                     return true;
