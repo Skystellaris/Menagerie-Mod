@@ -1,8 +1,8 @@
 SMODS.Tag {
     key = 'wild',
     min_ante = 2,
-    atlas = 'tag_placeholder',
-    pos = { x = 0, y = 0 },
+    atlas = 'tags',
+    pos = { x = 2, y = 0 },
     attributes = {
         'hands',
         'enhancements',

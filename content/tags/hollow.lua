@@ -1,8 +1,8 @@
 SMODS.Tag {
     key = 'hollow',
     min_ante = 2,
-    atlas = 'tag_placeholder',
-    pos = { x = 0, y = 0 },
+    atlas = 'tags',
+    pos = { x = 3, y = 0 },
     attributes = {
         'generation',
         'joker'
