@@ -165,6 +165,15 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+    key = 'blinds',
+    path = "Blinds.png",
+    atlas_table = 'ANIMATION_ATLAS',
+    frames = 21,
+    px = 34,
+    py = 34
+}
+
+SMODS.Atlas {
 	key = 'ui_assets',
 	path = 'ui_assets.png',
 	px = 18,
@@ -192,15 +201,6 @@ SMODS.Atlas {
 	path = 'placeholders.png',
 	px = 71,
 	py = 95
-}
-
-SMODS.Atlas {
-    key = 'blind_placeholder',
-    path = "blind_placeholder.png",
-    atlas_table = 'ANIMATION_ATLAS',
-    frames = 21,
-    px = 34,
-    py = 34
 }
 
 --#endregion

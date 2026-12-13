@@ -5,8 +5,8 @@ SMODS.Blind {
     boss = {
         showdown = true
     },
-    atlas = 'blind_placeholder',
-    pos = { x = 0,  y = 0 },
+    atlas = 'blinds',
+    pos = { x = 0,  y = 9 },
     attributes = {
         'suit',
     },

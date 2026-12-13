@@ -8,8 +8,8 @@ SMODS.Blind {
     boss = {
         min = 1
     },
-    atlas = 'blind_placeholder',
-    pos = { x = 0,  y = 0 },
+    atlas = 'blinds',
+    pos = { x = 0,  y = 6 },
     attributes = {
         'suit',
         'mngy_shields',
