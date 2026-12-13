@@ -1,8 +1,8 @@
 SMODS.Tag {
     key = 'sandstone',
     min_ante = 2,
-    atlas = 'tag_placeholder',
-    pos = { x = 0, y = 0 },
+    atlas = 'tags',
+    pos = { x = 4, y = 0 },
     config = {
         dollars = 1,
         active = false
@@ -30,11 +30,11 @@ SMODS.Tag {
                         scale = 1,
                         hold = 0.3 / G.SETTINGS.GAMESPEED,
                         cover = tag.HUD_tag,
-                        cover_colour = G.C.GOLD,
+                        cover_colour = G.C.GREEN,
                         align = 'cm',
                     })
 
-                    -- tag.pos.y = tag.pos.y + 1
+                    tag.tag_sprite:set_sprite_pos({x = 1, y = 2})
                     tag:juice_up(0.3, 0.4)
                     play_sound('foil1', 1.2 + math.random() * 0.1, 0.4)
                     return true;

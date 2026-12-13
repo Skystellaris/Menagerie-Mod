@@ -1,7 +1,7 @@
 SMODS.Tag {
     key = 'chameleon',
     min_ante = 2,
-    atlas = 'tag_placeholder',
+    atlas = 'tags',
     pos = { x = 0, y = 0 },
     attributes = {
         'generation',

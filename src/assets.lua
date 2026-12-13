@@ -158,6 +158,13 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+	key = 'tags',
+	path = 'Tags.png',
+	px = 34,
+	py = 34
+}
+
+SMODS.Atlas {
 	key = 'ui_assets',
 	path = 'ui_assets.png',
 	px = 18,
@@ -185,13 +192,6 @@ SMODS.Atlas {
 	path = 'placeholders.png',
 	px = 71,
 	py = 95
-}
-
-SMODS.Atlas {
-	key = 'tag_placeholder',
-	path = 'tag_placeholder.png',
-	px = 34,
-	py = 34
 }
 
 SMODS.Atlas {

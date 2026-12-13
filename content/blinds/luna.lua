@@ -25,7 +25,7 @@ SMODS.Blind {
                         _c:juice_up()
                         SMODS.juice_up_blind()
                         play_sound('tarot2')
-                        self.triggered = true
+                        blind.triggered = true
                         return true
                     end
                 }))

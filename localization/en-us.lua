@@ -322,12 +322,11 @@ return {
 				}}
 			},
 
-			c_mngy_makemake = {
-				name = 'Makemake',
+			c_mngy_rogue_planet = {
+				name = 'Rogue Planet',
 				text = {
-					'{C:attention}+1{} level to the',
-					'{C:attention}next{} played or',
-					'discarded Poker Hand'
+					'Creates a',
+					'{C:attention}Rogue Tag{}',
 				}
 			}
 		},
@@ -1693,6 +1692,15 @@ return {
                     "Gives a free",
                     "{C:green}random {C:attention}Themed Pack",
 				}
+			},
+
+			tag_mngy_rogue = {
+				name = 'Rogue Planet Tag',
+				text = {
+					'{C:attention}+1{} level to the',
+					'{C:attention}next{} played or',
+					'discarded Poker Hand'
+				}
 			}
 		},
 
@@ -1706,10 +1714,29 @@ return {
 				}
 			},
 
+			bl_mngy_wolf = {
+				name = 'The Wolf',
+				text = {
+					'#1# in #2# chance to',
+					'return all discarded',
+					'cards to hand'
+				}
+			},
+
+			bl_mngy_split = {
+				name = 'The Split',
+				text = {
+					'Hands also use Discards,',
+					'Discards also use Hands'
+				}
+			},
+
 			bl_mngy_thread = {
 				name = 'The Thread',
 				text = {
-					
+					'Discarding destroys an',
+					'equal amount of random',
+					'cards in the Deck'
 				}
 			},
 

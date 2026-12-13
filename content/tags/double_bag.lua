@@ -1,8 +1,8 @@
 SMODS.Tag {
     key = 'double_bag',
     min_ante = 2,
-    atlas = 'tag_placeholder',
-    pos = { x = 0, y = 0 },
+    atlas = 'tags',
+    pos = { x = 2, y = 1 },
     attributes = {
         'tag'
     },

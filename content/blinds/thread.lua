@@ -27,6 +27,7 @@ SMODS.Blind {
                 table.insert(cards_to_destroy, _c)
             end
             SMODS.destroy_cards(cards_to_destroy)
+            blind.triggered = true
         end
     end,
 }

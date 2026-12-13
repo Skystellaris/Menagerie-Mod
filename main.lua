@@ -204,7 +204,7 @@ local enabled_consumables = {
 	-- Planets
 	'falling_star',
 	'sedna',
-	'makemake',
+	'rogue_planet',
 }
 
 for i = 1, #enabled_consumables do
@@ -264,6 +264,9 @@ local enabled_tags = {
 	'overpacked',
 	'double_bag',
 	'theme',
+	-- 'rewind',
+	-- 'magic_trick',
+	'rogue'
 }
 
 for i = 1, #enabled_tags do
@@ -272,6 +275,8 @@ end
 
 local enabled_blinds = {
 	'ocelot',
+	'wolf',
+	'split',
 	'thread',
 	'sol',
 	'luna',
