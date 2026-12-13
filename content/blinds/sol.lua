@@ -11,7 +11,7 @@ SMODS.Blind {
         'hands',
         'enhancements'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('edda36'),
 
     after_scoring = function(self)
         local triggered = false

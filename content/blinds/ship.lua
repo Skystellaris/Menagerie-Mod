@@ -8,7 +8,7 @@ SMODS.Blind {
     atlas = 'blinds',
     pos = { x = 0,  y = 8 },
     attributes = {
-        'retriger'
+        'retrigger'
     },
-    boss_colour = HEX('909090')
+    boss_colour = HEX('72d2d3')
 }

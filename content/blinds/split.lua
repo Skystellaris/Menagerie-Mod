@@ -11,7 +11,7 @@ SMODS.Blind {
         'discard',
         'hands'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('74dc4a'),
 
     calculate = function(self, blind, context)
         if context.pre_discard and G.GAME.current_round.hands_left > 0 then

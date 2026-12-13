@@ -10,7 +10,7 @@ SMODS.Blind {
     attributes = {
         'hands'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('5e617b'),
 
     loc_vars = function(self)
         local num, den = SMODS.get_probability_vars(self, 1, 2, 'mngy_wolf')

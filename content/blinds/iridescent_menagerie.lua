@@ -10,7 +10,7 @@ SMODS.Blind {
     attributes = {
         'suit',
     },
-    boss_colour = HEX('909090'),
+    boss_colour = SMODS.Gradients['mngy_text_rainbow'],
 
     debuff_hand = function(self, cards, hand, handname, check)
         local unique_suits = {}

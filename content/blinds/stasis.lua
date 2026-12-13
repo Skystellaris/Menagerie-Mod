@@ -10,5 +10,5 @@ SMODS.Blind {
     attributes = {
         'hands'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('9f78e9'),
 }

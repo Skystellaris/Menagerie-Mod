@@ -14,7 +14,7 @@ SMODS.Blind {
         'suit',
         'mngy_shields',
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('7c12ba'),
 
     in_pool = function(self, args)
         return Menagerie.deck_has_shields()

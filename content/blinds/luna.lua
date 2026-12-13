@@ -11,7 +11,7 @@ SMODS.Blind {
         'discard',
         'enhancements'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('98c3b8'),
 
     calculate = function(self, blind, context)
         if context.discard then

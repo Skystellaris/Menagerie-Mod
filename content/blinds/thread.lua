@@ -11,7 +11,7 @@ SMODS.Blind {
         'discard',
         'destroy_cards'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('b38ec7'),
 
     calculate = function(self, blind, context)
         if context.pre_discard then

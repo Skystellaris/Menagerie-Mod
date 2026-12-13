@@ -10,7 +10,7 @@ SMODS.Blind {
     attributes = {
         'hands'
     },
-    boss_colour = HEX('909090'),
+    boss_colour = HEX('5a4e00'),
 
     calculate = function(self, blind, context)
         if context.before then
