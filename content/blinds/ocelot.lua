@@ -22,6 +22,7 @@ SMODS.Blind {
                     _c = pseudorandom_element(G.deck.cards, 'mngy_ocelot_'..x)
                 end
                 _c.mngy_marked_by_ocelot = true
+                blind.triggered = true
                 draw_card(G.deck, G.discard, nil, nil, nil, _c)
                 G.E_MANAGER:add_event(Event({
                     func = function()

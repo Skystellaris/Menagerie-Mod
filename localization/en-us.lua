@@ -1723,6 +1723,14 @@ return {
 				}
 			},
 
+			bl_mngy_split = {
+				name = 'The Split',
+				text = {
+					'Hands also use Discards,',
+					'Discards also use Hands'
+				}
+			},
+
 			bl_mngy_thread = {
 				name = 'The Thread',
 				text = {

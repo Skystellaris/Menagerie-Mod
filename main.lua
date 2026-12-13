@@ -276,6 +276,7 @@ end
 local enabled_blinds = {
 	'ocelot',
 	'wolf',
+	'split',
 	'thread',
 	'sol',
 	'luna',
