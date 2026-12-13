@@ -1714,6 +1714,15 @@ return {
 				}
 			},
 
+			bl_mngy_wolf = {
+				name = 'The Wolf',
+				text = {
+					'#1# in #2# chance to',
+					'return all discarded',
+					'cards to hand'
+				}
+			},
+
 			bl_mngy_thread = {
 				name = 'The Thread',
 				text = {
