@@ -43,7 +43,7 @@ SMODS.Consumable {
         local lowest_hand
         for k, v in pairs(G.GAME.hands) do
             if SMODS.is_poker_hand_visible(k) then
-                if v.level > 0 and (not lowest_level or lowest_level > v.level) then
+                if v.level > 1 and (not lowest_level or lowest_level > v.level) then
                     lowest_level = v.level
                     lowest_hand = k
                 end
@@ -64,7 +64,17 @@ SMODS.Consumable {
     end,
 
     can_use = function(self, card)
-        return true
+        local lowest_level
+        local lowest_hand
+        for k, v in pairs(G.GAME.hands) do
+            if SMODS.is_poker_hand_visible(k) then
+                if v.level > 1 and (not lowest_level or lowest_level > v.level) then
+                    lowest_level = v.level
+                    lowest_hand = k
+                end
+            end
+        end
+        return lowest_hand
     end,
 
     set_card_type_badge = function(self, card, badges)
