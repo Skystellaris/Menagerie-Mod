@@ -89,16 +89,8 @@ Menagerie.mod.calculate = function(self, context)
             G.GAME.pool_flags.mngy_secret_hand_played = true
         end
 
-        if G.GAME.mngy_rogue_levels > 0 then
-            G.E_MANAGER:add_event(Event({
-                func = function()
-                    G.GAME.mngy_rogue_levels = 0
-                    return true;
-                end
-            }))
-            return {
-                level_up = G.GAME.mngy_rogue_levels
-            }
+        for i = 1, #G.GAME.tags do
+            G.GAME.tags[i]:apply_to_run({ type = 'mngy_before', cards = context.full_hand })
         end
     end
 
@@ -181,18 +173,6 @@ Menagerie.mod.calculate = function(self, context)
     if context.pre_discard then
         for i = 1, #G.GAME.tags do
             G.GAME.tags[i]:apply_to_run({ type = 'mngy_pre_discard', cards = context.full_hand })
-        end
-
-        if G.GAME.mngy_rogue_levels > 0 then
-            local handname = G.FUNCS.get_poker_hand_info(G.hand.highlighted)
-            SMODS.upgrade_poker_hands({ hands = {handname}, G.GAME.mngy_rogue_levels })
-            G.E_MANAGER:add_event(Event({
-                func = function()
-                    G.GAME.mngy_rogue_levels = 0
-                    return true;
-                end
-            }))
-
         end
     end
 

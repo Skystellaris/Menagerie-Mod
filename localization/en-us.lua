@@ -325,9 +325,8 @@ return {
 			c_mngy_rogue_planet = {
 				name = 'Rogue Planet',
 				text = {
-					'{C:attention}+1{} level to the',
-					'{C:attention}next{} played or',
-					'discarded Poker Hand'
+					'Creates a',
+					'{C:attention}Rogue Tag{}',
 				}
 			}
 		},
@@ -1692,6 +1691,15 @@ return {
 				text = {
                     "Gives a free",
                     "{C:green}random {C:attention}Themed Pack",
+				}
+			},
+
+			tag_mngy_rogue = {
+				name = 'Rogue Tag',
+				text = {
+					'{C:attention}+1{} level to the',
+					'{C:attention}next{} played or',
+					'discarded Poker Hand'
 				}
 			}
 		},

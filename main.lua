@@ -264,6 +264,9 @@ local enabled_tags = {
 	'overpacked',
 	'double_bag',
 	'theme',
+	-- 'rewind',
+	-- 'magic_trick',
+	'rogue'
 }
 
 for i = 1, #enabled_tags do

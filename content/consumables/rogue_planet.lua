@@ -4,13 +4,28 @@ SMODS.Consumable {
     atlas = 'placeholders',
     pos = { x = 0, y = 2 },
     attributes = {
-        'hand_level',
+        'tag',
         'space'
     },
     cost = 3,
 
+    loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_TAGS['tag_mngy_rogue']
+    end,
+
     use = function(self, card, area, copier)
-        G.GAME.mngy_rogue_levels = G.GAME.mngy_rogue_levels + 1
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.25,
+            func = function()
+                add_tag(Tag('tag_mngy_rogue'))
+                play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
+                play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
+                card:juice_up()
+                return true;
+            end
+        }))
+        delay(0.3)
     end,
 
     can_use = function(self, card)
