@@ -195,13 +195,6 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
-	key = 'tag_placeholder',
-	path = 'tag_placeholder.png',
-	px = 34,
-	py = 34
-}
-
-SMODS.Atlas {
     key = 'blind_placeholder',
     path = "blind_placeholder.png",
     atlas_table = 'ANIMATION_ATLAS',

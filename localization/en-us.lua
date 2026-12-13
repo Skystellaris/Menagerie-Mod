@@ -1717,7 +1717,9 @@ return {
 			bl_mngy_thread = {
 				name = 'The Thread',
 				text = {
-					
+					'Discarding destroys an',
+					'equal amount of random',
+					'cards in the Deck'
 				}
 			},
 
