@@ -21,6 +21,7 @@ SMODS.Back {
 
     calculate = function(self, back, context)
         if context.starting_shop then
+            G.CONTROLLER.locks['mngy_retro'] = true
             G.E_MANAGER:add_event(Event({
                 func = function()
                     if #G.shop_booster.cards > 0 then
@@ -80,6 +81,7 @@ SMODS.Back {
                                     delay(0.4 * G.SPEEDFACTOR)
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
+                                            G.CONTROLLER.locks['mngy_retro'] = nil
                                             G.shop_booster:shuffle('mngy_retro')
                                             play_sound('cardSlide1', 1)
                                             return true
