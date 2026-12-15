@@ -265,7 +265,7 @@ local enabled_tags = {
 	'double_bag',
 	'theme',
 	-- 'rewind',
-	-- 'magic_trick',
+	'magic_trick',
 	'rogue'
 }
 

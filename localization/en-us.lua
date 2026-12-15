@@ -1694,6 +1694,14 @@ return {
 				}
 			},
 
+			tag_mngy_magic_trick = {
+				name = 'Magic Trick Tag',
+				text = {
+					'A random held {C:attention}Joker{} turns',
+					'into another random {C:attention}Joker'
+				}
+			},
+
 			tag_mngy_rogue = {
 				name = 'Rogue Planet Tag',
 				text = {
