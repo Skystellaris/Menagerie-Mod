@@ -1,0 +1,23 @@
+SMODS.Enhancement {
+    key = 'fossil_helix',
+    atlas = 'stone_static',
+    replace_base_card = true,
+    no_rank = true,
+    no_suit = true,
+    always_scores = true,
+    pos = { x = 5, y = 0 },
+    config = {
+        p_dollars = 3,
+        h_dollars = 1
+    },
+    attributes = {
+        'economy',
+        'mngy_fossil'
+    },
+
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.p_dollars, card.ability.h_dollars } }
+    end,
+
+    in_pool = function() return false end
+}

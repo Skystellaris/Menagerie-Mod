@@ -348,7 +348,8 @@ return {
 					'Gives {C:money}$10{} when {C:red}destroyed'},
 					{'{C:attention,E:1,s:1.1}Archaeopteryx',
 					'{C:green}1 in 2{} chance to create',
-					'a {C:tarot}Tarot{} Card when scored'}
+					'a {C:tarot}Tarot{} Card when scored',
+					'{C:inactive}(Must have room)'}
 				}
 			},
 		},
@@ -2048,6 +2049,7 @@ return {
 					'{C:attention,E:1}Archaeopteryx',
 					'{C:green}1 in 2{} chance to create',
 					'a {C:tarot}Tarot{} Card when scored',
+					'{C:inactive}(Must have room)',
 				}
 			},
 		},
