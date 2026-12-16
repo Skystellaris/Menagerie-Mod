@@ -798,6 +798,14 @@ return {
 				}
 			},
 
+			j_mngy_flower_patch = {
+				name = 'Flower Patch',
+				text = {
+					'{C:mult}+#1#{} mult if played hand',
+					'contains {C:attention}3 or more{} Suits'
+				}
+			},
+
 			-- Uncommon
 			j_mngy_magician = {
 				name = 'Magician',

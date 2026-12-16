@@ -46,7 +46,7 @@ local enabled_jokers = {
 	'robins_nest',
 	'ante_beats',
 	'mob_mentality',
-	-- 'flower_patch',
+	'flower_patch',
 	-- 'compressed'
 
 	-- Uncommons

@@ -1,7 +1,7 @@
 SMODS.Joker {
     key = 'mob_mentality',
     atlas = 'placeholders',
-    pos = { x = 1, y = 0 },
+    pos = { x = 0, y = 0 },
     rarity = 1,
     cost = 4,
     config = {
