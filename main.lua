@@ -45,7 +45,7 @@ local enabled_jokers = {
 	'cuckoo_egg',
 	'robins_nest',
 	'ante_beats',
-	-- 'mob_mentality',
+	'mob_mentality',
 	-- 'flower_patch',
 	-- 'compressed'
 

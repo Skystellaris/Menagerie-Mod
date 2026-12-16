@@ -787,6 +787,17 @@ return {
 				}
 			},
 
+			j_mngy_mob_mentality = {
+				name = 'Mob Mentality',
+				text = {
+					'Scored cards have a',
+					'{C:green}#1# in #2#{} chance to be',
+					'retriggered {C:attention}#3#{} time if',
+					'the previous scored card',
+					'shares a {C:attention}Rank{} or {C:attention}Suit'
+				}
+			},
+
 			-- Uncommon
 			j_mngy_magician = {
 				name = 'Magician',
