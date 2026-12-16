@@ -557,3 +557,17 @@ function SMODS.get_new_blind(blind_type)
     end
     return get_new_blind_ref(blind_type)
 end
+
+local can_calc = Card.can_calculate
+function Card:can_calculate(ignore_debuff, ignore_sliced)
+    local ret = can_calc(self, ignore_debuff, ignore_sliced)
+    if self.mngy_broken_prep then ret = false end
+    return ret
+end
+
+local stay_flipped = Blind.stay_flipped
+function Blind:stay_flipped(to_area, card, from_area)
+    local ret = stay_flipped(self, to_area, card, from_area)
+    if card.mngy_stone_joker_excavated then SMODS.to_area = G.jokers; card.mngy_stone_joker_excavated = nil end
+    return ret
+end

@@ -161,12 +161,14 @@ SMODS.Enhancement:take_ownership('stone', {
         extra = {
             sprite_state = 0,
             tracking_state = 0,
-            result = 'j_bloodstone'
+            result = 'joker',
+            result_sprite = 'j_bloodstone'
         }
     },
 
     loc_vars = function(self, info_queue, card)
-        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus } }
+        info_queue[#info_queue+1] = { set = 'Other', key = 'mngy_fossil_info' }
+        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus + (card.ability.perma_bonus or 0) } }
     end,
 
     calculate = function(self, card, context)
@@ -176,9 +178,20 @@ SMODS.Enhancement:take_ownership('stone', {
     end,
 
     set_ability = function(self, card, initial, delay_sprites)
-        local result_pool = {
-
-        }
+        local result = SMODS.poll_object({ pool = {{name = 'destroy', weight = 3}, {name = 'fossil', weight = 3}, {name = 'fossil_edition', weight = 3}, {name = 'joker', weight = 1}} })
+        card.ability.extra.result = result
+        if result == 'joker' then
+            local key = SMODS.poll_object({ type = 'Joker', attributes = { 'mngy_suit_rock' }, append = 'mngy_stone_create' })
+            card.ability.extra.result_sprite = key
+        else
+            local fossils = {
+                'm_mngy_fossil_trex',
+                -- 'm_mngy_fossil_helix',
+                -- 'm_mngy_fossil_bird',
+            }
+            local key = pseudorandom_element(fossils, 'mngy_stone_fossil_choice')
+            card.ability.extra.result_sprite = key
+        end
     end,
 
     set_sprites = function(self, card, front)
@@ -191,15 +204,16 @@ SMODS.Enhancement:take_ownership('stone', {
     end,
 })
 
+SMODS.draw_ignore_keys['mngy_under_stone'] = true
 SMODS.DrawStep {
     key = 'mngy_under_stone',
     order = -11,
     func = function(self, layer)
         --Draw the main part of the card
         if self.ability.name == 'Stone Card' and self.ability.extra and self.ability.extra.sprite_state == 3 and not self.children.mngy_under_stone then
-            local result_center = G.P_CENTERS[self.ability.extra.result]
+            local result_center = G.P_CENTERS[self.ability.extra.result_sprite]
             if result_center then
-                self.children.mngy_under_stone = Sprite(0, 0, G.CARD_W, G.CARD_H, SMODS.get_atlas(result_center.atlas or 'centers'), result_center.pos)
+                self.children.mngy_under_stone = Sprite(0, 0, G.CARD_W, G.CARD_H, SMODS.get_atlas(result_center.atlas or 'Joker'), result_center.pos)
                 self.children.mngy_under_stone.states.hover = self.states.hover
                 self.children.mngy_under_stone.states.click = self.states.click
                 self.children.mngy_under_stone.states.drag = self.states.drag

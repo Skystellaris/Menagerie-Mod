@@ -461,16 +461,52 @@ end
 function Menagerie.excavate_card(card)
     card.ability.extra.tracking_state = card.ability.extra.tracking_state + 1
     if card.ability.extra.tracking_state >= 4 then
-        local result_center = G.P_CENTERS[card.ability.extra.result]
-        if result_center then
-            if result_center.set == 'Joker' then
-                
-            end
-        else
+        card.mngy_broken_prep = true
+        card.ability.perma_bonus = card.ability.perma_bonus + 30
+        if card.ability.extra.result == 'destroy' then
             SMODS.destroy_cards(card)
+        else
+            local result_center = G.P_CENTERS[card.ability.extra.result_sprite]
+            if result_center then
+                G.E_MANAGER:add_event(Event({
+                    func = function()
+                        card:set_ability(result_center)
+                        card:juice_up()
+                        card.mngy_broken_prep = nil
+                        return true;
+                    end
+                }))
+                if card.ability.extra.result == 'joker' then
+                    card.mngy_stone_joker_excavated = true
+                    card:set_base(G.P_CARDS.empty)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            if card.children.front then
+                                card.children.front:remove()
+                                card.children.front = nil
+                            end
+                            if card.seal then
+                                card:set_seal(nil, true, true)
+                            end
+                            return true;
+                        end
+                    }))
+                end
+                if card.ability.extra.result == 'fossil_edition' then
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            card:set_edition(SMODS.poll_edition({guaranteed = true, key = 'mngy_stone_fossil_edition'}), true)
+                            return true;
+                        end
+                    }))
+                end
+            else -- Fallback just in case
+                SMODS.destroy_cards(card)
+            end
         end
     else
-        card.ability.bonus = card.ability.bonus - 10
+        card.ability.perma_bonus = card.ability.perma_bonus or 0
+         card.ability.perma_bonus =  card.ability.perma_bonus - 10
         G.E_MANAGER:add_event(Event({
             func = function()
                 card.ability.extra.sprite_state = card.ability.extra.sprite_state + 1

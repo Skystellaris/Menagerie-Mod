@@ -15,7 +15,8 @@ SMODS.Joker {
         'suit',
         'mngy_shields',
         'xchips',
-        'chance'
+        'chance',
+        'mngy_suit_rock'
     },
 
     loc_vars = function(self, info_queue, card)

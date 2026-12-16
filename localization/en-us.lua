@@ -264,13 +264,14 @@ return {
                 name="Stone Card",
                 text={
                     {"{C:chips}+#1#{} Chips",
-                    "no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks"},
+                    "no rank or suit."},
+					{"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks.",
+					"{C:chips}-10{} Chips per crack"},
 					{"Breaking open can:",
 					"- {C:red}Destroy{} this card,",
 					"- Turn into a {C:attention}Fossil Card{}",
-					"- Create a {C:attention}Suit-Rock{} Joker"}
+					"- Turn into a {C:attention}Suit-Rock{} Joker"}
                 },
             },
 
@@ -278,13 +279,14 @@ return {
                 name="Cracked Stone Card",
                 text={
                     {"{C:chips}+#1#{} Chips",
-                    "no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks"},
+                    "no rank or suit."},
+					{"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks.",
+					"{C:chips}-10{} Chips per crack"},
 					{"Breaking open can:",
 					"- {C:red}Destroy{} this card,",
 					"- Turn into a {C:attention}Fossil Card{}",
-					"- Create a {C:attention}Suit-Rock{} Joker"}
+					"- Turn into a {C:attention}Suit-Rock{} Joker"}
                 },
             },
 
@@ -292,13 +294,14 @@ return {
                 name="Crumbling Stone Card",
                 text={
                     {"{C:chips}+#1#{} Chips",
-                    "no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks"},
+                    "no rank or suit."},
+					{"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks.",
+					"{C:chips}-10{} Chips per crack"},
 					{"Breaking open can:",
 					"- {C:red}Destroy{} this card,",
 					"- Turn into a {C:attention}Fossil Card{}",
-					"- Create a {C:attention}Suit-Rock{} Joker"}
+					"- Turn into a {C:attention}Suit-Rock{} Joker"}
                 },
             },
 
@@ -306,15 +309,42 @@ return {
                 name="Broken Stone Card",
                 text={
                     {"{C:chips}+#1#{} Chips",
-                    "no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks"},
+                    "no rank or suit."},
+					{"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks.",
+					"{C:chips}-10{} Chips per crack"},
 					{"Breaking open can:",
 					"- {C:red}Destroy{} this card,",
 					"- Turn into a {C:attention}Fossil Card{}",
-					"- Create a {C:attention}Suit-Rock{} Joker"}
+					"- Turn into a {C:attention}Suit-Rock{} Joker"}
                 },
             },
+
+			m_mngy_fossil_trex = {
+				name = "Fossil Card",
+				text = {
+					'{C:attention,E:1}T-Rex',
+					'{X:mult,C:white}X#1#{} Mult'
+				}
+			},
+
+			m_mngy_fossil_helix = {
+				name = "Fossil Card",
+				text = {
+					'{C:attention,E:1}Ammonite',
+					'{C:money}$#1#{} when scored,',
+					'{C:money}$#2#{} when held in hand'
+				}
+			},
+
+			m_mngy_fossil_bird = {
+				name = "Fossil Card",
+				text = {
+					'{C:attention,E:1}Archaeopteryx',
+					'{C:green}1 in 2{} chance to create',
+					'a {C:tarot}Tarot{} Card when scored'
+				}
+			},
 		},
 
 		Tarot = {
@@ -1993,6 +2023,22 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				}
+			},
+
+			mngy_fossil_info = {
+				name = 'Fossil Card',
+				text = {
+					'{C:attention,E:1}T-Rex',
+					'{X:mult,C:white}X2{} Mult',
+					' ',
+					'{C:attention,E:1}Ammonite',
+					'{C:money}$3{} when scored,',
+					'{C:money}$1{} when held in hand',
+					' ',
+					'{C:attention,E:1}Archaeopteryx',
+					'{C:green}1 in 2{} chance to create',
+					'a {C:tarot}Tarot{} Card when scored',
 				}
 			},
 		},

@@ -180,6 +180,9 @@ local enabled_enhancements = {
 	'doodle',
 	'aurora',
 	'confetti',
+	'fossil_trex',
+	-- 'fossil_helix',
+	-- 'fossil_bird',
 }
 
 for i = 1, #enabled_enhancements do
