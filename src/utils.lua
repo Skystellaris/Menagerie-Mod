@@ -104,10 +104,14 @@ Menagerie.mod.calculate = function(self, context)
             if v:get_id() == 11 then
                 jack_tally = jack_tally + 1
             end
-            if jack_tally >= 4 then
-                check_for_unlock({ type = 'mngy_jacks' })
-                break
+
+            if v:has_attribute('mngy_fossil') then
+                SMODS.calculate_effect({ dollars = 10 }, v)
             end
+        end
+
+        if jack_tally >= 4 then
+            check_for_unlock({ type = 'mngy_jacks' })
         end
     end
 
@@ -187,6 +191,8 @@ Menagerie.mod.calculate = function(self, context)
             G.GAME.tags[i]:apply_to_run({ type = 'mngy_new_ante_apply' })
         end
     end
+
+
 end
 
 Menagerie.mod.menu_cards = function()

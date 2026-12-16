@@ -184,12 +184,7 @@ SMODS.Enhancement:take_ownership('stone', {
             local key = SMODS.poll_object({ type = 'Joker', attributes = { 'mngy_suit_rock' }, append = 'mngy_stone_create' })
             card.ability.extra.result_sprite = key
         else
-            local fossils = {
-                'm_mngy_fossil_trex',
-                -- 'm_mngy_fossil_helix',
-                -- 'm_mngy_fossil_bird',
-            }
-            local key = pseudorandom_element(fossils, 'mngy_stone_fossil_choice')
+            local key = SMODS.poll_object({ type = 'Enhanced', attributes = { 'mngy_fossil' }, append = 'mngy_stone_create' })
             card.ability.extra.result_sprite = key
         end
     end,

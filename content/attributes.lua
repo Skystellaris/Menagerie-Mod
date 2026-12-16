@@ -22,3 +22,7 @@ SMODS.Attribute {
         'j_rough_gem'
     }
 }
+
+SMODS.Attribute {
+    key = 'mngy_fossil'
+}

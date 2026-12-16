@@ -11,6 +11,7 @@ SMODS.Enhancement {
     },
     attributes = {
         'xmult',
+        'mngy_fossil'
     },
 
     loc_vars = function(self, info_queue, card)

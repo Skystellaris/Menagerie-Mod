@@ -2026,6 +2026,14 @@ return {
 				}
 			},
 
+			mngy_fossil_destroy = {
+				name = 'Destroyed Fossils',
+				text = {
+					'{C:red}Destroying{} this card',
+					'gives {C:money}$10'
+				}
+			},
+
 			mngy_fossil_info = {
 				name = 'Fossil Card',
 				text = {
