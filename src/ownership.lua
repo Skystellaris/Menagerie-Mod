@@ -168,7 +168,7 @@ SMODS.Enhancement:take_ownership('stone', {
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = { set = 'Other', key = 'mngy_fossil_info' }
-        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus + (card.ability.perma_bonus or 0) } }
+        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus } }
     end,
 
     calculate = function(self, card, context)

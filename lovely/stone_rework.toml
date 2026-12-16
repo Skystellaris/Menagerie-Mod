@@ -1,0 +1,17 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "self.ability.bonus = self.ability.bonus - old_center.config.bonus"
+position = "after"
+match_indent = true
+payload = '''
+if self.ability.mngy_bonus_decrease_tracker then
+    self.ability.bonus = self.ability.bonus + self.ability.mngy_bonus_decrease_tracker
+    self.ability.mngy_bonus_decrease_tracker = nil
+end
+'''

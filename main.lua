@@ -45,6 +45,9 @@ local enabled_jokers = {
 	'cuckoo_egg',
 	'robins_nest',
 	'ante_beats',
+	-- 'mob_mentality',
+	-- 'flower_patch',
+	-- 'compressed'
 
 	-- Uncommons
 	'magician',
@@ -91,6 +94,12 @@ local enabled_jokers = {
 	'flashlight',
 	'treasure_map',
 	'inspiration',
+	-- 'sea_bunny',
+	-- 'sea_mine',
+	-- 'blacklight',
+	-- 'seismograph',
+	-- 'birthday_clown',
+	-- 'ballpit',
 
 	-- Rares
 	'blind_justice',
@@ -119,6 +128,15 @@ local enabled_jokers = {
 	'keeping_beat',
 	'malware',
 	-- 'shooting_gallery',
+	-- 'backrooms',
+	-- 'almond_water'
+	-- 'wallpaper',
+	-- 'still_life',
+	-- 'comnedy_gold',
+	-- 'joker_exe',
+	-- 'medusa',
+	-- 'horse_racing',
+	-- 'straight_man',
 
 	-- Legendaries
 	'armstrong',

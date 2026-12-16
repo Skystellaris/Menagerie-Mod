@@ -468,7 +468,6 @@ function Menagerie.excavate_card(card)
     card.ability.extra.tracking_state = card.ability.extra.tracking_state + 1
     if card.ability.extra.tracking_state >= 4 then
         card.mngy_broken_prep = true
-        card.ability.perma_bonus = card.ability.perma_bonus + 30
         if card.ability.extra.result == 'destroy' then
             SMODS.destroy_cards(card)
         else
@@ -511,8 +510,8 @@ function Menagerie.excavate_card(card)
             end
         end
     else
-        card.ability.perma_bonus = card.ability.perma_bonus or 0
-         card.ability.perma_bonus =  card.ability.perma_bonus - 10
+        card.ability.bonus =  card.ability.bonus - 10
+        card.ability.mngy_bonus_decrease_tracker = (card.ability.mngy_bonus_decrease_tracker or 0) + 10
         G.E_MANAGER:add_event(Event({
             func = function()
                 card.ability.extra.sprite_state = card.ability.extra.sprite_state + 1
