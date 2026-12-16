@@ -323,26 +323,32 @@ return {
 			m_mngy_fossil_trex = {
 				name = "Fossil Card",
 				text = {
-					'{C:attention,E:1}T-Rex',
-					'{X:mult,C:white}X#1#{} Mult'
+					{'No rank or suit,',
+					'Gives {C:money}$10{} when {C:red}destroyed'},
+					{'{C:attention,E:1,s:1.1}T-Rex',
+					'{X:mult,C:white}X#1#{} Mult'}
 				}
 			},
 
 			m_mngy_fossil_helix = {
 				name = "Fossil Card",
 				text = {
-					'{C:attention,E:1}Ammonite',
+					{'No rank or suit,',
+					'Gives {C:money}$10{} when {C:red}destroyed'},
+					{'{C:attention,E:1,s:1.1}{C:attention,E:1,s:1.1}Ammonite',
 					'{C:money}$#1#{} when scored,',
-					'{C:money}$#2#{} when held in hand'
+					'{C:money}$#2#{} when held in hand'}
 				}
 			},
 
 			m_mngy_fossil_bird = {
 				name = "Fossil Card",
 				text = {
-					'{C:attention,E:1}Archaeopteryx',
+					{'No rank or suit,',
+					'Gives {C:money}$10{} when {C:red}destroyed'},
+					{'{C:attention,E:1,s:1.1}Archaeopteryx',
 					'{C:green}1 in 2{} chance to create',
-					'a {C:tarot}Tarot{} Card when scored'
+					'a {C:tarot}Tarot{} Card when scored'}
 				}
 			},
 		},
@@ -2026,17 +2032,12 @@ return {
 				}
 			},
 
-			mngy_fossil_destroy = {
-				name = 'Destroyed Fossils',
-				text = {
-					'{C:red}Destroying{} this card',
-					'gives {C:money}$10'
-				}
-			},
-
 			mngy_fossil_info = {
 				name = 'Fossil Card',
 				text = {
+					'No rank or suit,',
+					'Gives {C:money}$10{} when {C:red}destroyed',
+					' ',
 					'{C:attention,E:1}T-Rex',
 					'{X:mult,C:white}X2{} Mult',
 					' ',
