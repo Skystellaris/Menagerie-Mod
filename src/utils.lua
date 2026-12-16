@@ -457,3 +457,27 @@ function Menagerie.themed_list(pulls, rare)
         key = 'mngy_themed_contents'
     }
 end
+
+function Menagerie.excavate_card(card)
+    card.ability.extra.tracking_state = card.ability.extra.tracking_state + 1
+    if card.ability.extra.tracking_state >= 4 then
+        local result_center = G.P_CENTERS[card.ability.extra.result]
+        if result_center then
+            if result_center.set == 'Joker' then
+                
+            end
+        else
+            SMODS.destroy_cards(card)
+        end
+    else
+        card.ability.bonus = card.ability.bonus - 10
+        G.E_MANAGER:add_event(Event({
+            func = function()
+                card.ability.extra.sprite_state = card.ability.extra.sprite_state + 1
+                card:set_sprite_state(card.ability.extra.sprite_state..'')
+                card:juice_up()
+                return true;
+            end
+        }))
+    end
+end

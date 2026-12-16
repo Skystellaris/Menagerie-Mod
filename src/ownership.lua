@@ -1,3 +1,4 @@
+-- Inspiration revert
 SMODS.Joker:take_ownership('brainstorm', {
         calculate = function(self, card, context)
             if context.modify_final_cashout and card.ability.mngy_inspired then
@@ -16,6 +17,7 @@ SMODS.Joker:take_ownership('brainstorm', {
     },
     true)
 
+-- Fashionista edits
 SMODS.Edition:take_ownership('foil', {
 
         loc_vars = function(self, info_queue, card)
@@ -120,3 +122,100 @@ SMODS.Consumable:take_ownership('wheel_of_fortune', {
     end
 },
 true)
+
+-- Stone Rework
+SMODS.Enhancement:take_ownership('stone', {
+    atlas = 'stone',
+    pos = { x = 0, y = 0 },
+    sprite_args = {
+        default_state = '0',
+        states = {
+            ['0'] = {
+                start_pos = { x = 0, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            ['1'] = {
+                start_pos = { x = 1, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            ['2'] = {
+                start_pos = { x = 2, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+            ['3'] = {
+                start_pos = { x = 3, y = 0 },
+                fps = 1,
+                frame_duration = 1
+            },
+        }
+    },
+    replace_base_card = true,
+    no_suit = true,
+    no_rank = true,
+    always_scores = true,
+    config = {
+        bonus = 50,
+        extra = {
+            sprite_state = 0,
+            tracking_state = 0,
+            result = 'j_bloodstone'
+        }
+    },
+
+    loc_vars = function(self, info_queue, card)
+        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus } }
+    end,
+
+    calculate = function(self, card, context)
+        if context.main_scoring and context.cardarea == G.play and card.repetition_trigger and not card.mngy_broken_prep then
+            Menagerie.excavate_card(card)
+        end
+    end,
+
+    set_ability = function(self, card, initial, delay_sprites)
+        local result_pool = {
+
+        }
+    end,
+
+    set_sprites = function(self, card, front)
+        G.E_MANAGER:add_event(Event({
+            func = function()
+                card:set_sprite_state(card.ability.extra.sprite_state .. '')
+                return true;
+            end
+        }))
+    end,
+})
+
+SMODS.DrawStep {
+    key = 'mngy_under_stone',
+    order = -11,
+    func = function(self, layer)
+        --Draw the main part of the card
+        if self.ability.name == 'Stone Card' and self.ability.extra and self.ability.extra.sprite_state == 3 and not self.children.mngy_under_stone then
+            local result_center = G.P_CENTERS[self.ability.extra.result]
+            if result_center then
+                self.children.mngy_under_stone = Sprite(0, 0, G.CARD_W, G.CARD_H, SMODS.get_atlas(result_center.atlas or 'centers'), result_center.pos)
+                self.children.mngy_under_stone.states.hover = self.states.hover
+                self.children.mngy_under_stone.states.click = self.states.click
+                self.children.mngy_under_stone.states.drag = self.states.drag
+                self.children.mngy_under_stone.states.collide.can = false
+                self.children.mngy_under_stone:set_role({major = self, role_type = 'Glued', draw_major = self})
+            end
+        end
+        if self.children.mngy_under_stone then
+            if (self.edition and self.edition.negative and (not self.delay_edition or self.delay_edition.negative)) then
+                self.children.mngy_under_stone:draw_shader('negative', nil, self.ARGS.send_to_shader)
+            elseif not self:should_draw_base_shader() then
+                -- Don't render base dissolve shader.
+            elseif not self.greyed then
+                self.children.mngy_under_stone:draw_shader('dissolve', nil, nil, nil, self.children.center)
+            end
+        end
+    end,
+    conditions = { vortex = false, facing = 'front' },
+}

@@ -258,7 +258,63 @@ return {
 					'Gives {X:red,C:white}X#1#{} per change',
 					'{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive} Mult)',
 				}
-			}
+			},
+
+            m_stone_0 = {
+                name="Stone Card",
+                text={
+                    {"{C:chips}+#1#{} Chips",
+                    "no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks"},
+					{"Breaking open can:",
+					"- {C:red}Destroy{} this card,",
+					"- Turn into a {C:attention}Fossil Card{}",
+					"- Create a {C:attention}Suit-Rock{} Joker"}
+                },
+            },
+
+            m_stone_1 = {
+                name="Cracked Stone Card",
+                text={
+                    {"{C:chips}+#1#{} Chips",
+                    "no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks"},
+					{"Breaking open can:",
+					"- {C:red}Destroy{} this card,",
+					"- Turn into a {C:attention}Fossil Card{}",
+					"- Create a {C:attention}Suit-Rock{} Joker"}
+                },
+            },
+
+            m_stone_2 = {
+                name="Crumbling Stone Card",
+                text={
+                    {"{C:chips}+#1#{} Chips",
+                    "no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks"},
+					{"Breaking open can:",
+					"- {C:red}Destroy{} this card,",
+					"- Turn into a {C:attention}Fossil Card{}",
+					"- Create a {C:attention}Suit-Rock{} Joker"}
+                },
+            },
+
+            m_stone_3 = {
+                name="Broken Stone Card",
+                text={
+                    {"{C:chips}+#1#{} Chips",
+                    "no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
+					"breaking open after {C:attention}4{} cracks"},
+					{"Breaking open can:",
+					"- {C:red}Destroy{} this card,",
+					"- Turn into a {C:attention}Fossil Card{}",
+					"- Create a {C:attention}Suit-Rock{} Joker"}
+                },
+            },
 		},
 
 		Tarot = {

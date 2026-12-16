@@ -151,6 +151,14 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+	key = 'stone',
+	path = 'Stone Layers.png',
+	px = 71,
+	py = 95,
+	atlas_table = 'STATE_ATLAS'
+}
+
+SMODS.Atlas {
 	key = 'consumables',
 	path = 'Consumables.png',
 	px = 71,
