@@ -97,7 +97,7 @@ local enabled_jokers = {
 	'sea_bunny',
 	'sea_mine',
 	'blacklight',
-	-- 'seismograph',
+	'seismograph',
 	-- 'birthday_clown',
 	-- 'ballpit',
 

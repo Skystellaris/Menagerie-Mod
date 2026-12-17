@@ -7,7 +7,8 @@ SMODS.Joker {
     blueprint_compat = false,
     attributes = {
         'edition',
-        'tarot'
+        'tarot',
+        'passive'
     },
 
     loc_vars = function(self, info_queue, card)

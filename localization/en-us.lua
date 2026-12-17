@@ -1338,6 +1338,14 @@ return {
 				}
 			},
 
+			j_mngy_seismograph = {
+				name = 'Seismograph',
+				text = {
+					'{C:attention}Stone Cards{} held in',
+					'hand are {C:attention}scored'
+				}
+			},
+
 			-- Rare
 			j_mngy_blind_justice = {
 				name = 'Blind Justice',
@@ -2096,19 +2104,9 @@ return {
 				name = 'Fossil Card',
 				text = {
 					'No rank or suit,',
-					'Gives {C:money}$10{} when {C:red}destroyed',
-					' ',
-					'{C:attention,E:1}T-Rex',
-					'{X:mult,C:white}X2{} Mult',
-					' ',
-					'{C:attention,E:1}Ammonite',
-					'{C:money}$3{} when scored,',
-					'{C:money}$1{} when held in hand',
-					' ',
-					'{C:attention,E:1}Archaeopteryx',
-					'{C:green}1 in 2{} chance to create',
-					'a {C:tarot}Tarot{} Card when scored',
-					'{C:inactive}(Must have room)',
+					'Gives {C:money}$10{} when {C:red}destroyed.',
+					'{C:attention}Extra effect{} based on',
+					'type of Fossil'
 				}
 			},
 		},
