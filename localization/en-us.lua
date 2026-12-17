@@ -254,7 +254,7 @@ return {
 				name = 'Confetti Card',
 				text = {
 					'When scored, changes to a',
-					'random {C:attention)Suit{}.',
+					'random {C:attention}Suit{}.',
 					'Gives {X:red,C:white}X#1#{} per change',
 					'{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive} Mult)',
 				}
@@ -1343,6 +1343,14 @@ return {
 				text = {
 					'{C:attention}Stone Cards{} held in',
 					'hand are {C:attention}scored'
+				}
+			},
+
+			j_mngy_birthday_clown = {
+				name = 'Birthday Clown',
+				text = {
+					'{C:attention}Confetti Cards{} scale',
+					'{C:attention}twice{} as fast'
 				}
 			},
 
