@@ -181,10 +181,10 @@ SMODS.Enhancement:take_ownership('stone', {
         local result = SMODS.poll_object({ pool = {{name = 'destroy', weight = 3}, {name = 'fossil', weight = 3}, {name = 'fossil_edition', weight = 3}, {name = 'joker', weight = 1}} })
         card.ability.extra.result = result
         if result == 'joker' then
-            local key = SMODS.poll_object({ type = 'Joker', attributes = { 'mngy_suit_rock' }, append = 'mngy_stone_create' })
+            local key = SMODS.poll_object({ type = 'Joker', attributes = { 'mngy_suit_rock' }, append = 'mngy_stone_create', allow_duplicates = true })
             card.ability.extra.result_sprite = key
         else
-            local key = SMODS.poll_object({ type = 'Enhanced', attributes = { 'mngy_fossil' }, append = 'mngy_stone_create' })
+            local key = SMODS.poll_object({ type = 'Enhanced', attributes = { 'mngy_fossil' }, append = 'mngy_stone_create', allow_duplicates = true })
             card.ability.extra.result_sprite = key
         end
     end,
