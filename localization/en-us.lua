@@ -801,8 +801,18 @@ return {
 			j_mngy_flower_patch = {
 				name = 'Flower Patch',
 				text = {
-					'{C:mult}+#1#{} mult if played hand',
+					'{C:mult}+#1#{} Mult if played hand',
 					'contains {C:attention}3 or more{} Suits'
+				}
+			},
+
+			j_mngy_compressed = {
+				name = 'Compressed Joker',
+				text = {
+					'{X:mult,C:white}X#1#{} Mult.',
+					'Mult {C:attention}degrades',
+					'at end of round',
+					'{C:inactive,s:0.8}(Cannot go below X1)'
 				}
 			},
 

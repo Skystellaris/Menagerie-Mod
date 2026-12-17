@@ -47,7 +47,7 @@ local enabled_jokers = {
 	'ante_beats',
 	'mob_mentality',
 	'flower_patch',
-	-- 'compressed'
+	'compressed',
 
 	-- Uncommons
 	'magician',
