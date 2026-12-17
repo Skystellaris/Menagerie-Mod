@@ -1308,6 +1308,27 @@ return {
 				}
 			},
 
+			j_mngy_sea_bunny = {
+				name = 'Sea Bunny',
+				text = {
+					'Once per hand, {C:attention}trade{} a',
+					'random held {C:attention}Consumable{}',
+					'for another of the {C:attention}same type{}'
+				}
+			},
+
+			j_mngy_sea_mine = {
+				name = 'Sea Mine',
+				text = {
+					'{C:red,E:1}EXPLODES IN #1# SECONDS',
+					'{C:attention}Sell{} to defuse'
+				},
+				unlock = {
+					'A certain {C:attention}sea creature',
+					'can bring you this {C:dark_edition}special gift{}'
+				}
+			},
+
 			-- Rare
 			j_mngy_blind_justice = {
 				name = 'Blind Justice',
@@ -2126,6 +2147,7 @@ return {
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
 			b_mngy_ban_it = 'Ban It!',
 			b_mngy_only_straights = 'Only Straights can be played',
+			b_mngy_trade = 'TRADE',
 			k_mngy_themed_pack = 'Themed Pack',
 		},
 		labels = {

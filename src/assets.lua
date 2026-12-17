@@ -4,7 +4,9 @@ Menagerie.C = {
 	MNGY_MIDDLE  = HEX('FFABAB'), -- band blended between the other two
 	MNGY_OUTSIDE = HEX('FF6F91'), -- outer swirl
 
-	MNGY_SHIELDS_LC = HEX('804299')
+	MNGY_SHIELDS_LC = HEX('804299'),
+
+	MNGY_SEA_BUNNY_TRADE = HEX('10226e'),
 }
 
 SMODS.Gradient {
@@ -236,6 +238,11 @@ SMODS.Sound {
 SMODS.Sound {
 	key = 'combo_fail',
 	path = 'combo_fail.ogg'
+}
+
+SMODS.Sound {
+	key = 'explosion',
+	path = 'explosion.ogg'
 }
 
 --#endregion

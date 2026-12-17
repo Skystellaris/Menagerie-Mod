@@ -279,7 +279,7 @@ G.FUNCS.can_use_joker = function(e)
     if
         center.can_use and center:can_use(e.config.ref_table) and not G.CONTROLLER.locked
     then
-        e.config.colour = G.C.GREEN
+        e.config.colour = center.use_colour or G.C.GREEN
         e.config.button = "use_joker"
     else
         e.config.colour = G.C.UI.BACKGROUND_INACTIVE
