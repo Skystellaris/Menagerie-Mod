@@ -411,7 +411,9 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
             forced_key = 'c_mercury'
         end
     end
+
     local card = create_card_ref(_type, area, legendary, _rarity, skip_materialize, soulable, forced_key, key_append)
+
     if mngy_hodge_roll then
         SMODS.bypass_create_card_edition = nil
         G.GAME.mngy_suppress_sticker_rolls = nil
@@ -422,6 +424,7 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
             card:add_sticker(Menagerie.hodgepodge_get_guaranteed_sticker(card))
         end
     end
+
     if G.GAME then
         if G.GAME.modifiers.mngy_error and SMODS.ConsumableTypes[card.ability.set] and not card.edition then
             card:set_edition(SMODS.poll_edition({guaranteed = true}))
@@ -432,8 +435,15 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
         end
     end
 
-    if G.STAGE == G.STAGES.RUN and card.ability.set == 'Joker' then
-        G.GAME.mngy_seen_jokers[card.config.center_key] = true
+    if G.STAGE == G.STAGES.RUN then
+        if card.ability.set == 'Joker' then
+            G.GAME.mngy_seen_jokers[card.config.center_key] = true
+        end
+
+        local blacklights = SMODS.find_card('j_mngy_blacklight')
+        if card.ability.set == 'Tarot' and next(blacklights) and not card.edition and pseudorandom('mngy_blacklight') < #blacklights / 20 then
+            card:set_edition('e_negative')
+        end
     end
     return card
 end

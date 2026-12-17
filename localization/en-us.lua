@@ -1329,6 +1329,15 @@ return {
 				}
 			},
 
+			j_mngy_blacklight = {
+				name = 'Blacklight Joker',
+				text = {
+					'All {C:tarot}Tarot{} cards have a',
+					'{C:green}5%{} chance to become',
+					'{C:dark_edition}Negative'
+				}
+			},
+
 			-- Rare
 			j_mngy_blind_justice = {
 				name = 'Blind Justice',
