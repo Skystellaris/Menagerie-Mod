@@ -1,5 +1,5 @@
 SMODS.Back {
-    key = 'retro',
+    key = 'ball_cup',
     atlas = 'placeholders',
     pos = { x = 4, y = 2 },
     config = {
@@ -21,7 +21,7 @@ SMODS.Back {
 
     calculate = function(self, back, context)
         if context.starting_shop then
-            G.CONTROLLER.locks['mngy_retro'] = true
+            G.CONTROLLER.locks['mngy_ball_cup'] = true
             G.E_MANAGER:add_event(Event({
                 func = function()
                     if #G.shop_booster.cards > 0 then
@@ -65,7 +65,7 @@ SMODS.Back {
                                 func = function()
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
-                                            G.shop_booster:shuffle('mngy_retro')
+                                            G.shop_booster:shuffle('mngy_ball_cup')
                                             play_sound('cardSlide1', 0.85)
                                             return true
                                         end,
@@ -73,7 +73,7 @@ SMODS.Back {
                                     delay(0.4 * G.SPEEDFACTOR)
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
-                                            G.shop_booster:shuffle('mngy_retro')
+                                            G.shop_booster:shuffle('mngy_ball_cup')
                                             play_sound('cardSlide1', 1.15)
                                             return true
                                         end
@@ -81,8 +81,8 @@ SMODS.Back {
                                     delay(0.4 * G.SPEEDFACTOR)
                                     G.E_MANAGER:add_event(Event({
                                         func = function()
-                                            G.CONTROLLER.locks['mngy_retro'] = nil
-                                            G.shop_booster:shuffle('mngy_retro')
+                                            G.CONTROLLER.locks['mngy_ball_cup'] = nil
+                                            G.shop_booster:shuffle('mngy_ball_cup')
                                             play_sound('cardSlide1', 1)
                                             return true
                                         end

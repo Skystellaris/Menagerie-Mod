@@ -174,7 +174,7 @@ local enabled_decks = {
 	'mechanical',
 	'sunken',
 	'hollow',
-	'retro',
+	'ball_cup',
 	'tilled',
 	'strata',
 

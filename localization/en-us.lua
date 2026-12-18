@@ -199,8 +199,8 @@ return {
 				}
 			},
 
-			b_mngy_retro = {
-				name = 'Retro Deck',
+			b_mngy_ball_cup = {
+				name = 'Ball-Cup Deck',
 				text = {
 					'{C:attention}+#1#{} Boosters in Shop.',
 					'Shop Boosters are {C:attention}flipped{}',
