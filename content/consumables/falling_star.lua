@@ -64,5 +64,9 @@ SMODS.Consumable {
 
     can_use = function(self, card)
         return true
+    end,
+
+    set_card_type_badge = function(self, card, badges)
+        badges[#badges + 1] = create_badge(localize('k_planet_q'), get_type_colour(card.config.center or card.config, card), SMODS.ConsumableTypes.Planet.text_colour, 1.2)
     end
 }
