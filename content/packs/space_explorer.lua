@@ -7,7 +7,6 @@ Menagerie.ThemedBooster {
         'j_mngy_doppler',
         'j_constellation',
         'j_space',
-        'j_mngy_astral_projection',
         'j_mngy_stargazing',
     },
     rare_pull = 'j_mngy_moon_rabbit',
