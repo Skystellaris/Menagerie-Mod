@@ -28,7 +28,7 @@ SMODS.Challenge {
         end
 
         if context.setting_blind and context.blind.boss and not G.GAME.mngy_clown_car_bosses[context.blind.key] and G.GAME.round_resets.ante <= G.GAME.win_ante then
-            G.GAME.mngy_clown_car_primed = true
+            G.GAME.mngy_clown_car_primed = context.blind.key
         end
     end,
 
