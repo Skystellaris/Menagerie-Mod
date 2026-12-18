@@ -45,11 +45,18 @@ SMODS.Joker {
         for _, v in pairs(G.jokers.cards) do
             v.ability.mngy_egg_reg_track = v.ability.extra_value or 0
         end
+
+        for _, v in pairs(G.consumeables.cards) do
+            v.ability.mngy_egg_reg_track = v.ability.extra_value or 0
+        end
     end,
 
     remove_from_deck = function(self, card, from_debuff)
         if not next(SMODS.find_card('j_mngy_egg_registry')) then
             for _, v in pairs(G.jokers.cards) do
+                v.ability.mngy_egg_reg_track = nil
+            end
+            for _, v in pairs(G.consumeables.cards) do
                 v.ability.mngy_egg_reg_track = nil
             end
         end

@@ -1507,8 +1507,8 @@ return {
 			j_mngy_egg_registry = {
 				name = 'Egg Registry',
 				text = {
-					'When a Joker would gain',
-					'{C:attention}sell value{}, this Joker',
+					'When a Joker or Consumable',
+					'would gain {C:attention}sell value{}, this Joker',
 					'gains {C:attention}sell value{} instead.',
 					'Gives {X:mult,C:white}X#1#{} Mult for',
 					'each {C:money}${} of {C:attention}sell value',
