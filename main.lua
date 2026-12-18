@@ -122,7 +122,7 @@ local enabled_jokers = {
 	'back_to_the_past',
 	'pot_of_gold',
 	'emergency_evac',
-	-- 'shining_star',
+	'shining_star',
 	'egg_registry',
 	'calculator',
 	'keeping_beat',
@@ -132,7 +132,7 @@ local enabled_jokers = {
 	-- 'almond_water'
 	-- 'wallpaper',
 	-- 'still_life',
-	-- 'comnedy_gold',
+	-- 'comedy_gold',
 	-- 'joker_exe',
 	-- 'medusa',
 	-- 'horse_racing',

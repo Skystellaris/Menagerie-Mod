@@ -1504,7 +1504,11 @@ return {
 
 			j_mngy_shining_star = {
 				name = 'Shining Star',
-				text = {}
+				text = {
+					'Scoring cards with {C:attention}Suits{}',
+					'unique to the scoring hand',
+					'give {X:mult,C:white}X#1#{} Mult'
+				},
 			},
 
 			j_mngy_egg_registry = {

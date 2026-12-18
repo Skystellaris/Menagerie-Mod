@@ -2,7 +2,7 @@ SMODS.Joker {
     key = 'seismograph',
     atlas = 'placeholders',
     pos = { x = 1,  y = 0 },
-    rarity = 3,
+    rarity = 2,
     cost = 7,
     attributes = {
         'enhancement',
