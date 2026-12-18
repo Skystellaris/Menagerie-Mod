@@ -22,10 +22,6 @@ SMODS.Joker {
 
     calculate = function(self, card, context)
         if context.starting_shop and card.sell_cost > 0 then
-            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase or 0
-            G.GAME.current_round.reroll_cost_increase = math.max(-G.GAME.current_round.reroll_cost, -card.sell_cost)
-            calculate_reroll_cost(true)
-
             SMODS.scale_card(card, {
                 ref_table = card.ability,
                 ref_value = "extra_value",
@@ -37,6 +33,10 @@ SMODS.Joker {
                 }
             })
             card:set_cost()
+
+            G.GAME.current_round.reroll_cost_increase = G.GAME.current_round.reroll_cost_increase or 0
+            G.GAME.current_round.reroll_cost_increase = math.max(-G.GAME.current_round.reroll_cost, -card.sell_cost)
+            calculate_reroll_cost(true)
         end
     end,
 
