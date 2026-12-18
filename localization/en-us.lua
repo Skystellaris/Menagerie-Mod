@@ -1558,7 +1558,9 @@ return {
 			j_mngy_armstrong = {
 				name = 'Armstrong',
 				text = {
-					'{C:attention}+1{} Consumable slot',
+					'{C:attention}+1{} Consumable slot for',
+					'every {C:attention}10 {C:inactive}[#1#] {C:tarot}Tarot{} cards',
+					'used while held.',
 					'An extra {C:tarot}Arcana Pack{}',
 					'spawns in each {C:attention}Shop'
 				},

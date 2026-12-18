@@ -13,17 +13,19 @@ SMODS.Joker {
     },
     config = {
         extra = {
-            c_slots = 1
+            c_slots = 0,
+            tarots_used = 0,
         }
     },
     attributes = {
         'shop',
-        'consumable_slot'
+        'consumable_slot',
+        'tarot'
     },
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue + 1] = G.P_CENTERS.p_arcana_normal_1
-        return { vars = { card.ability.extra.c_slots } }
+        return { vars = { card.ability.extra.tarots_used } }
     end,
 
     calculate = function(self, card, context)
@@ -36,10 +38,23 @@ SMODS.Joker {
                 end
             }))
         end
-    end,
 
-    add_to_deck = function(self, card, from_debuff)
-        G.consumeables:change_size(card.ability.extra.c_slots)
+        if context.using_consumeable and context.consumeable.ability.set == "Tarot" and not context.blueprint then
+            card.ability.extra.tarots_used = card.ability.extra.tarots_used + 1
+            SMODS.calculate_effect({ message = card.ability.extra.tarots_used .. '' }, card)
+            if card.ability.extra.tarots_used % 10 == 0 then
+                card.ability.extra.c_slots = card.ability.extra.c_slots + 1
+                G.E_MANAGER:add_event(Event({
+                    func = function()
+                        G.consumeables:change_size(1)
+                        return true;
+                    end
+                }))
+                return {
+                    message = localize('k_upgrade_ex')
+                }
+            end
+        end
     end,
 
     remove_from_deck = function(self, card, from_debuff)
