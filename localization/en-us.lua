@@ -1582,6 +1582,15 @@ return {
 				}
 			},
 
+			j_mngy_straight_man = {
+				name = 'The Straight Man',
+				text = {
+					'Each played {C:attention}2{}, {C:attention}3{}, {C:attention}4{},',
+					'and {C:attention}5{} gives {X:mult,C:white}X#1#{} Mult',
+					'when in a {C:attention}Straight'
+				}
+			},
+
 			-- Legendary
 			j_mngy_armstrong = {
 				name = 'Armstrong',

@@ -136,7 +136,7 @@ local enabled_jokers = {
 	-- 'joker_exe',
 	'medusa',
 	'horse_racing',
-	-- 'straight_man',
+	'straight_man',
 
 	-- Legendaries
 	'armstrong',
