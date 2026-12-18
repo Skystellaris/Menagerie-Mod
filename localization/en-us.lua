@@ -2299,6 +2299,7 @@ return {
 			ch_c_mngy_start_in_shop = { 'Run starts in the {C:attention}Shop' },
 			ch_c_mngy_boss_rush = { 'All {C:attention}Blinds{} are {C:red}Boss Blinds{}' },
 			ch_c_mngy_boss_slots = { '{C:attention}+1{} permanent Joker Slot when a unique {C:attention}Boss Blind{} is defeated' },
+			ch_c_mngy_balance = { 'Balance {C:blue}Chips{} and {C:red}Mult{} when calculating score for played hand' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},
