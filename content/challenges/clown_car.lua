@@ -2,7 +2,7 @@ SMODS.Challenge {
     key = 'clown_car',
     rules = {
         modifiers = {
-            { id = 'joker_slots', value = 1 },
+            { id = 'joker_slots', value = 0 },
         },
         custom = {
             { id = 'mngy_boss_slots' },
