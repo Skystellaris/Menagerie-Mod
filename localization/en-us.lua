@@ -141,17 +141,6 @@ return {
 				}
 			},
 
-			b_mngy_clown_car = {
-				name = 'Clown Car Deck',
-				text = {
-					'{C:red}#1#{} Joker Slots',
-					'{C:attention}+1{} permanent Joker Slot',
-					'when a unique {C:attention}Boss Blind{}',
-					'is defeated {C:attention}before{}',
-					'winning the run'
-				}
-			},
-
 			b_mngy_perfection = {
 				name = 'Perfection Deck',
 				text = {
@@ -2290,6 +2279,8 @@ return {
 			c_mngy_meta_gaming = 'Meta-Gaming',
 			c_mngy_boss_rush = 'Boss Rush',
 			c_mngy_horrors = 'The Horrors',
+			c_mngy_clown_car = 'Clown Car',
+			c_mngy_tilled = 'Tilled',
 		},
 		v_text = {
 			ch_c_mngy_no_win_ante = { '{C:red}No{} win ante' },
@@ -2307,6 +2298,7 @@ return {
 			ch_c_mngy_all_mercury = { 'All {C:planet}Planet{} cards are {C:attention,T:c_mercury}Mercury' },
 			ch_c_mngy_start_in_shop = { 'Run starts in the {C:attention}Shop' },
 			ch_c_mngy_boss_rush = { 'All {C:attention}Blinds{} are {C:red}Boss Blinds{}' },
+			ch_c_mngy_boss_slots = { '{C:attention}+1{} permanent Joker Slot when a unique {C:attention}Boss Blind{} is defeated' },
 
 			ch_m_winning_ante = { "Winning Ante: {C:attention}#1#" }
 		},

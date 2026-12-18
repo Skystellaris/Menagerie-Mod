@@ -8,6 +8,7 @@ SMODS.Challenge {
     deck = {
         type = 'Challenge Deck'
     },
+
     calculate = function(self, context)
         if context.end_of_round and context.main_eval and context.beat_boss then
             update_hand_text({ sound = 'button', volume = 0.7, pitch = 0.8, delay = 0.3 },

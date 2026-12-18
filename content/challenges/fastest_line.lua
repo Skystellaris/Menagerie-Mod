@@ -8,6 +8,7 @@ SMODS.Challenge {
     deck = {
         type = 'Challenge Deck'
     },
+
     calculate = function(self, context)
         if context.debuff_hand and not next(context.poker_hands['Straight']) then
             return {

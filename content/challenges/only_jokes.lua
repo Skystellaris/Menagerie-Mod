@@ -19,6 +19,7 @@ SMODS.Challenge {
             { id = 'v_illusion' },
         },
     },
+
     apply = function()
         for _, v in pairs(SMODS.ConsumableTypes) do
             G.GAME[v.key:lower() .. '_rate'] = 0

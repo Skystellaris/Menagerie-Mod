@@ -169,13 +169,11 @@ local enabled_decks = {
 	'null',
 	'cookie',
 	'splatterpaint',
-	'clown_car',
 	'perfection',
 	'mechanical',
 	'sunken',
 	'hollow',
 	'ball_cup',
-	'tilled',
 	'strata',
 
 	-- Scrapped
@@ -330,7 +328,9 @@ local enabled_challenges = {
 	'meta_gaming',
 	'boss_rush',
 	-- 'countdown',
-	'horrors'
+	'horrors',
+	'clown_car',
+	'tilled'
 }
 
 for i = 1, #enabled_challenges do
