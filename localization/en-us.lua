@@ -787,6 +787,18 @@ return {
 				}
 			},
 
+			j_mngy_special_delivery = {
+				name = 'Special Delivery',
+				text = {
+					'When acquired, select a',
+					'{C:tarot}Tarot{} to {C:planet}Planet{} card.',
+					'After {C:attention}#1#{} rounds, sell this',
+					'card to {C:attention}create{} the chosen card',
+                    "{C:inactive}(Currently {C:attention}#2#{C:inactive}/#1#)",
+					'{C:inactive,s:0.8}(Card to spawn: #3#)',
+				}
+			},
+
 			j_mngy_mob_mentality = {
 				name = 'Mob Mentality',
 				text = {
@@ -1212,15 +1224,6 @@ return {
 						'{C:attention}Bonus Cards{} have a {C:green}#4# in #5#',
 						'chance to give {C:money}$#6#{}'
 					}
-				}
-			},
-
-			j_mngy_package_delivery = {
-				name = 'Package Delivery',
-				text = {
-					'At end of round,',
-					'creates a random {C:attention}Consumable',
-					'{C:inactive}(Must have room)'
 				}
 			},
 
@@ -2150,7 +2153,8 @@ return {
 			k_mngy_crash = 'Crash...',
 			k_mngy_val_down = 'Value Down!',
 			k_mngy_blocked_ex = 'Blocked!',
-			k_mngy_delivery_ex = 'Special Delivery!',
+			k_mngy_delivery_ex = 'Package Delivered!',
+			k_mngy_order_placed_ex = 'Order Placed!',
 			k_mngy_posted_ex = 'Posted!',
 			k_mngy_infected_ex = 'Infected!',
 			k_mngy_banned_ex = 'Banned!',
@@ -2163,6 +2167,8 @@ return {
 			-- UI labels
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
 			b_mngy_ban_it = 'Ban It!',
+			b_mngy_delivery_header = 'Choose a Consumable to Order',
+			b_mngy_place_order = 'Place Order',
 			b_mngy_only_straights = 'Only Straights can be played',
 			b_mngy_trade = 'TRADE',
 			k_mngy_themed_pack = 'Themed Pack',
