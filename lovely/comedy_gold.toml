@@ -1,0 +1,31 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+# Remove hardcoded pool when Jackpot is active
+[[patches]]
+[patches.pattern]
+target   = 'card'
+pattern  = '''
+elseif self.seal == 'Gold' and not self.ability.extra_enhancement then
+    ret = ret +  3
+'''
+position = "after"
+payload  = '''
+local com_golds = SMODS.find_card('j_mngy_comedy_gold')
+if next(com_golds) then
+    for _, v in pairs(com_golds) do
+        if SMODS.pseudorandom_probability(v, 'mngy_com_gold_seal', v.ability.extra.prob, v.ability.extra.odds) then
+            ret = 0
+            SMODS.calculate_effect({ message = localize('k_mngy_bad_joke'), colour = G.C.RED }, v)
+            break
+        else
+            ret = ret * card.ability.extra.multiplier
+            SMODS.calculate_effect({ message = 'X' .. card.ability.extra.multiplier, colour = G.C.GOLD }, v)
+        end
+    end
+end
+'''
+match_indent = true
+times = 1

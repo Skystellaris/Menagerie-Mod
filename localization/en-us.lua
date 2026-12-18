@@ -1561,6 +1561,19 @@ return {
 				text = {}
 			},
 
+            j_mngy_medusa = {
+                name="Medusa",
+                text={
+                    {"All played {C:attention}face{} cards",
+                    "become {C:attention}Stone{} cards",
+                    "when scored"},
+					{"This card gains",
+					"{X:mult,C:white}X#1#{} Mult for every",
+					"card turned to Stone",
+					"{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive} Mult)"},
+                },
+            },
+
 			-- Legendary
 			j_mngy_armstrong = {
 				name = 'Armstrong',
@@ -2163,6 +2176,8 @@ return {
 			k_mngy_infected_ex = 'Infected!',
 			k_mngy_banned_ex = 'Banned!',
 			k_mngy_enhanced_ex = 'Enhanced!',
+			k_mngy_bad_joke = 'Bad joke...',
+			k_mngy_stone = 'Stone',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
