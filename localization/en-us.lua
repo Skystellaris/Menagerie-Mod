@@ -1574,6 +1574,14 @@ return {
                 },
             },
 
+			j_mngy_horse_racing = {
+				name = 'Horse Racing',
+				text = {
+					'{X:mult,C:white}X1{} Mult, {X:mult,C:white}X2{} Mult,',
+					'{X:mult,C:white}X3{} Mult, or {X:mult,C:white}X4{} Mult'
+				}
+			},
+
 			-- Legendary
 			j_mngy_armstrong = {
 				name = 'Armstrong',

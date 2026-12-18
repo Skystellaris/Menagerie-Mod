@@ -245,6 +245,11 @@ SMODS.Sound {
 	path = 'explosion.ogg'
 }
 
+SMODS.Sound {
+	key = 'horse',
+	path = 'horse.ogg'
+}
+
 --#endregion
 
 --#region Prototypes
