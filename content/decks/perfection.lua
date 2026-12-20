@@ -7,6 +7,7 @@ SMODS.Back {
         discards = -2
     },
     include_shields = true,
+    unlocked = false,
 
     loc_vars = function(self, info_queue, back)
         return { vars = { self.config.hands, self.config.discards } }
@@ -25,5 +26,14 @@ SMODS.Back {
         G.GAME.selected_back_key.initial_deck = {
             suits = { chosen_suit }
         }
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win_stake' then
+            local highest_win, lowest_win = get_deck_win_stake(nil)
+            if highest_win >= G.P_STAKES["stake_gold"].stake_level then
+                return true
+            end
+        end
     end
 }

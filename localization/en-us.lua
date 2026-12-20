@@ -33,6 +33,10 @@ return {
 				text = {
 					'{C:attention}+1{} hand size for',
 					'each empty {C:attention}Joker slot{}'
+				},
+				unlock = {
+					'Have a hand size',
+					'of at least {C:attention}12'
 				}
 			},
 
@@ -43,6 +47,10 @@ return {
 					'when a {C:attention}Boss Blind{} is defeated',
 					'{C:planet}Planet{} cards and {C:attention}Celestial Packs{}',
 					'cannot appear in the Shop'
+				},
+				unlock = {
+					'{C:attention}Level Up{} a Hand',
+					'to level {C:attention}10'
 				}
 			},
 
@@ -51,6 +59,9 @@ return {
 				text = {
 					'{C:red}#2#{} Joker Slot',
 					'Start with {C:attention,T:j_invisible}#1#'
+				},
+				unlock = {
+					'Lose a {C:attention}Joker Slot',
 				}
 			},
 
@@ -79,6 +90,10 @@ return {
 					'Starting Deck includes {C:mngy_shields}Shields{},',
 					'{C:attention}14{} random cards start',
 					'with one random {C:attention}modification{}'
+				},
+				unlock = {
+					'Discover all',
+					'{C:mngy_mod}Menagerie {C:tarot}Tarots'
 				}
 			},
 
@@ -104,6 +119,11 @@ return {
 					"every round",
 					"Deck contains only",
 					"{C:clubs}Clubs{} and {C:mngy_shields}Shields"
+				},
+				unlock = {
+					'Have a full Set of',
+					'{C:mngy_shields}Shield{} Cards in',
+					'the Deck'
 				}
 			},
 
@@ -112,6 +132,10 @@ return {
 				text = {
 					'{C:red}Destroyed{} Jokers',
 					'can no longer appear'
+				},
+				unlock = {
+					'Discover {C:attention}20',
+					'{C:mngy_mod}Menagerie{} Jokers'
 				}
 			},
 
@@ -120,6 +144,10 @@ return {
 				text = {
 					'All {C:attention}listed {C:green,E:1,S:1.1}probabilities',
 					'are set to {C:attention}0{}'
+				},
+				unlock = {
+					'Discover {C:attention}100',
+					'{C:mngy_mod}Menagerie{} Jokers'
 				}
 			},
 
@@ -128,6 +156,10 @@ return {
 				text = {
 					'All {C:attention}consumables{} give',
 					'{C:money}$#1#{} when used',
+				},
+				unlock = {
+					'Discover {C:attention}50',
+					'{C:mngy_mod}Menagerie{} Jokers'
 				}
 			},
 
@@ -138,6 +170,10 @@ return {
 					'When a {C:attention}Boss Blind{} is defeated,',
 					'a random Suit in your Deck',
 					'becomes {C:attention}another{} random suit'
+				},
+				unlock = {
+					'Discover {C:attention}75',
+					'{C:mngy_mod}Menagerie{} Jokers'
 				}
 			},
 
@@ -148,6 +184,10 @@ return {
 					"every round",
 					"Start with only",
 					"{C:attention}one{} random suit"
+				},
+				unlock = {
+					'Win a {C:money}Gold Stake{} run',
+					'on {C:attention}any{} deck'
 				}
 			},
 
@@ -168,6 +208,10 @@ return {
 					'{C:attention}+#1#{} Consumable Slots.',
 					'{C:attention}Jokers{} cannot appear',
 					'in the shop',
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_white}White Deck',
 				}
 			},
 
@@ -177,6 +221,10 @@ return {
 					'Start run with a {C:dark_edition}Negative {C:attention,T:j_splash}Splash{}.',
 					'{C:red}Discarded{} cards are sent to',
 					'the bottom of the {C:attention}Deck'
+				},
+				unlock = {
+					'Win a run',
+					'with {C:attention,T:j_splash}Splash'
 				}
 			},
 
@@ -185,6 +233,10 @@ return {
 				text = {
 					'{C:attention,T:mngy_empty,T_set:Other}Empty Jokers{} are {X:attention,C:white}#1#X{}',
 					'more likely to appear',
+				},
+				unlock = {
+					'Win a run',
+					'with an {C:attention,T:mngy_empty,T_set:Other}Empty Joker'
 				}
 			},
 
@@ -194,6 +246,10 @@ return {
 					'{C:attention}+#1#{} Boosters in Shop.',
 					'Shop Boosters are {C:attention}flipped{}',
 					'and {C:attention}shuffled{}'
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_hodgepodge}Hodgepodge Deck',
 				}
 			},
 
@@ -214,6 +270,9 @@ return {
 					'{C:attention,T:m_stone}Stone Cards{} are',
 					'retriggered {C:attention}1{} time.',
 					'{C:tarot,T:c_tower}The Tower{} is more common'
+				},
+				unlock = {
+					'Obtain a {C:attention}Fossil Card',
 				}
 			},
 		},

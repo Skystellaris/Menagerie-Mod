@@ -7,6 +7,7 @@ SMODS.Back {
             multiplier = 3
         }
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { self.config.extra.multiplier } }
@@ -20,4 +21,14 @@ SMODS.Back {
             end
         }))
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            for _, v in pairs(G.jokers.cards) do
+                if v:has_attribute('mngy_empty_slot') then
+                    return true
+                end
+            end
+        end
+    end
 }

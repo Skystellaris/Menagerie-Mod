@@ -7,6 +7,7 @@ SMODS.Back {
             c_slots = 3
         }
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { self.config.extra.c_slots } }
@@ -24,4 +25,10 @@ SMODS.Back {
             end
         }))
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return G.GAME.selected_back_key.key == 'b_mngy_white'
+        end
+    end
 }

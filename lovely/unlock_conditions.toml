@@ -19,3 +19,15 @@ if G.STAGE == G.STAGES.RUN and self.seal and self.playing_card then
     check_for_unlock({ type = 'mngy_modify_seal' })
 end
 '''
+
+[[patches]]
+[patches.pattern]
+target = "cardarea.lua"
+pattern = '''
+if delta > 0 and self == G.hand and G.STATE == G.STATES.SELECTING_HAND and self.config.card_limits.old_slots > self.config.card_limits.total_slots then
+'''
+position = "before"
+match_indent = true
+payload = '''
+if self == G.jokers and delta < 0 then check_for_unlock({type = 'mngy_lose_joker_slot'}) end
+'''

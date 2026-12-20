@@ -2,6 +2,7 @@ SMODS.Back {
     key = 'accretion',
     atlas = 'decks',
     pos = { x = 6, y = 0 },
+    unlocked = false,
 
     apply = function(self, back)
         G.GAME.planet_rate = 0
@@ -52,4 +53,10 @@ SMODS.Back {
                 { mult = 0, chips = 0, handname = '', level = '' })
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'upgrade_hand' and args.level >= 10 then
+            return true
+        end
+    end
 }
