@@ -3,6 +3,7 @@ SMODS.Back {
     atlas = 'decks',
     pos = { x = 4, y = 1 },
     include_shields = true,
+    unlocked = false,
 
     calculate = function(self, back, context)
         if context.end_of_round and context.main_eval and context.beat_boss then
@@ -35,4 +36,16 @@ SMODS.Back {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'discover_amount' then
+            local jokers_discovered = 0
+            for _, v in pairs(G.P_CENTERS) do
+                if v.original_mod and v.original_mod.id == 'Menagerie' and v.set == 'Joker' and v.discovered then
+                    jokers_discovered = jokers_discovered + 1
+                end
+            end
+            return jokers_discovered >= 75
+        end
+    end
 }

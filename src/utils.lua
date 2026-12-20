@@ -510,7 +510,7 @@ function Menagerie.excavate_card(card)
             end
         end
     else
-        card.ability.bonus =  card.ability.bonus - 10
+        card.ability.bonus = card.ability.bonus - 10
         card.ability.mngy_bonus_decrease_tracker = (card.ability.mngy_bonus_decrease_tracker or 0) + 10
         G.E_MANAGER:add_event(Event({
             func = function()

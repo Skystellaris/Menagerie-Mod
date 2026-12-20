@@ -2,6 +2,7 @@ SMODS.Back {
     key = 'seeded',
     atlas = 'decks',
     pos = { x = 7, y = 1 },
+    unlocked = false,
 
     apply = function(self, back)
         G.E_MANAGER:add_event(Event({
@@ -12,4 +13,10 @@ SMODS.Back {
             end
         }))
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'min_hand_size' and G.hand and G.hand.config.card_limits.total_slots >= 12 then
+            return true
+        end
+    end
 }

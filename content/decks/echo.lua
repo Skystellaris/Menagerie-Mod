@@ -6,6 +6,7 @@ SMODS.Back {
         joker_slot = -1,
         jokers = { 'j_invisible' }
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, back)
         return {
@@ -15,4 +16,10 @@ SMODS.Back {
             }
         }
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'mngy_lose_joker_slot' then
+            return true
+        end
+    end
 }

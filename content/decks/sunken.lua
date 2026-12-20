@@ -2,6 +2,7 @@ SMODS.Back {
     key = 'sunken',
     atlas = 'placeholders',
     pos = { x = 4, y = 2 },
+    unlocked = false,
 
     apply = function(self, back)
         G.E_MANAGER:add_event(Event({
@@ -20,4 +21,10 @@ SMODS.Back {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return next(SMODS.find_card('j_splash'))
+        end
+    end
 }

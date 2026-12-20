@@ -3,6 +3,7 @@ SMODS.Back {
     atlas = 'decks',
     pos = { x = 4, y = 0 },
     include_shields = true,
+    unlocked = false,
 
     apply = function(self, back)
         G.E_MANAGER:add_event(Event({
@@ -43,5 +44,20 @@ SMODS.Back {
                 return true;
             end
         }))
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'discover_amount' then
+            local all_mngy_tarots = true
+            for _, v in pairs(G.P_CENTERS) do
+                if v.original_mod and v.original_mod.id == 'Menagerie' and v.set == 'Tarot' then
+                    if not v.discovered then
+                        all_mngy_tarots = false
+                        break
+                    end
+                end
+            end
+            return all_mngy_tarots
+        end
     end
 }
