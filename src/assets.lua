@@ -267,6 +267,7 @@ Menagerie.ThemedBooster = SMODS.Booster:extend {
 	attributes = {
 		'mngy_themed'
 	},
+	unlocked = false,
 
 	standard_pulls = {
 		'j_joker',
@@ -282,6 +283,11 @@ Menagerie.ThemedBooster = SMODS.Booster:extend {
         return { vars = { math.min(card.ability.choose + (G.GAME.modifiers.booster_choice_mod or 0), math.max(1, card.ability.extra + (G.GAME.modifiers.booster_size_mod or 0))), math.max(1, card.ability.extra + (G.GAME.modifiers.booster_size_mod or 0)) } }
     end,
 
+	locked_loc_vars = function(self, info_queue, card)
+		info_queue[#info_queue+1] = G.P_CENTERS[self.rare_pull]
+		return { vars = { localize{ set = 'Joker', type = 'name_text', key = self.rare_pull } } }
+	end,
+
 	create_card = function(self, card, i)
 		local key = pseudorandom_element(self.standard_pulls, 'mngy_themed_standard_'..i) -- Currently does not block on purpose
 
@@ -291,6 +297,12 @@ Menagerie.ThemedBooster = SMODS.Booster:extend {
 
         return SMODS.create_card({ key = key, area = G.pack_cards, skip_materialize = true })
     end,
+
+	check_for_unlock = function(self, args)
+		if args.type == 'win' then
+			return next(SMODS.find_card(self.rare_pull))
+		end
+	end
 }
 
 --#endregion

@@ -31,3 +31,20 @@ match_indent = true
 payload = '''
 if self == G.jokers and delta < 0 then check_for_unlock({type = 'mngy_lose_joker_slot'}) end
 '''
+
+[[patches]]
+[patches.pattern]
+target = 'functions/misc_functions.lua'
+pattern = '''
+elseif args.type == 'descriptions' or args.type == 'unlocks' then
+    loc_target = G.localization.descriptions[args.set][args.key]
+'''
+position = 'at'
+payload = '''
+elseif args.type == 'descriptions' or args.type == 'unlocks' then
+    local set = args.set
+    if set == 'Booster' then set = 'Other' end 
+    loc_target = G.localization.descriptions[set][args.key]
+'''
+match_indent = true
+times = 1

@@ -2084,6 +2084,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2092,6 +2096,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2100,6 +2108,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2108,6 +2120,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2116,6 +2132,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2124,6 +2144,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2132,6 +2156,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2140,6 +2168,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2148,6 +2180,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2156,6 +2192,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2164,6 +2204,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
@@ -2172,6 +2216,10 @@ return {
 				text = {
                     "Choose {C:attention}#1#{} of up to",
                     "{C:attention}#2#{C:joker} Themed Joker{} cards",
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}#1#'
 				}
 			},
 
