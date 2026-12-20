@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'falling_star',
     set = 'Planet',
-    atlas = 'placeholders',
-    pos = { x = 0, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 2, y = 1 },
     config = {
         extra = {
             prob = 1,

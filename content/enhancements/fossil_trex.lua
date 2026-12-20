@@ -5,7 +5,7 @@ SMODS.Enhancement {
     no_rank = true,
     no_suit = true,
     always_scores = true,
-    pos = { x = 4, y = 0 },
+    pos = { x = 0, y = 1 },
     config = {
         x_mult = 2
     },

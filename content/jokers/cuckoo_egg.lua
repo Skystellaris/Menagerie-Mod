@@ -1,7 +1,7 @@
 SMODS.Joker {
     key = 'cuckoo_egg',
-    atlas = 'placeholders',
-    pos = { x = 0, y = 0 },
+    atlas = 'jokers_common',
+    pos = { x = 0, y = 2 },
     rarity = 1,
     cost = 0,
     config = {

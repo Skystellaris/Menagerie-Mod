@@ -42,8 +42,6 @@ local enabled_jokers = {
 	'jeanie',
 	'poodle',
 	'postcard',
-	'cuckoo_egg',
-	'robins_nest',
 	'ante_beats',
 	'special_delivery',
 	'mob_mentality',
@@ -82,6 +80,8 @@ local enabled_jokers = {
 	'bright_geode',
 	'stardust',
 	'ancestral',
+	'robins_nest',
+	'cuckoo_egg', --Common but should go with it Robin's Nest
 	'skipping_stone',
 	'balancing_act',
 	'post_it',
@@ -197,8 +197,8 @@ local enabled_enhancements = {
 	'aurora',
 	'confetti',
 	'fossil_trex',
-	-- 'fossil_helix',
-	-- 'fossil_bird',
+	'fossil_helix',
+	'fossil_bird',
 }
 
 for i = 1, #enabled_enhancements do

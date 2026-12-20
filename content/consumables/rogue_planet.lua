@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'rogue_planet',
     set = 'Planet',
-    atlas = 'placeholders',
-    pos = { x = 0, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 1, y = 1 },
     attributes = {
         'tag',
         'space'

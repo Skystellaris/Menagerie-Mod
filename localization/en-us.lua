@@ -311,60 +311,40 @@ return {
             m_stone_0 = {
                 name="Stone Card",
                 text={
-                    {"{C:chips}+#1#{} Chips",
-                    "no rank or suit."},
-					{"{C:attention}Cracks{} when retriggered,",
+                    "{C:chips}+#1#{} Chips, no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"{C:chips}-10{} Chips per crack"},
-					{"Breaking open can:",
-					"- {C:red}Destroy{} this card,",
-					"- Turn into a {C:attention}Fossil Card{}",
-					"- Turn into a {C:attention}Suit-Rock{} Joker"}
+					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
                 },
             },
 
             m_stone_1 = {
                 name="Cracked Stone Card",
                 text={
-                    {"{C:chips}+#1#{} Chips",
-                    "no rank or suit."},
-					{"{C:attention}Cracks{} when retriggered,",
+                    "{C:chips}+#1#{} Chips, no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"{C:chips}-10{} Chips per crack"},
-					{"Breaking open can:",
-					"- {C:red}Destroy{} this card,",
-					"- Turn into a {C:attention}Fossil Card{}",
-					"- Turn into a {C:attention}Suit-Rock{} Joker"}
+					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
                 },
             },
 
             m_stone_2 = {
                 name="Crumbling Stone Card",
                 text={
-                    {"{C:chips}+#1#{} Chips",
-                    "no rank or suit."},
-					{"{C:attention}Cracks{} when retriggered,",
+                    "{C:chips}+#1#{} Chips, no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"{C:chips}-10{} Chips per crack"},
-					{"Breaking open can:",
-					"- {C:red}Destroy{} this card,",
-					"- Turn into a {C:attention}Fossil Card{}",
-					"- Turn into a {C:attention}Suit-Rock{} Joker"}
+					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
                 },
             },
 
             m_stone_3 = {
                 name="Broken Stone Card",
                 text={
-                    {"{C:chips}+#1#{} Chips",
-                    "no rank or suit."},
-					{"{C:attention}Cracks{} when retriggered,",
+                    "{C:chips}+#1#{} Chips, no rank or suit.",
+					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"{C:chips}-10{} Chips per crack"},
-					{"Breaking open can:",
-					"- {C:red}Destroy{} this card,",
-					"- Turn into a {C:attention}Fossil Card{}",
-					"- Turn into a {C:attention}Suit-Rock{} Joker"}
+					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
                 },
             },
 

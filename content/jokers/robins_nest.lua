@@ -1,8 +1,8 @@
 SMODS.Joker {
     key = 'robins_nest',
-    atlas = 'placeholders',
-    pos = { x = 0, y = 0 },
-    rarity = 1,
+    atlas = 'jokers_uncommon',
+    pos = { x = 9, y = 1 },
+    rarity = 2,
     cost = 6,
     config = {
         extra = {
