@@ -834,7 +834,7 @@ return {
 					'{C:green}#1# in #2#{} chance to be',
 					'retriggered {C:attention}#3#{} time if',
 					'the previous scored card',
-					'shares a {C:attention}Rank{} or {C:attention}Suit'
+					'shares a {C:attention}Suit'
 				}
 			},
 
