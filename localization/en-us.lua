@@ -819,7 +819,7 @@ return {
 				name = 'Special Delivery',
 				text = {
 					'When acquired, select a',
-					'{C:tarot}Tarot{} to {C:planet}Planet{} card.',
+					'{C:tarot}Tarot{} or {C:planet}Planet{} card.',
 					'After {C:attention}#1#{} rounds, sell this',
 					'card to {C:attention}create{} the chosen card',
                     "{C:inactive}(Currently {C:attention}#2#{C:inactive}/#1#)",
