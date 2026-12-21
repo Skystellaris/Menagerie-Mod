@@ -473,6 +473,9 @@ Game.init_game_object = function(self)
     ret.mngy_postcards_sold = 0
     ret.mngy_seen_jokers = {}
     ret.mngy_rogue_levels = 0
+    ret.mngy_cards_destroyed = 0
+    ret.mngy_prob_fails_this_hand = 0
+    ret.mngy_jokers_sold = 0
 
     return ret
 end
@@ -580,4 +583,20 @@ function Blind:stay_flipped(to_area, card, from_area)
     local ret = stay_flipped(self, to_area, card, from_area)
     if card.mngy_stone_joker_excavated then SMODS.to_area = G.jokers; card.mngy_stone_joker_excavated = nil end
     return ret
+end
+
+local bp_ref = SMODS.blueprint_effect
+function SMODS.blueprint_effect(copier, copied_card, context)
+    local ret = bp_ref(copier, copied_card, context)
+    if ret and copied_card.config.center_key == 'j_brainstorm' then check_for_unlock({ type = 'mngy_copy_brainstorm' }) end
+    if ret and copied_card.config.center_key == 'j_blueprint' then check_for_unlock({ type = 'mngy_copy_blueprint' }) end
+    return ret
+end
+
+local card_click_ref = Card.click
+function Card:click()
+    card_click_ref(self)
+    if self.config and self.config.center.key == 'j_mngy_missing' and not self.config.center.unlocked then
+        check_for_unlock({ type = 'mngy_missing_click', card = self })
+    end
 end

@@ -8,11 +8,16 @@ SMODS.Joker {
         'enhancement',
         'passive'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.m_steel
 
         return { vars = { localize{ set = 'Enhanced', type = 'name_text', key = 'm_steel'} } }
+    end,
+
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.m_steel
     end,
 
     calculate = function(self, card, context)
@@ -62,4 +67,14 @@ SMODS.Joker {
             end
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'mngy_hand_drawn' and #G.hand.cards > G.hand.config.card_limit then
+            for _, v in pairs(G.hand.cards) do
+                if SMODS.has_enhancement(v, 'm_steel') then
+                    return true
+                end
+            end
+        end
+    end
 }

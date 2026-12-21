@@ -18,6 +18,7 @@ SMODS.Joker {
         'economy',
         'joker',
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         if card.area and card.area.config.collection then
@@ -91,4 +92,8 @@ SMODS.Joker {
             (context.pool[card.ability.extra.chosen_tag].weight * (card.ability.extra.bosses_beat * (card.ability.extra.percent / 100)))
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'win' and G.GAME.skips >= 5
+    end
 }

@@ -8,6 +8,7 @@ SMODS.Joker {
         'copying',
         'shop',
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         if card.ability.mngy_fake_copy then
@@ -24,7 +25,11 @@ SMODS.Joker {
         end
         return { vars = { card.ability.mngy_fake_copy and localize({type = 'name_text', set = 'Joker', key = card.ability.mngy_fake_copy.key}) or localize('k_none') } }
     end,
-    
+
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.j_brainstorm
+    end,
+
     calculate = function(self, card, context)
         if context.starting_shop then
             if card.ability.mngy_fake_copy then
@@ -111,5 +116,9 @@ SMODS.Joker {
     ban_list = {
         j_mngy_chameleon = true,
         j_mngy_inspiration = true
-    }
+    },
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_copy_brainstorm'
+    end
 }

@@ -9,6 +9,7 @@ SMODS.Joker {
         'destroy_card'
     },
     blueprint_compat = false,
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.setting_blind  and not card.getting_sliced then
@@ -34,4 +35,8 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_cards_destroyed' and args.amt >= 20
+    end
 }

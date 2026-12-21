@@ -9,4 +9,9 @@ SMODS.Joker {
         'passive',
         'hands'
     },
+    unlocked = false,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'win' and G.GAME.round_resets.hands == G.GAME.round_resets.discards
+    end
 }

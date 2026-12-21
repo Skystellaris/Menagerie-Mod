@@ -34,6 +34,19 @@ if self == G.jokers and delta < 0 then check_for_unlock({type = 'mngy_lose_joker
 
 [[patches]]
 [patches.pattern]
+target = "functions/state_events.lua"
+pattern = '''
+G.STATE = G.STATES.GAME_OVER
+'''
+position = "after"
+match_indent = true
+payload = '''
+check_for_unlock({ type = 'mngy_lose' })
+'''
+
+# Allow Boosters to be unlockable
+[[patches]]
+[patches.pattern]
 target = 'functions/misc_functions.lua'
 pattern = '''
 elseif args.type == 'descriptions' or args.type == 'unlocks' then

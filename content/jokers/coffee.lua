@@ -21,6 +21,10 @@ SMODS.Joker {
         return { vars = { card.ability.extra.retriggers } }
     end,
 
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.j_blueprint
+    end,
+
     calculate = function(self, card, context)
         if context.retrigger_joker_check and card.ability.extra.retriggers > 0 then
             for i = 1, #G.jokers.cards do
@@ -55,4 +59,8 @@ SMODS.Joker {
             end
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_copy_blueprint'
+    end
 }

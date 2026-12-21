@@ -9,5 +9,11 @@ SMODS.Joker {
         'discard',
         'hands',
         'hand_size',
+        'passive',
     },
+    unlocked = false,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'lose' and (G.GAME.blind.name == 'The Water' or G.GAME.blind.name == 'The Manacle' or G.GAME.blind.name == 'The Needle')
+    end
 }

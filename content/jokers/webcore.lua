@@ -32,4 +32,15 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'hand' then
+            for k, v in pairs(G.GAME.hands) do
+                if v.played <= 0 then
+                    return false
+                end
+            end
+            return true
+        end
+    end
 }

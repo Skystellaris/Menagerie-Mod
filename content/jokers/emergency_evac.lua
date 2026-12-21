@@ -7,6 +7,7 @@ SMODS.Joker {
         'reroll',
         'destroy_card'
     },
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.reroll_shop and #G.playing_cards > 0 then
@@ -32,4 +33,10 @@ SMODS.Joker {
             }))
         end
     end,
+
+    locked_loc_vars = function()
+        return { vars = { G.PROFILES[G.SETTINGS.profile].career_stats.c_shop_rerolls } }
+    end,
+
+    unlock_condition = { type = 'c_shop_rerolls', extra = 50 }
 }

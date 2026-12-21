@@ -12,6 +12,7 @@ SMODS.Joker {
     attributes = {
         'boss_blind',
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         local boss_name = localize('k_none')
@@ -32,4 +33,8 @@ SMODS.Joker {
     remove_from_deck = function(self, card, from_debuff)
         G.GAME.banned_keys[card.ability.extra.banned_boss] = nil
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_defeat_iridescent'
+    end
 }

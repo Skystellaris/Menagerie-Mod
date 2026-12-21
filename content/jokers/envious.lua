@@ -23,5 +23,9 @@ SMODS.Joker {
 
     in_pool = function(self, args)
         return Menagerie.deck_has_shields()
+    end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'modify_deck' and Menagerie.deck_has_shields()
     end
 }

@@ -9,6 +9,7 @@ SMODS.Enhancement {
     calculate = function(self, card, context)
         if context.main_scoring and (context.cardarea == G.play or context.cardarea == G.hand and next(SMODS.find_card('j_mngy_stargazing'))) then
             G.GAME.mngy_aurora_scores = (G.GAME.mngy_aurora_scores or 0) + 1
+            check_for_unlock({ type = 'mngy_aurora_value', amt = G.GAME.mngy_aurora_scores * 0.1 })
             return {
                 xmult = 1 + (G.GAME.mngy_aurora_scores * 0.1)
             }

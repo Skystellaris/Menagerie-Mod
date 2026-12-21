@@ -66,9 +66,9 @@ function Menagerie.hodgepodge_get_guaranteed_sticker(card)
 end
 
 Menagerie.mod.calculate = function(self, context)
-    if context.pseudorandom_result and not context.result then
-        G.GAME.mngy_failed_prob_checks = (G.GAME.mngy_failed_prob_checks or 0) + 1
-        check_for_unlock({ type = 'mngy_run_failed_prob', amt = G.GAME.mngy_failed_prob_checks })
+    if G.STATE == G.STATES.HAND_PLAYED and context.pseudorandom_result and not context.result then
+        G.GAME.mngy_prob_fails_this_hand = G.GAME.mngy_prob_fails_this_hand + 1
+        check_for_unlock({ type = 'mngy_hand_failed_prob', amt = G.GAME.mngy_prob_fails_this_hand })
     end
 
     if context.individual and context.cardarea == G.play and context.other_card.lucky_trigger and not G.GAME.pool_flags.mngy_lucky_hit_flag then
@@ -99,6 +99,8 @@ Menagerie.mod.calculate = function(self, context)
     end
 
     if context.remove_playing_cards then
+        G.GAME.mngy_cards_destroyed = G.GAME.mngy_cards_destroyed + #context.removed
+
         local jack_tally = 0
         for _, v in pairs(context.removed) do
             if v:get_id() == 11 then
@@ -113,14 +115,27 @@ Menagerie.mod.calculate = function(self, context)
         if jack_tally >= 4 then
             check_for_unlock({ type = 'mngy_jacks' })
         end
+
+        check_for_unlock({ type = 'mngy_cards_destroyed', amt = G.GAME.mngy_cards_destroyed })
     end
 
     if context.individual and context.other_card.repetition_trigger then
         check_for_unlock({type = 'mngy_retriggers', retriggers = context.other_card.repetition_trigger, card = context.other_card})
     end
 
-    if context.selling_card and context.card.config.center_key == 'j_egg' and context.card.sell_cost >= 50 then
-        check_for_unlock({ type = 'mngy_expensive' })
+    if context.joker_type_destroyed then
+        G.GAME.mngy_cards_destroyed = G.GAME.mngy_cards_destroyed + 1
+        check_for_unlock({ type = 'mngy_cards_destroyed', amt = G.GAME.mngy_cards_destroyed })
+    end
+
+    if context.selling_card then
+        if context.card.ability.set == 'Joker' then
+            G.GAME.mngy_jokers_sold = G.GAME.mngy_jokers_sold + 1
+            check_for_unlock({ type = 'mngy_jokers_sold', amt = G.GAME.mngy_jokers_sold })
+        end
+        if context.card.config.center_key == 'j_egg' and context.card.sell_cost >= 50 then
+            check_for_unlock({ type = 'mngy_expensive' })
+        end
     end
 
     if context.money_altered and context.amount > 0 and G.GAME.dollars > 10 then
@@ -192,7 +207,25 @@ Menagerie.mod.calculate = function(self, context)
         end
     end
 
+    if context.after then
+        G.GAME.mngy_prob_fails_this_hand = 0
+        if SMODS.last_hand_oneshot then
+            check_for_unlock({ type = 'mngy_caught_fire' })
+        end
+    end
 
+    if context.hand_drawn then
+        G.E_MANAGER:add_event(Event({
+            func = function()
+                check_for_unlock({ type = 'mngy_hand_drawn' })
+                return true;
+            end
+        }))
+    end
+
+    if context.skip_blind then
+        heck_for_unlock({ type = 'mngy_skip' })
+    end
 end
 
 Menagerie.mod.menu_cards = function()

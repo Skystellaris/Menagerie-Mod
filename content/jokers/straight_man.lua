@@ -18,9 +18,14 @@ SMODS.Joker {
         'hand_type',
         'xmult'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xmult } }
+    end,
+
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.j_hack
     end,
 
     calculate = function(self, card, context)
@@ -29,6 +34,12 @@ SMODS.Joker {
             return {
                 xmult = card.ability.extra.xmult
             }
+        end
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return next(SMODS.find_card('j_hack'))
         end
     end
 }

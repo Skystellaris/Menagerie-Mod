@@ -14,6 +14,12 @@ SMODS.Joker {
         'jokers',
         'sell_value'
     },
+    unlock_condition = {
+        type = '',
+        extra = '',
+        hidden = true
+    },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue + 1] = G.P_CENTERS.j_egg

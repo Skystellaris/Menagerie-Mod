@@ -28,6 +28,6 @@ SMODS.Joker {
     end,
 
     check_for_unlock = function(self, args)
-        return args and args.type == 'mngy_run_failed_prob' and args.amt >= 3
+        return args and args.type == 'mngy_hand_failed_prob' and args.amt >= 3
     end
 }

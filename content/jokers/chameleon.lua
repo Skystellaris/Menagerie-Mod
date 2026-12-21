@@ -8,6 +8,12 @@ SMODS.Joker {
         'copying',
         'rarity'
     },
+    unlock_condition = {
+        type = '',
+        extra = '',
+        hidden = true
+    },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         if card.ability.mngy_fake_copy then

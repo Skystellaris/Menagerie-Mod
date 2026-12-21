@@ -9,6 +9,7 @@ SMODS.Joker {
         'hand_type',
         'hands'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { localize('Straight', 'poker_hands'), localize('Flush', 'poker_hands'), localize('Straight Flush', 'poker_hands') } }
@@ -32,5 +33,9 @@ SMODS.Joker {
                 }
             end
         end
+    end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'win' and G.GAME.last_hand_played == 'Straight Flush'
     end
 }

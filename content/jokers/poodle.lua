@@ -13,6 +13,7 @@ SMODS.Joker {
         'chips',
         'destroy_card'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.chips } }
@@ -32,4 +33,8 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_caught_fire'
+    end
 }

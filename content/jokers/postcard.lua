@@ -14,6 +14,7 @@ SMODS.Joker {
         'chips',
         'on_sell'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.chips } }
@@ -44,4 +45,8 @@ SMODS.Joker {
             check_for_unlock({type = 'mngy_postcard_big'})
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_jokers_sold' and args.amt >= 16
+    end
 }

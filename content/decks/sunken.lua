@@ -22,6 +22,10 @@ SMODS.Back {
         end
     end,
 
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.j_splash
+    end,
+
     check_for_unlock = function(self, args)
         if args.type == 'win' then
             return next(SMODS.find_card('j_splash'))

@@ -18,6 +18,7 @@ SMODS.Joker {
         'chance',
         'mngy_suit_rock'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)
@@ -31,4 +32,16 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'modify_deck' then
+            local count = 0
+            for _, v in pairs(G.playing_cards) do
+                if v.base.suit == 'mngy_Shields' then
+                    count = count + 1
+                end
+            end
+            return count >= 20
+        end
+    end
 }

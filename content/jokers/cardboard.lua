@@ -15,6 +15,7 @@ SMODS.Joker {
         'destroying_card'
     },
     blueprint_compat = true,
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return {
@@ -29,5 +30,9 @@ SMODS.Joker {
                 xmult = card.ability.extra.xmult,
             }
         end
+    end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'lose' and G.GAME.blind.boss and G.GAME.blind.boss.showdown and  G.GAME.blind.chips/G.GAME.chips > 0.75
     end
 }

@@ -17,6 +17,7 @@ SMODS.Joker {
         'mult',
         'hand_type'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         local mult = SMODS.table_size(card.ability.extra.hands) * card.ability.extra.hand_mult
@@ -53,4 +54,13 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            for _, v in pairs(G.jokers.cards) do
+                if not v.edition then return false end
+            end
+            return #G.jokers.cards > 0
+        end
+    end
 }

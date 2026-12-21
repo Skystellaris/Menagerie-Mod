@@ -15,6 +15,7 @@ SMODS.Joker {
         'hand_level',
         'xmult'
     },
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.before and context.scoring_name and not SMODS.PokerHands[context.scoring_name].visible and not card.ability.extra.hands[context.scoring_name] then
@@ -33,5 +34,16 @@ SMODS.Joker {
 
     in_pool = function(self, args)
         return G.GAME.pool_flags.mngy_secret_hand_played
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            for k, v in pairs(G.GAME.hands) do
+                if not SMODS.PokerHands[k].visible and v.played > 0 then
+                    return false
+                end
+            end
+            return true
+        end
     end
 }

@@ -540,6 +540,10 @@ return {
 					'{C:attention}Retriggers{} the Joker',
 					'to the left {C:attention}1{} time',
 					'for the next {C:attention}#1#{} hand(s)'
+				},
+				unlock = {
+					'Copy {C:attention}Blueprint\'s',
+					'effect'
 				}
 			},
 
@@ -645,6 +649,10 @@ return {
 					"{C:mngy_shields}#2#{} suit give",
 					"{C:mult}+#1#{} Mult when scored",
 				},
+				unlock = {
+					'Add a {C:mngy_shields}Shield card',
+					'to the Deck'
+				}
 			},
 
 			j_mngy_paint_by_numbers = {
@@ -674,6 +682,11 @@ return {
 					'{C:blue}Hands{}, {C:red}discards{}, and',
 					'{C:attention}hand size{} cannot be {C:attention}reduced',
 					'by {C:attention}active{} Jokers or Blinds when held'
+				},
+				unlock = {
+					'Lose a run to',
+					'{C:attention}The Manacle{}, {C:attention}The Water{},',
+					'or {C:attention}The Needle{}'
 				}
 			},
 
@@ -726,6 +739,11 @@ return {
 					{'When {C:attention}#2#{} unique poker hands',
 					'are played, this card gains',
 					'a random {C:dark_edition}Edition',}
+				},
+				unlock = {
+					'Win a run with',
+					'all held Jokers',
+					'having an {C:dark_edition}Edition'
 				}
 			},
 
@@ -736,6 +754,12 @@ return {
 					'end of {C:attention}final hand{} of round if',
 					'total score will not beat blind.',
 					'{C:red}Self destructs{} on trigger'
+				},
+				unlock = {
+					'Lose a run to a',
+					'{C:attention}Finisher Boss{}',
+					'while scoring at least',
+					'{C:attention}75%{} of the blind size'
 				}
 			},
 
@@ -774,6 +798,10 @@ return {
 					'{C:chips}+#1#{} Chips.',
 					'{C:red}Pops{} if score',
 					'{C:attention}catches fire'
+				},
+				unlock = {
+					'Have a score',
+					'{C:attention}catch fire'
 				}
 			},
 
@@ -785,6 +813,10 @@ return {
 					'{C:chips}+20{} Chips for the rest',
 					'of the run',
 					'{C:inactive}(Currently: {C:chips}+#1#{C:inactive} Chips)',
+				},
+				unlock = {
+					'Sell {C:attention}16{} Jokers',
+					'in a single run'
 				}
 			},
 
@@ -795,6 +827,11 @@ return {
 					'its {C:attention}sell value{} when held.',
 					'Gains {C:red}#1#${} of {C:attention}sell value{}',
 					'at end of round'
+				},
+				unlock = {
+					'This Joker might be',
+					'{C:attention}laid{} by another',
+					'Joker'
 				}
 			},
 
@@ -902,6 +939,11 @@ return {
 					'the {C:attention}first{} hand of the round.',
 					'Every {C:red}Discard{} is considered',
 					'the {C:attention}first{} discard of the round'
+				},
+				unlock = {
+					'Win a run where',
+					'max {C:blue}Hands{} equal',
+					'max {C:red}Discards'
 				}
 			},
 
@@ -944,6 +986,10 @@ return {
 				name = 'Missing Joker?',
 				text = {
 					'{C:inactive}???'
+				},
+				unlock = {
+					'{C:attention}Click{} this card',
+					'to unlock',
 				}
 			},
 
@@ -980,6 +1026,12 @@ return {
 					'is drawn, draw one {C:attention}extra',
 					'{C:attention}#1#{} from the deck',
 					'if one is available'
+				},
+				unlock = {
+					'Have more cards held',
+					'in hand than hand size',
+					'while holding a',
+					'{C:attention}Steel Card'
 				}
 			},
 
@@ -1046,6 +1098,11 @@ return {
 					'a {C:attention}#2#{}, then',
 					'hand is treated as a',
 					'{C:attention}#3#{} instead'
+				},
+				unlock = {
+					'Win a run with your',
+					'final poker hand being',
+					'a {C:attention}Straight Flush'
 				}
 			},
 
@@ -1063,6 +1120,10 @@ return {
 					"When {C:attention}Blind{} is selected,",
 					"set {C:red}discards{} to {C:attention}1{}.",
 					"{C:red}Destroy{} all discarded cards",
+				},
+				unlock = {
+					'Destroy {C:attention}20{} cards',
+					'in a single run'
 				}
 			},
 
@@ -1082,6 +1143,10 @@ return {
 				text = {
 					'{C:attention}Aurora Cards{} will also',
 					'trigger while {C:attention}held in hand'
+				},
+				unlock = {
+					'Get an {C:attention}Aurora Card',
+					'to {X:mult,C:white}X2{} Mult'
 				}
 			},
 
@@ -1109,6 +1174,11 @@ return {
 					'as long as this Joker',
 					'is held',
 					'{C:inactive,s:0.8}(Banned Boss: #1#)',
+				},
+				unlock = {
+					'Defeat the',
+					'{C:mngy_mod}Iridescent Menagerie',
+					'boss blind'
 				}
 			},
 
@@ -1132,6 +1202,10 @@ return {
 					'to transform into an',
 					'{C:attention}already owned{} Joker',
 					'{C:inactive,s:0.8}(Currently: #1#)',
+				},
+				unlock = {
+					'Hidden within',
+					'a {C:dark_edition}???',
 				}
 			},
 
@@ -1182,6 +1256,11 @@ return {
 					'cards held in hand with',
 					'{C:mngy_shields}Shields{} suit to',
 					'give {X:chips,C:white}X#1#{} Chips'
+				},
+				unlock = {
+					'Have at least',
+					'{C:attention}20 {C:mngy_shields}Shield{} cards',
+					'in your Deck'
 				}
 			},
 
@@ -1212,6 +1291,11 @@ return {
 					'and {C:attention}doubles{} the random Tag',
 					'if the {C:attention}previous Blind{}',
 					'was skipped'
+				},
+				unlock = {
+					'Skip the {C:attention}Small{}',
+					'and {C:attention}Big{} Blinds',
+					'in the same Ante'
 				}
 			},
 
@@ -1220,6 +1304,11 @@ return {
 				text = {
 					'If played hand is a {C:attention}Two Pair,',
 					'balance {C:chips}Chips{} and {C:mult}Mult'
+				},
+				unlock = {
+					'Win a run with',
+					'{C:attention}Two Pair{} being the',
+					'most played poker hand'
 				}
 			},
 
@@ -1325,6 +1414,11 @@ return {
 					{'{C:attention}#1#{} becomes {C:attention}#3#%{} more common',
 					'for each {C:attention}Boss Blind{} defeated',
 					'{C:inactive}(Currently: {C:attention}#4#%{C:inactive})'}
+				},
+				unlock = {
+					'Win a run after',
+					'skipping at least',
+					'{C:attention}5{} Blinds'
 				}
 			},
 
@@ -1336,6 +1430,10 @@ return {
 					'If the Shop has no Jokers,',
 					'this card becomes {C:attention}Brainstorm{}',
 					'until the {C:attention}next{} Shop'
+				},
+				unlock = {
+					'Copy {C:attention}Brainstorm\'s',
+					'effect'
 				}
 			},
 
@@ -1402,7 +1500,8 @@ return {
 				},
 				unlock = {
 					'Fail {C:attention}3{}',
-					'probability checks'
+					'probability checks',
+					'in a single hand'
 				}
 			},
 
@@ -1465,6 +1564,11 @@ return {
 				name = 'The Secret',
 				text = {
 					'{C:dark_edition}???',
+				},
+				unlock = {
+					'Win a run without',
+					'playing any {C:dark_edition}secret',
+					'poker hands'
 				}
 			},
 
@@ -1476,6 +1580,11 @@ return {
 					'{C:green}#3# in #4#{} chance for each',
 					'scoring {C:attention}Jack{} to be {C:red}destroyed{},',
 					'{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive})',
+				},
+				unlock = {
+					'Win a run with',
+					'no {C:attention}Jacks{} remaining',
+					'in the Deck'
 				}
 			},
 
@@ -1504,7 +1613,12 @@ return {
 				text = {
 					'Rerolling the Shop {C:red}destroys',
 					'a {C:green}random{} card in your Deck'
-				}
+				},
+                unlock={
+                    "Reroll the shop a",
+                    "total of {C:attention}50{} times",
+                    "{C:inactive}(#1#)",
+                },
 			},
 
 			j_mngy_webcore = {
@@ -1514,6 +1628,11 @@ return {
 					'each {C:attention}unique{} Poker Hand played',
 					'in the previous ante',
 					'{C:inactive}(Currently: {X:mult,C:white}X#2#{C:inactive} Mult)',
+				},
+				unlock = {
+					'Play {C:attention}every{} unique',
+					'poker hand in',
+					'a single run'
 				}
 			},
 
@@ -1616,6 +1735,10 @@ return {
 					'Each played {C:attention}2{}, {C:attention}3{}, {C:attention}4{},',
 					'and {C:attention}5{} gives {X:mult,C:white}X#1#{} Mult',
 					'when in a {C:attention}Straight'
+				},
+				unlock = {
+					'Win a run',
+					'with {C:attention}Hack'
 				}
 			},
 

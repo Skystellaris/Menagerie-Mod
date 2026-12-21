@@ -23,5 +23,9 @@ SMODS.Blind {
             end
         end
         return not (SMODS.table_size(unique_suits) >= 3)
+    end,
+
+    defeat = function()
+        check_for_unlock({ type = 'mngy_defeat_iridescent' })
     end
 }

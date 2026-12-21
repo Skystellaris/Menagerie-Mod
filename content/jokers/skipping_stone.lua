@@ -33,4 +33,8 @@ SMODS.Joker {
             end
         end
     end,
+
+    check_for_unlock = function(self, args)
+        return args.type == 'mngy_skip' and G.GAME.round_resets.blind_states.Small == 'Skipped' and G.GAME.round_resets.blind_states.Big == 'Skipped'
+    end
 }

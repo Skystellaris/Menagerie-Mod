@@ -19,6 +19,7 @@ SMODS.Joker {
         'rank',
         'jack'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)
@@ -46,4 +47,15 @@ SMODS.Joker {
             }
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            for _, v in pairs(G.playing_cards) do
+                if v:get_id() == 11 then
+                    return false
+                end
+            end
+            return true
+        end
+    end
 }
