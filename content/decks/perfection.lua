@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'perfection',
     atlas = 'decks',
-    pos = { x = 6, y = 1 },
+    pos = { x = 5, y = 1 },
     config = {
         hands = -3,
         discards = -2

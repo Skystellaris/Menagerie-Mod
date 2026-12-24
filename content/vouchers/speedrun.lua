@@ -22,7 +22,7 @@ SMODS.Voucher {
 
     calculate = function(self, card, context)
         if context.skip_blind then
-            add_tag(context.mngy_skip_tag)
+            SMODS.create_tag({key = context.mngy_skip_tag.key})
         end
     end,
 }

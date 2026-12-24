@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'echo',
     atlas = 'decks',
-    pos = { x = 7, y = 0 },
+    pos = { x = 6, y = 0 },
     config = {
         joker_slot = -1,
         jokers = { 'j_invisible' }

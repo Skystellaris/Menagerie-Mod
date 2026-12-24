@@ -31,9 +31,7 @@ SMODS.Joker {
                 card.ability.extra.prob = 0
                 G.E_MANAGER:add_event(Event({
                     func = function()
-                        add_tag(Tag(card.ability.extra.tag))
-                        play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
-                        play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
+                        SMODS.create_tag({key = card.ability.extra.tag, immediate = true})
                         card:juice_up()
                         return true;
                     end

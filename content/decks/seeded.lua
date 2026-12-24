@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'seeded',
     atlas = 'decks',
-    pos = { x = 7, y = 1 },
+    pos = { x = 1, y = 1 },
     unlocked = false,
 
     apply = function(self, back)

@@ -25,7 +25,7 @@ SMODS.Back {
     calculate = function(self, back, context)
         if context.skip_blind then
             for i = 1, self.config.extra.tags do
-                add_tag(context.skip_tag)
+                SMODS.create_tag({key = context.skip_tag.key})
             end
         end
     end,

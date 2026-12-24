@@ -600,3 +600,22 @@ function Card:click()
         check_for_unlock({ type = 'mngy_missing_click', card = self })
     end
 end
+
+local h_dollars_ref = Card.get_h_dollars
+function Card:get_h_dollars()
+    local ret = h_dollars_ref(self)
+    local com_golds = SMODS.find_card('j_mngy_comedy_gold')
+    if SMODS.has_enhancement(self, 'm_gold') and next(com_golds) then
+        for _, v in pairs(com_golds) do
+            if SMODS.pseudorandom_probability(v, 'mngy_com_gold_seal', v.ability.extra.prob, v.ability.extra.odds) then
+                ret = self.ability.perma_h_dollars or 0
+                SMODS.calculate_effect({ message = localize('k_mngy_bad_joke'), colour = G.C.RED }, v)
+                break
+            else
+                ret = ret + ((self.ability.h_dollars * v.ability.extra.multiplier) - self.ability.h_dollars)
+                SMODS.calculate_effect({ message = 'X' .. v.ability.extra.multiplier, colour = G.C.GOLD }, v)
+            end
+        end
+    end
+    return ret
+end

@@ -64,9 +64,7 @@ SMODS.Joker {
                 func = function()
                     card:juice_up(0.8, 0.8)
                     play_sound('tarot1', math.random() * 0.2 + 0.9, 0.5)
-                    play_sound('generic1', math.random() * 0.2 + 0.9, 0.5)
-                    play_sound('holo1', 1.2 + math.random() * 0.1, 0.4)
-                    add_tag(Tag('tag_negative'))
+                    SMODS.create_tag({key = 'tag_negative', immediate = true})
                     return true;
                 end
             }))

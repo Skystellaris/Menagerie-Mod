@@ -14,13 +14,11 @@ SMODS.Back {
     end,
 
     apply = function(self, back)
+        SMODS.create_tag({key = 'tag_buffoon'})
         G.E_MANAGER:add_event(Event({
             func = function()
                 G.GAME.joker_rate = 0
                 G.consumeables.config.card_limit = G.consumeables.config.card_limit + self.config.extra.c_slots
-                add_tag(Tag('tag_buffoon'))
-                play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
-                play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
                 return true;
             end
         }))

@@ -21,8 +21,8 @@ if next(com_golds) then
             SMODS.calculate_effect({ message = localize('k_mngy_bad_joke'), colour = G.C.RED }, v)
             break
         else
-            ret = ret * card.ability.extra.multiplier
-            SMODS.calculate_effect({ message = 'X' .. card.ability.extra.multiplier, colour = G.C.GOLD }, v)
+            ret = ret * v.ability.extra.multiplier
+            SMODS.calculate_effect({ message = 'X' .. v.ability.extra.multiplier, colour = G.C.GOLD }, v)
         end
     end
 end

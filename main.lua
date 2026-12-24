@@ -175,6 +175,9 @@ local enabled_decks = {
 	'hollow',
 	'ball_cup',
 	'strata',
+	-- 'inscrypted',
+	-- 'dragon_scale',
+	'advent'
 
 	-- Scrapped
 	-- 'hopscotch',

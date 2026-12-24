@@ -14,13 +14,11 @@ SMODS.Consumable {
     end,
 
     use = function(self, card, area, copier)
+        SMODS.create_tag({key = 'tag_mngy_rogue'})
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.25,
             func = function()
-                add_tag(Tag('tag_mngy_rogue'))
-                play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
-                play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
                 card:juice_up()
                 return true;
             end

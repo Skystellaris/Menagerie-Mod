@@ -18,9 +18,7 @@ SMODS.Tag {
                         delay = 0.5,
                         trigger = 'after',
                         func = function()
-                            add_tag(Tag(_t))
-                            play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
-                            play_sound('holo1', 1.2 + math.random()*0.1, 0.4)
+                            SMODS.create_tag({key = _t, immediate = true})
                             return true;
                         end
                     }))

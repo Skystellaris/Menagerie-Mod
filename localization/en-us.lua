@@ -229,7 +229,7 @@ return {
 			},
 
 			b_mngy_hollow = {
-				name = 'Hollow Earth Deck',
+				name = 'Hollow Deck',
 				text = {
 					'{C:attention,T:mngy_empty,T_set:Other}Empty Jokers{} are {X:attention,C:white}#1#X{}',
 					'more likely to appear',
@@ -275,6 +275,15 @@ return {
 					'Obtain a {C:attention}Fossil Card',
 				}
 			},
+
+			b_mngy_advent = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8'
+				}
+			}
 		},
 
 		Enhanced = {
@@ -2394,6 +2403,7 @@ return {
 			k_mngy_enhanced_ex = 'Enhanced!',
 			k_mngy_bad_joke = 'Bad joke...',
 			k_mngy_stone = 'Stone',
+			k_mngy_plus_discard = '+1 Discard',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
@@ -2407,6 +2417,9 @@ return {
 			b_mngy_only_straights = 'Only Straights can be played',
 			b_mngy_trade = 'TRADE',
 			k_mngy_themed_pack = 'Themed Pack',
+		},
+		v_dictionary = {
+			a_mngy_advent_day = 'Day #1#!'
 		},
 		labels = {
 			mngy_green_seal = 'Green Seal',
