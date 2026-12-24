@@ -224,7 +224,7 @@ Menagerie.mod.calculate = function(self, context)
     end
 
     if context.skip_blind then
-        heck_for_unlock({ type = 'mngy_skip' })
+        check_for_unlock({ type = 'mngy_skip' })
     end
 end
 
