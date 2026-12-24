@@ -20,7 +20,7 @@ pattern = "if not hide_desc and card and card.ability and (card.ability.extra_sl
 position = "before"
 match_indent = true
 payload = '''
-if not hide_desc and card and card.config and card.config.center.unlocked and card.config.center.discovered  and card:has_attribute('mngy_empty_slot') then
+if not hide_desc and card and card.config and card.config.center and card.config.center.unlocked and card.config.center.discovered  and card:has_attribute('mngy_empty_slot') then
     info_queue[#info_queue + 1] = {set = 'Other', key = 'mngy_empty'}
 end
 if not hide_desc and card and card.ability and card.ability.mngy_inspired then
