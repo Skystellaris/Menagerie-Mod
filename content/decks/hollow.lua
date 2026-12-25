@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'hollow',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'decks',
+    pos = { x = 9, y = 1 },
     config = {
         extra = {
             multiplier = 3

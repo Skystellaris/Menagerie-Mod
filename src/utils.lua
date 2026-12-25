@@ -306,7 +306,7 @@ end
 G.FUNCS.can_use_joker = function(e)
     local center = e.config.ref_table.config.center
     if
-        center.can_use and center:can_use(e.config.ref_table) and not G.CONTROLLER.locked
+        center.can_use and center:can_use(e.config.ref_table) and not (G.CONTROLLER.locked or (G.play and #G.play.cards > 0) or (G.GAME.STOP_USE and G.GAME.STOP_USE > 0))
     then
         e.config.colour = center.use_colour or G.C.GREEN
         e.config.button = "use_joker"

@@ -47,6 +47,7 @@ local enabled_jokers = {
 	'mob_mentality',
 	'flower_patch',
 	'compressed',
+	'squirrel',
 
 	-- Uncommons
 	'magician',
@@ -175,7 +176,7 @@ local enabled_decks = {
 	'hollow',
 	'ball_cup',
 	'strata',
-	-- 'inscrypted',
+	'inscrypted',
 	-- 'dragon_scale',
 	'advent'
 

@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'mechanical',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'decks',
+    pos = { x = 9, y = 0 },
     config = {
         extra = {
             c_slots = 3

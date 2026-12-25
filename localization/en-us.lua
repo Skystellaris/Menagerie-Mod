@@ -283,6 +283,19 @@ return {
 					'each {C:attention}Boss Blind,',
 					'stopping after {C:attention}Ante 8'
 				}
+			},
+
+			b_mngy_inscrypted = {
+				name = 'Inscrypted Deck',
+				text = {
+					'Create a {C:attention,T:j_mngy_squirrel}Squirrel Joker',
+					'every ante',
+					'{C:inactive}(Must have room)'
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_stacked}Stacked Deck',
+				}
 			}
 		},
 
@@ -900,6 +913,17 @@ return {
 					'Mult {C:attention}degrades',
 					'at end of round',
 					'{C:inactive,s:0.8}(Cannot go below X1)'
+				}
+			},
+
+			j_mngy_squirrel = {
+				name = 'Squirrel Joker',
+				text = {
+					'{C:red,E:1}Sacrifice{} all held',
+					'{C:attention}Squirrel Jokers{} to',
+					'create a random {C:attention}Joker{}',
+					'with a {C:attention}rarity{} based',
+					'on number sacrificed'
 				}
 			},
 
@@ -2426,6 +2450,7 @@ return {
 			b_mngy_place_order = 'Place Order',
 			b_mngy_only_straights = 'Only Straights can be played',
 			b_mngy_trade = 'TRADE',
+			b_mngy_sacrifice = 'SACRIFICE',
 			k_mngy_themed_pack = 'Themed Pack',
 		},
 		v_dictionary = {
