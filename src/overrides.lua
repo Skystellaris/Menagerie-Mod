@@ -476,6 +476,7 @@ Game.init_game_object = function(self)
     ret.mngy_cards_destroyed = 0
     ret.mngy_prob_fails_this_hand = 0
     ret.mngy_jokers_sold = 0
+    ret.mngy_stones_excavated = 0
 
     return ret
 end

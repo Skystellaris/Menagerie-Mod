@@ -2448,6 +2448,8 @@ return {
 			ach_mngy_loan_shark = 'Loan Shark',
 			ach_mngy_harvest = 'Patient Harvest',
 			ach_mngy_around_the_world = 'Around the World and Back',
+			ach_mngy_lucky_archaeology = 'Lucky Archaeology',
+			ach_mngy_unga_bunga = 'Unga Bunga!',
 		},
 		achievement_descriptions = {
 			-- Unlocked
@@ -2467,6 +2469,8 @@ return {
 			ach_mngy_loan_shark = 'Win a run while never having more than $10',
 			ach_mngy_harvest = 'Create a Legendary Joker from Sowing Seeds',
 			ach_mngy_around_the_world = 'Obtain a Postcard that has at least 160 Chips',
+			ach_mngy_lucky_archaeology = 'Find a Suit-Stone Joker from excavating a Stone card',
+			ach_mngy_unga_bunga = 'Excavate 5 Stone Cards in one run',
 
 			-- Hidden
 			ach_mngy_nope_hidden = 'Wheel always hits',
@@ -2485,6 +2489,8 @@ return {
 			ach_mngy_loan_shark_hidden = 'On the run with Vagabond',
 			ach_mngy_harvest_hidden = 'Planted from Spring to Winter',
 			ach_mngy_around_the_world_hidden = 'Express shipping in 8 Antes or your money back!',
+			ach_mngy_lucky_archaeology_hidden = 'Chipping away at hidden stones',
+			ach_mngy_unga_bunga_hidden = 'Rock Smash! Unga angry >:(',
 		},
 		challenge_names = {
 			c_mngy_lone_royal = 'Lone Royal',

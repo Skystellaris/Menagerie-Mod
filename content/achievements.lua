@@ -214,3 +214,27 @@ SMODS.Achievement {
         end
     end
 }
+
+SMODS.Achievement {
+    key = 'lucky_achaeology',
+    hidden_text = true,
+    hidden_name = false,
+    bypass_all_unlocked = true,
+    unlock_condition = function(self, args)
+        if args.type == "mngy_excavate_suit" then
+            return true
+        end
+    end
+}
+
+SMODS.Achievement {
+    key = 'unga_bunga',
+    hidden_text = true,
+    hidden_name = false,
+    bypass_all_unlocked = true,
+    unlock_condition = function(self, args)
+        if args.type == "mngy_excavate" and args.amt >= 5 then
+            return true
+        end
+    end
+}
