@@ -23,7 +23,7 @@ SMODS.Joker {
             local suits = {}
             local wild = false
 
-            for i, v in pairs (context.scoring_hand) do
+            for i, v in pairs (context.full_hand) do
                 suits[v.base.suit] = true
                 if SMODS.has_any_suit(v) then
                     wild = true
