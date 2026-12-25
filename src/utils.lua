@@ -106,10 +106,6 @@ Menagerie.mod.calculate = function(self, context)
             if v:get_id() == 11 then
                 jack_tally = jack_tally + 1
             end
-
-            if v:has_attribute('mngy_fossil') then
-                SMODS.calculate_effect({ dollars = 10 }, v)
-            end
         end
 
         if jack_tally >= 4 then
@@ -537,6 +533,9 @@ function Menagerie.excavate_card(card)
                             return true;
                         end
                     }))
+                end
+                if card.ability.extra.result == 'fossil' or card.ability.extra.result == 'fossil_edition' then
+                    SMODS.calculate_effect({ dollars = 10 }, card)
                 end
             else -- Fallback just in case
                 SMODS.destroy_cards(card)
