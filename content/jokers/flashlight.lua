@@ -32,16 +32,18 @@ SMODS.Joker {
     end,
 
     update = function(self, card, dt)
-        if G.hand and next(G.hand.cards) then
-            for _, v in pairs(G.hand.cards) do
-                if v.facing == 'back' and Menagerie.are_cards_colliding(card.T, v.T) and not v.mngy_flashlight_looking then
-                    v.mngy_flashlight_looking = true
-                    v:flip()
-                    play_sound('card1')
-                elseif v.facing == 'front' and not Menagerie.are_cards_colliding(card.T, v.T) and v.mngy_flashlight_looking then
-                    v.mngy_flashlight_looking = nil
-                    v:flip()
-                    play_sound('card1')
+        if G.STAGE == G.STAGES.RUN then
+            for _, v in pairs(G.I.CARD) do
+                if v.area ~= G.deck and v ~= card then
+                    if v.facing == 'back' and card.states.drag.is and not v.mngy_flashlight_looking and Menagerie.are_cards_colliding(card.T, v.T) then
+                        v.mngy_flashlight_looking = true
+                        v:flip()
+                        play_sound('card1')
+                    elseif v.facing == 'front' and v.mngy_flashlight_looking and (not card.states.drag.is or not Menagerie.are_cards_colliding(card.T, v.T)) then
+                        v.mngy_flashlight_looking = nil
+                        v:flip()
+                        play_sound('card1')
+                    end
                 end
             end
         end
