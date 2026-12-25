@@ -24,9 +24,7 @@ SMODS.Back {
                     colour = G.C.RED
                 }
             elseif G.GAME.round_resets.ante == 4 then
-                for i = 1, 2 do
-                    SMODS.create_tag({key = 'tag_ethereal'})
-                end
+                SMODS.create_tag({key = 'tag_ethereal'})
             elseif G.GAME.round_resets.ante == 5 then
                 G.hand:change_size(1)
                 extra = {
@@ -58,15 +56,15 @@ SMODS.Back {
                 end
                 update_hand_text({sound = 'button', volume = 0.7, pitch = 1.1, delay = 0}, {mult = 0, chips = 0, handname = '', level = ''})
             elseif G.GAME.round_resets.ante == 7 then
+                local _v = SMODS.add_card({ set = 'Voucher' })
+                _v.cost = 0
+                G.FUNCS.use_card({ config = { ref_table = _v } })
+            elseif G.GAME.round_resets.ante == 8 then
                 local valid_jokers = SMODS.Edition:get_edition_cards(G.jokers, true)
                 if next(valid_jokers) then
                     local _c = pseudorandom_element(valid_jokers)
                     _c:set_edition('e_negative')
                 end
-            elseif G.GAME.round_resets.ante == 8 then
-                local _v = SMODS.add_card({ set = 'Voucher' })
-                _v.cost = 0
-                G.FUNCS.use_card({ config = { ref_table = _v } })
             end
             return {
                 message = localize { type = 'variable', key = 'a_mngy_advent_day', vars = { G.GAME.round_resets.ante } },
