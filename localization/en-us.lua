@@ -1718,6 +1718,16 @@ return {
 				text = {}
 			},
 
+			j_mngy_comedy_gold = {
+				name = 'Comedy Gold',
+				text = {
+					'{C:attention}Gold Cards{} and {C:attention}Gold Seals',
+					'give {C:attention}tripled{} payouts.',
+					'{C:green}1 in 3{} chance for',
+					'{C:money}$0{} instead'
+				}
+			},
+
             j_mngy_medusa = {
                 name="Medusa",
                 text={
