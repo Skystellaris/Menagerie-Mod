@@ -354,6 +354,7 @@ return {
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
 					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
+					"and give {C:money}$10"
                 },
             },
 
@@ -361,7 +362,7 @@ return {
 				name = "Fossil Card",
 				text = {
 					{'No rank or suit,',
-					'Gives {C:money}$10{} when {C:red}destroyed'},
+					'always {C:attention}Fragile{}'},
 					{'{C:attention,E:1,s:1.1}T-Rex',
 					'{X:mult,C:white}X#1#{} Mult'}
 				}
@@ -371,7 +372,7 @@ return {
 				name = "Fossil Card",
 				text = {
 					{'No rank or suit,',
-					'Gives {C:money}$10{} when {C:red}destroyed'},
+					'always {C:attention}Fragile{}'},
 					{'{C:attention,E:1,s:1.1}{C:attention,E:1,s:1.1}Ammonite',
 					'{C:money}$#1#{} when scored,',
 					'{C:money}$#2#{} when held in hand'}
@@ -382,7 +383,7 @@ return {
 				name = "Fossil Card",
 				text = {
 					{'No rank or suit,',
-					'Gives {C:money}$10{} when {C:red}destroyed'},
+					'always {C:attention}Fragile{}'},
 					{'{C:attention,E:1,s:1.1}Archaeopteryx',
 					'{C:green}1 in 2{} chance to create',
 					'a {C:tarot}Tarot{} Card when scored',
@@ -1717,6 +1718,16 @@ return {
 				text = {}
 			},
 
+			j_mngy_comedy_gold = {
+				name = 'Comedy Gold',
+				text = {
+					'{C:attention}Gold Cards{} and {C:attention}Gold Seals',
+					'give {C:attention}tripled{} payouts.',
+					'{C:green}1 in 3{} chance for',
+					'{C:money}$0{} instead'
+				}
+			},
+
             j_mngy_medusa = {
                 name="Medusa",
                 text={
@@ -2359,7 +2370,6 @@ return {
 				name = 'Fossil Card',
 				text = {
 					'No rank or suit,',
-					'Gives {C:money}$10{} when {C:red}destroyed.',
 					'{C:attention}Extra effect{} based on',
 					'type of Fossil'
 				}
@@ -2448,6 +2458,8 @@ return {
 			ach_mngy_loan_shark = 'Loan Shark',
 			ach_mngy_harvest = 'Patient Harvest',
 			ach_mngy_around_the_world = 'Around the World and Back',
+			ach_mngy_lucky_archaeology = 'Lucky Archaeology',
+			ach_mngy_unga_bunga = 'Unga Bunga!',
 		},
 		achievement_descriptions = {
 			-- Unlocked
@@ -2467,6 +2479,8 @@ return {
 			ach_mngy_loan_shark = 'Win a run while never having more than $10',
 			ach_mngy_harvest = 'Create a Legendary Joker from Sowing Seeds',
 			ach_mngy_around_the_world = 'Obtain a Postcard that has at least 160 Chips',
+			ach_mngy_lucky_archaeology = 'Find a Suit-Stone Joker from excavating a Stone card',
+			ach_mngy_unga_bunga = 'Excavate 5 Stone Cards in one run',
 
 			-- Hidden
 			ach_mngy_nope_hidden = 'Wheel always hits',
@@ -2485,6 +2499,8 @@ return {
 			ach_mngy_loan_shark_hidden = 'On the run with Vagabond',
 			ach_mngy_harvest_hidden = 'Planted from Spring to Winter',
 			ach_mngy_around_the_world_hidden = 'Express shipping in 8 Antes or your money back!',
+			ach_mngy_lucky_archaeology_hidden = 'Chipping away at hidden stones',
+			ach_mngy_unga_bunga_hidden = 'Rock Smash! Unga angry >:(',
 		},
 		challenge_names = {
 			c_mngy_lone_royal = 'Lone Royal',

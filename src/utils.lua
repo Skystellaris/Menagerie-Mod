@@ -106,10 +106,6 @@ Menagerie.mod.calculate = function(self, context)
             if v:get_id() == 11 then
                 jack_tally = jack_tally + 1
             end
-
-            if v:has_attribute('mngy_fossil') then
-                SMODS.calculate_effect({ dollars = 10 }, v)
-            end
         end
 
         if jack_tally >= 4 then
@@ -501,6 +497,8 @@ function Menagerie.excavate_card(card)
     card.ability.extra.tracking_state = card.ability.extra.tracking_state + 1
     if card.ability.extra.tracking_state >= 4 then
         card.mngy_broken_prep = true
+        G.GAME.mngy_stones_excavated = G.GAME.mngy_stones_excavated + 1
+        check_for_unlock({ type = 'mngy_excavate', amt = G.GAME.mngy_stones_excavated })
         if card.ability.extra.result == 'destroy' then
             SMODS.destroy_cards(card)
         else
@@ -517,6 +515,7 @@ function Menagerie.excavate_card(card)
                 if card.ability.extra.result == 'joker' then
                     card.mngy_stone_joker_excavated = true
                     card:set_base(G.P_CARDS.empty)
+                    check_for_unlock({type == 'mngy_excavate_suit'})
                     G.E_MANAGER:add_event(Event({
                         func = function()
                             if card.children.front then
@@ -537,6 +536,9 @@ function Menagerie.excavate_card(card)
                             return true;
                         end
                     }))
+                end
+                if card.ability.extra.result == 'fossil' or card.ability.extra.result == 'fossil_edition' then
+                    SMODS.calculate_effect({ dollars = 10 }, card)
                 end
             else -- Fallback just in case
                 SMODS.destroy_cards(card)

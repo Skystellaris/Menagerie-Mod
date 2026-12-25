@@ -132,7 +132,7 @@ local enabled_jokers = {
 	-- 'almond_water'
 	-- 'wallpaper',
 	-- 'still_life',
-	-- 'comedy_gold',
+	'comedy_gold',
 	-- 'joker_exe',
 	'medusa',
 	'horse_racing',
