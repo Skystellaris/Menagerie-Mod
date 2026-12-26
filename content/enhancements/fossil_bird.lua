@@ -36,6 +36,7 @@ SMODS.Enhancement {
                         return true;
                     end
                 }))
+                return nil, true
             end
         end
     end,

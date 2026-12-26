@@ -337,6 +337,7 @@ return {
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
 					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
+					"or give {C:money}$10"
                 },
             },
 
@@ -347,6 +348,7 @@ return {
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
 					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
+					"or give {C:money}$10"
                 },
             },
 
@@ -357,6 +359,7 @@ return {
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
 					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
+					"or give {C:money}$10"
                 },
             },
 
@@ -367,7 +370,7 @@ return {
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
 					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"and give {C:money}$10"
+					"or give {C:money}$10"
                 },
             },
 
