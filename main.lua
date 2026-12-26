@@ -74,9 +74,9 @@ local enabled_jokers = {
 	'ace_up_the_sleeve',
 	'chameleon',
 	'russian_roulette',
-	-- 'curiosity',
+	'curiosity',
 	'polymelia',
-	-- 'paleontologist',
+	'paleontologist',
 	-- 'shield_bearing',
 	'bright_geode',
 	'stardust',
@@ -177,7 +177,7 @@ local enabled_decks = {
 	'ball_cup',
 	'strata',
 	'inscrypted',
-	-- 'dragon_scale',
+	'dragon_scale',
 	'advent'
 
 	-- Scrapped

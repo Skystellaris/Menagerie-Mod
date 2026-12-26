@@ -17,7 +17,7 @@ SMODS.Joker {
     use_key = 'b_mngy_trade',
 
     calculate = function(self, card, context)
-        if context.setting_blind then
+        if context.hand_drawn and card.ability.extra.used_this_hand then
             card.ability.extra.used_this_hand = false
             return {
                 message = localize('k_reset')
@@ -26,7 +26,7 @@ SMODS.Joker {
     end,
 
     use = function(self, card)
-        local selected_card = pseudorandom_element(G.consumeables.cards, 'mngy_sea_bunny_choice')
+        local selected_card = G.consumeables.highlighted[1]
         local c_set = selected_card.ability.set
         card.ability.extra.used_this_hand = true
 
@@ -65,7 +65,7 @@ SMODS.Joker {
     end,
 
     can_use = function(self, card)
-        return not card.ability.extra.used_this_hand and #G.consumeables.cards >= 1
+        return not card.ability.extra.used_this_hand and #G.consumeables.highlighted == 1
     end,
 
     keep_on_use = function() return true end,

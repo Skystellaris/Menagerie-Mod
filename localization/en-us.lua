@@ -275,16 +275,20 @@ return {
 					'Obtain a {C:attention}Fossil Card',
 				}
 			},
-
-			b_mngy_advent = {
-				name = 'Advent Deck',
+			
+			b_mngy_dragon_scale = {
+				name = 'Dragon Scale Deck',
 				text = {
-					'Produces {C:attention}gifts{} after',
-					'each {C:attention}Boss Blind,',
-					'stopping after {C:attention}Ante 8'
+					'Start run with',
+					'{C:attention,T:v_mngy_exotic_attraction}Exotic Attraction{} and',
+					'{C:attention,T:v_mngy_menagerie}Menagerie{}'
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_loaned}Loaned Deck',
 				}
 			},
-
+			
 			b_mngy_inscrypted = {
 				name = 'Inscrypted Deck',
 				text = {
@@ -296,7 +300,106 @@ return {
 					'Win a run',
 					'on {C:attention,T:b_mngy_stacked}Stacked Deck',
 				}
-			}
+			},
+
+			b_mngy_advent = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8'
+				}
+			},
+
+			--#region Advent variants
+			b_mngy_advent_1 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 1 random tag'
+				}
+			},
+
+			b_mngy_advent_2 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 3 {C:dark_edition,s:0.8,T:e_negative}Negative {C:attention,s:0.8,T:c_mngy_falling_star}Falling Stars'
+				}
+			},
+
+			b_mngy_advent_3 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}+1 Discard'
+				}
+			},
+
+			b_mngy_advent_4 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 1 {C:attention,s:0.8,T:tag_ethereal,T_set:Tag}Ethereal Tag'
+				}
+			},
+
+			b_mngy_advent_5 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}+1 Hand Size'
+				}
+			},
+
+			b_mngy_advent_6 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Level up every Hand'
+				}
+			},
+
+			b_mngy_advent_7 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Apply a random Voucher'
+				}
+			},
+
+			b_mngy_advent_8 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Give a random held Joker {C:dark_edition,s:0.8,T:e_negative}Negative'
+				}
+			},
+			--#endregion
 		},
 
 		Enhanced = {
@@ -330,44 +433,14 @@ return {
 				}
 			},
 
-            m_stone_0 = {
+            m_stone = {
                 name="Stone Card",
                 text={
                     "{C:chips}+#1#{} Chips, no rank or suit.",
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-                },
-            },
-
-            m_stone_1 = {
-                name="Cracked Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-                },
-            },
-
-            m_stone_2 = {
-                name="Crumbling Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-                },
-            },
-
-            m_stone_3 = {
-                name="Broken Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"and give {C:money}$10"
+					"Broken {C:attention}Stone Cards{} may contain",
+					"{C:attention}Fossils{} or give {C:money}$10"
                 },
             },
 
@@ -1141,10 +1214,12 @@ return {
 			},
 
 			j_mngy_3d_glasses = {
-				name = 'Joker with 3D Glasses',
+				name = 'Now in 3D!',
 				text = {
-					'{C:attention}Retrigger{} all playing cards with',
-					'{C:dark_edition}Foil{} or {C:dark_edition}Holographic{} {C:attention}#1#{} time',
+					'Retrigger {C:dark_edition}Foil{} or {C:dark_edition}Holographic{}',
+					'cards {C:attention}#1#{} time.',
+					'Retrigger each {X:attention,C:white}X2{} times if',
+					'scored hand contains {C:attention}both'
 				}
 			},
 
@@ -1260,7 +1335,12 @@ return {
 
 			j_mngy_curiosity = {
 				name = 'Curiosity',
-				text = {}
+				text = {
+					'{C:attention}Stone Cards{} are',
+					'retriggered {C:attention}#1#{} time.',
+					'Rarer Stone excavations',
+					'are {C:attention}more likely'
+				}
 			},
 
 			j_mngy_polymelia = {
@@ -1272,7 +1352,16 @@ return {
 
 			j_mngy_paleontologist = {
 				name = 'Paleontologist',
-				text = {}
+				text = {
+					'{C:attention}Stone Cards{} are {C:attention}cracked{},',
+					'and are {C:attention}guaranteed{} to',
+					'become {C:attention}Fossil Cards{}'
+				},
+				unlock = {
+					'Play 3 different',
+					'{C:attention}Fossil Cards{} in',
+					'a single hand'
+				}
 			},
 
 			j_mngy_shield_bearing = {
@@ -1475,8 +1564,8 @@ return {
 				name = 'Sea Bunny',
 				text = {
 					'Once per hand, {C:attention}trade{} a',
-					'random held {C:attention}Consumable{}',
-					'for another of the {C:attention}same type{}'
+					'selected {C:attention}Consumable{} for',
+					'another of the {C:attention}same type{}'
 				}
 			},
 
@@ -2438,6 +2527,7 @@ return {
 			k_mngy_bad_joke = 'Bad joke...',
 			k_mngy_stone = 'Stone',
 			k_mngy_plus_discard = '+1 Discard',
+			k_mngy_advent_8 = 'Give a random held Joker Negative',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',

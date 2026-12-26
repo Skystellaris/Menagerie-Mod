@@ -8,7 +8,8 @@ SMODS.Joker {
         extra = {
             dt_mod = 0,
             ticks = 4,
-            spawner = nil
+            spawner = nil,
+            stop_ticking = false
         }
     },
     attributes = {
@@ -23,8 +24,14 @@ SMODS.Joker {
         return { vars = { card.ability.extra.ticks } }
     end,
 
+    calculate = function(self, card, context)
+        if context.selling_self then
+            card.ability.extra.stop_ticking = true
+        end
+    end,
+
     update = function(self, card, dt)
-        if not G.SETTINGS.paused and card.area == G.jokers then
+        if not G.SETTINGS.paused and card.area == G.jokers and not card.ability.extra.stop_ticking then
             card.ability.extra.dt_mod = card.ability.extra.dt_mod + dt
         end
 
@@ -67,6 +74,10 @@ SMODS.Joker {
                 end
             end
         end
+    end,
+
+    can_sell = function(self, card, context)
+        return card.ability.extra.ticks > 0
     end,
 
     in_pool = function()

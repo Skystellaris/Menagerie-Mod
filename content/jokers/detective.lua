@@ -1,7 +1,7 @@
 SMODS.Joker {
     key = 'detective',
-    atlas = 'placeholders',
-    pos = { x = 1, y = 0},
+    atlas = 'jokers_uncommon',
+    pos = { x = 0, y = 2 },
     rarity = 2,
     cost = 8,
     config = {

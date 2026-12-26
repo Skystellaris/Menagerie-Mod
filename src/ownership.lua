@@ -168,7 +168,7 @@ SMODS.Enhancement:take_ownership('stone', {
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = { set = 'Other', key = 'mngy_fossil_info' }
-        return { key = self.key .. '_' .. card.ability.extra.sprite_state, vars = { card.ability.bonus } }
+        return { vars = { card.ability.bonus } }
     end,
 
     calculate = function(self, card, context)
@@ -178,7 +178,7 @@ SMODS.Enhancement:take_ownership('stone', {
     end,
 
     set_ability = function(self, card, initial, delay_sprites)
-        local result = SMODS.poll_object({ pool = {{name = 'destroy', weight = 3}, {name = 'fossil', weight = 3}, {name = 'fossil_edition', weight = 3}, {name = 'joker', weight = 1}} })
+        local result = SMODS.poll_object({ pool = {{name = 'destroy', weight = 3}, {name = 'fossil', weight = 3}, {name = 'fossil_edition', weight = 3}, {name = 'joker', weight = 1}}, append = 'mngy_stone_options' })
         card.ability.extra.result = result
         if result == 'joker' then
             local key = SMODS.poll_object({ type = 'Joker', attributes = { 'mngy_suit_rock' }, append = 'mngy_stone_create', allow_duplicates = true })

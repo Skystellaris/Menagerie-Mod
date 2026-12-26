@@ -1,7 +1,7 @@
 SMODS.Joker {
     key = 'webcore',
-    atlas = 'placeholders',
-    pos = { x = 2, y = 0},
+    atlas = 'jokers_rare',
+    pos = { x = 1, y = 1 },
     rarity = 3,
     cost = 8,
     config = {

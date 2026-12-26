@@ -501,6 +501,7 @@ function Menagerie.excavate_card(card)
         check_for_unlock({ type = 'mngy_excavate', amt = G.GAME.mngy_stones_excavated })
         if card.ability.extra.result == 'destroy' then
             SMODS.destroy_cards(card)
+            SMODS.calculate_effect({ dollars = 10 }, card)
         else
             local result_center = G.P_CENTERS[card.ability.extra.result_sprite]
             if result_center then
@@ -536,9 +537,6 @@ function Menagerie.excavate_card(card)
                             return true;
                         end
                     }))
-                end
-                if card.ability.extra.result == 'fossil' or card.ability.extra.result == 'fossil_edition' then
-                    SMODS.calculate_effect({ dollars = 10 }, card)
                 end
             else -- Fallback just in case
                 SMODS.destroy_cards(card)
