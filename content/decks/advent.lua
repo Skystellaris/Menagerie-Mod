@@ -3,6 +3,13 @@ SMODS.Back {
     atlas = 'decks',
     pos = { x = 7, y = 1 },
 
+    loc_vars = function(self, info_queue, card)
+        if G.STAGE == G.STAGES.RUN and G.GAME.round_resets.ante <= 8 then
+
+            return { key = self.key .. '_' .. G.GAME.round_resets.ante }
+        end
+    end,
+
     calculate = function(self, back, context)
         if context.end_of_round and context.main_eval and context.beat_boss and G.GAME.round_resets.ante <= 8 then
             local extra = {}

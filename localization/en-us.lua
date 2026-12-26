@@ -285,6 +285,96 @@ return {
 				}
 			},
 
+			--#region Advent variants
+			b_mngy_advent_1 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 1 random tag'
+				}
+			},
+
+			b_mngy_advent_2 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 3 {C:dark_edition,s:0.8,T:e_negative}Negative {C:attention,s:0.8,T:c_mngy_falling_star}Falling Stars'
+				}
+			},
+
+			b_mngy_advent_3 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}+1 Discard'
+				}
+			},
+
+			b_mngy_advent_4 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Create 1 {C:attention,s:0.8,T:tag_ethereal,T_set:Tag}Ethereal Tag'
+				}
+			},
+
+			b_mngy_advent_5 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}+1 Hand Size'
+				}
+			},
+
+			b_mngy_advent_6 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Level up every Hand'
+				}
+			},
+
+			b_mngy_advent_7 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Apply a random Voucher'
+				}
+			},
+
+			b_mngy_advent_8 = {
+				name = 'Advent Deck',
+				text = {
+					'Produces {C:attention}gifts{} after',
+					'each {C:attention}Boss Blind,',
+					'stopping after {C:attention}Ante 8',
+					'{C:inactive,s:0.8}Next reward:',
+					'{C:inactive,s:0.8}Give a random held Joker {C:dark_edition,s:0.8,T:e_negative}Negative'
+				}
+			},
+			--#endregion
+
 			b_mngy_inscrypted = {
 				name = 'Inscrypted Deck',
 				text = {
@@ -2443,6 +2533,7 @@ return {
 			k_mngy_bad_joke = 'Bad joke...',
 			k_mngy_stone = 'Stone',
 			k_mngy_plus_discard = '+1 Discard',
+			k_mngy_advent_8 = 'Give a random held Joker Negative',
 
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
