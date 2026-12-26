@@ -1478,8 +1478,8 @@ return {
 				name = 'Sea Bunny',
 				text = {
 					'Once per hand, {C:attention}trade{} a',
-					'random held {C:attention}Consumable{}',
-					'for another of the {C:attention}same type{}'
+					'selected {C:attention}Consumable{} for',
+					'another of the {C:attention}same type{}'
 				}
 			},
 
