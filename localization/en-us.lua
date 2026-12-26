@@ -1144,10 +1144,12 @@ return {
 			},
 
 			j_mngy_3d_glasses = {
-				name = 'Joker with 3D Glasses',
+				name = 'Now in 3D!',
 				text = {
-					'{C:attention}Retrigger{} all playing cards with',
-					'{C:dark_edition}Foil{} or {C:dark_edition}Holographic{} {C:attention}#1#{} time',
+					'Retrigger {C:dark_edition}Foil{} or {C:dark_edition}Holographic{}',
+					'cards {C:attention}#1#{} time.',
+					'Retrigger each {X:attention,C:white}X2{} times if',
+					'scored hand contains {C:attention}both'
 				}
 			},
 
