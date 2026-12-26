@@ -433,47 +433,14 @@ return {
 				}
 			},
 
-            m_stone_0 = {
+            m_stone = {
                 name="Stone Card",
                 text={
                     "{C:chips}+#1#{} Chips, no rank or suit.",
 					"{C:attention}Cracks{} when retriggered,",
 					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"or give {C:money}$10"
-                },
-            },
-
-            m_stone_1 = {
-                name="Cracked Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"or give {C:money}$10"
-                },
-            },
-
-            m_stone_2 = {
-                name="Crumbling Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"or give {C:money}$10"
-                },
-            },
-
-            m_stone_3 = {
-                name="Broken Stone Card",
-                text={
-                    "{C:chips}+#1#{} Chips, no rank or suit.",
-					"{C:attention}Cracks{} when retriggered,",
-					"breaking open after {C:attention}4{} cracks.",
-					"Broken {C:attention}Stone Cards{} may contain {C:attention}Fossils",
-					"or give {C:money}$10"
+					"Broken {C:attention}Stone Cards{} may contain",
+					"{C:attention}Fossils{} or give {C:money}$10"
                 },
             },
 
@@ -1368,7 +1335,12 @@ return {
 
 			j_mngy_curiosity = {
 				name = 'Curiosity',
-				text = {}
+				text = {
+					'{C:attention}Stone Cards{} are',
+					'retriggered {C:attention}#1#{} time.',
+					'Rarer Stone excavations',
+					'are {C:attention}more likely'
+				}
 			},
 
 			j_mngy_polymelia = {

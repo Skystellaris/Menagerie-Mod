@@ -74,7 +74,7 @@ local enabled_jokers = {
 	'ace_up_the_sleeve',
 	'chameleon',
 	'russian_roulette',
-	-- 'curiosity',
+	'curiosity',
 	'polymelia',
 	-- 'paleontologist',
 	-- 'shield_bearing',
