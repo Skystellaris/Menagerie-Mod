@@ -76,7 +76,7 @@ local enabled_jokers = {
 	'russian_roulette',
 	'curiosity',
 	'polymelia',
-	-- 'paleontologist',
+	'paleontologist',
 	-- 'shield_bearing',
 	'bright_geode',
 	'stardust',

@@ -1352,7 +1352,11 @@ return {
 
 			j_mngy_paleontologist = {
 				name = 'Paleontologist',
-				text = {}
+				text = {
+					'{C:attention}Stone Cards{} are {C:attention}cracked{},',
+					'and are {C:attention}guaranteed{} to',
+					'become {C:attention}Fossil Cards{}'
+				}
 			},
 
 			j_mngy_shield_bearing = {
