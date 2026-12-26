@@ -7,6 +7,7 @@ SMODS.Joker {
     attributes = {
         'enhancement',
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         info_queue[#info_queue+1] = G.P_CENTERS.m_stone
@@ -30,4 +31,16 @@ SMODS.Joker {
             return nil, true
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'hand_contents' then
+            local fossils = {}
+            for _, v in pairs(args.cards) do
+                if v:has_attribute('mngy_fossil') then
+                    fossils[v:get_key()] = true
+                end
+            end
+            return SMODS.table_size(fossils) >= 3
+        end
+    end
 }

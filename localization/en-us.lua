@@ -1356,6 +1356,11 @@ return {
 					'{C:attention}Stone Cards{} are {C:attention}cracked{},',
 					'and are {C:attention}guaranteed{} to',
 					'become {C:attention}Fossil Cards{}'
+				},
+				unlock = {
+					'Play 3 different',
+					'{C:attention}Fossil Cards{} in',
+					'a single hand'
 				}
 			},
 
