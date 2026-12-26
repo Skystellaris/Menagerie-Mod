@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'dragon_scale',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'decks',
+    pos = { x = 1, y = 2 },
     config = {
         vouchers = {
             'v_mngy_exotic_attraction',

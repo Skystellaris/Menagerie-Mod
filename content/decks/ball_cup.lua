@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'ball_cup',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'decks',
+    pos = { x = 0, y = 2 },
     config = {
         boosters = 3
     },

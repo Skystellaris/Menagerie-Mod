@@ -1,7 +1,9 @@
 SMODS.Back {
     key = 'sunken',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'sunken',
+    pos = { x = 0, y = 0 },
+    display_size = { w = 71, h = 98 },
+    pixel_size = { w = 71, h = 98 },
     unlocked = false,
 
     apply = function(self, back)

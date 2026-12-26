@@ -66,6 +66,13 @@ SMODS.Atlas {
 }
 
 SMODS.Atlas {
+	key = 'sunken',
+	path = 'Soggy Deck.png',
+	px = 71,
+	py = 98
+}
+
+SMODS.Atlas {
 	key = 'cloudy-stormy',
 	path = 'cloudy-stormy.png',
 	px = 71,
