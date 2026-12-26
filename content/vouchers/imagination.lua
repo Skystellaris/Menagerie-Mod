@@ -12,6 +12,7 @@ SMODS.Voucher {
         'hands',
         'discard'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.limit } }
@@ -25,5 +26,11 @@ SMODS.Voucher {
                 return true;
             end
         }))
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return G.GAME.mngy_unscored_this_run >= 100
+        end
     end
 }

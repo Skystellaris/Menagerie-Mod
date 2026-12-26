@@ -1957,6 +1957,11 @@ return {
 				name = 'Imagination',
 				text = {
 					'{C:attention}+#1#{} card selection limit'
+				},
+				unlock = {
+					'Play at least {C:attention}100{} ',
+					'unscoring cards before',
+					'winning a run'
 				}
 			},
 
@@ -1975,6 +1980,10 @@ return {
 					'The first {C:attention}#1#{} bought',
 					'items in every Shop',
 					'are {C:money}free{}'
+				},
+				unlock = {
+					'Consume {C:attention}5{}',
+					'Food Jokers'
 				}
 			},
 
@@ -1991,6 +2000,10 @@ return {
 				text = {
 					'{C:rare}Rare{} Jokers are {C:attention}more{} likely',
 					'to appear in the {C:attention}Shop{}'
+				},
+				unlock = {
+					'Have {C:attention}5 {C:rare}Rare{} Jokers',
+					'at the same time'
 				}
 			},
 
@@ -2027,6 +2040,10 @@ return {
 					'{C:red}-#1#{} Joker slot',
 					'{C:attention}+#1# {C:blue}Hand{}, {C:attention}Hand Size{},',
 					'and {C:attention}Consumable slot{}'
+				},
+				unlock = {
+					'Use {C:dark_edition}Ectoplasm{} at least',
+					'{C:attention}2{} times before winning a run'
 				}
 			},
 
@@ -2044,6 +2061,10 @@ return {
 					'Skipping the second {C:attention}Blind',
 					'of an Ante will still',
 					'{C:attention}set{} the blind'
+				},
+				unlock = {
+					'{C:attention}Double Down{} at least',
+					'{C:attention}5{} times before winning a run'
 				}
 			},
 
@@ -2062,6 +2083,11 @@ return {
 					'Playing cards in {C:attention}Booster Packs{}',
 					'are guaranteed to have',
 					'at least {C:attention}2{} modifiers'
+				},
+				unlock = {
+					'Win a run with a playing card',
+					'that has an {C:attention}Enhancement{},',
+					'{C:dark_edition}Edition{}, and {C:attention}Seal{} in the Deck'
 				}
 			},
 
@@ -2078,6 +2104,10 @@ return {
 				text = {
 					'{C:attention}+#1#{} Joker slots until',
 					'a {C:attention}Finisher Blind{} is defeated'
+				},
+				unlock = {
+					'Win a run in',
+					'{C:attention}10{} or fewer Rounds'
 				}
 			},
 
@@ -2097,6 +2127,11 @@ return {
 					'and can {C:attention}upgrade{} Editions',
 					'when possible',
 					'{C:inactive,s:0.8}(Holo -> Polychrome; Foil -> Sleeved;', '{C:inactive,s:0.8}Ghost -> Negative)'
+				},
+				unlock = {
+					'Have at least {C:attention}5{}',
+					'unique {C:dark_edition}Editions{} on Jokers',
+					'at the same time'
 				}
 			}
 		},

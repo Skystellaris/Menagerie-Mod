@@ -12,6 +12,7 @@ SMODS.Voucher {
         'joker_slots',
         'boss_blind'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.joker_slots } }
@@ -32,4 +33,10 @@ SMODS.Voucher {
             card.ability.extra.primed = true
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return G.GAME.round <= 10
+        end
+    end
 }

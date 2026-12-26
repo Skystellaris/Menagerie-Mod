@@ -8,6 +8,7 @@ SMODS.Voucher {
         'enhancements',
         'seals'
     },
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.modify_booster_card and SMODS.is_playing_card(context.card) then
@@ -37,4 +38,15 @@ SMODS.Voucher {
             end
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            for _, v in pairs(G.playing_cards) do
+                if v.edition and v.seal and v.ability.set == 'Enhanced' then
+                    return true
+                end
+            end
+            return false
+        end
+    end
 }

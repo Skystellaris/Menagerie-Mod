@@ -6,6 +6,7 @@ SMODS.Voucher {
     attributes = {
         'rarity'
     },
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.modify_weights and context.pool_types['Joker'] and context.args and context.args.append == 'sho' then
@@ -16,4 +17,14 @@ SMODS.Voucher {
             end
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'modify_jokers' then
+            local rares = 0
+            for _, v in pairs(G.jokers.cards) do
+                if v:is_rarity('Rare') then rares = rares + 1 end
+            end
+            return rares >= 5
+        end
+    end
 }

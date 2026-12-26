@@ -12,6 +12,7 @@ SMODS.Voucher {
     attributes = {
         'shop',
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.reset } }
@@ -69,6 +70,12 @@ SMODS.Voucher {
         for _, v in pairs(G.shop_vouchers.cards) do
             v.mngy_feast = true
             v:set_cost()
+        end
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'mngy_food_consumed' then
+            return args.amt >= 5
         end
     end
 }

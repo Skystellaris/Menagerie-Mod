@@ -14,9 +14,14 @@ SMODS.Voucher {
         'hand_size',
         'hands'
     },
+    unlocked = false,
 
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.bonuses } }
+    end,
+
+    locked_loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = G.P_CENTERS.c_ectoplasm
     end,
 
     redeem = function(self, card)
@@ -25,5 +30,11 @@ SMODS.Voucher {
         G.hand:change_size(card.ability.extra.bonuses)
         G.GAME.round_resets.hands = G.GAME.round_resets.hands + card.ability.extra.bonuses
         ease_hands_played(card.ability.extra.bonuses)
+    end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return G.GAME.mngy_ectos_used >= 2
+        end
     end
 }

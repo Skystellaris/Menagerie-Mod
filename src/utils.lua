@@ -75,6 +75,14 @@ Menagerie.mod.calculate = function(self, context)
         G.GAME.pool_flags.mngy_lucky_hit_flag = true
     end
 
+    if context.individual and context.cardarea == 'unscored' and not context.other_card.repetition_trigger then
+        G.GAME.mngy_unscored_this_run = G.GAME.mngy_unscored_this_run + 1
+    end
+
+    if context.individual and context.other_card.repetition_trigger then
+        check_for_unlock({type = 'mngy_retriggers', retriggers = context.other_card.repetition_trigger, card = context.other_card})
+    end
+
     if context.setting_blind and next(SMODS.find_card('j_mngy_yield')) then
         G.GAME.mngy_yield_this_round = true
     end
@@ -115,13 +123,13 @@ Menagerie.mod.calculate = function(self, context)
         check_for_unlock({ type = 'mngy_cards_destroyed', amt = G.GAME.mngy_cards_destroyed })
     end
 
-    if context.individual and context.other_card.repetition_trigger then
-        check_for_unlock({type = 'mngy_retriggers', retriggers = context.other_card.repetition_trigger, card = context.other_card})
-    end
-
     if context.joker_type_destroyed then
         G.GAME.mngy_cards_destroyed = G.GAME.mngy_cards_destroyed + 1
         check_for_unlock({ type = 'mngy_cards_destroyed', amt = G.GAME.mngy_cards_destroyed })
+        if context.card:has_attribute('food') then
+            G.GAME.mngy_food_jokers_consumed = G.GAME.mngy_food_jokers_consumed + 1
+            check_for_unlock({ type = 'mngy_food_consumed', amt = G.GAME.mngy_food_jokers_consumed })
+        end
     end
 
     if context.selling_card then
@@ -221,6 +229,10 @@ Menagerie.mod.calculate = function(self, context)
 
     if context.skip_blind then
         check_for_unlock({ type = 'mngy_skip' })
+    end
+
+    if context.using_consumeable and context.consumeable:get_key() == 'c_ectoplasm' then
+        G.GAME.mngy_ectos_used = G.GAME.mngy_ectos_used + 1
     end
 end
 
