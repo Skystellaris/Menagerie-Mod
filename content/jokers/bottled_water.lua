@@ -45,5 +45,9 @@ SMODS.Joker {
                 end
             }))
         end
+    end,
+
+    in_pool = function()
+        return not next(SMODS.find_card('j_mngy_backrooms'))
     end
 }

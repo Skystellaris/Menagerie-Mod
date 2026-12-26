@@ -14,6 +14,10 @@ SMODS.Joker {
     },
     unlocked = false,
 
+    in_pool = function()
+        return not next(SMODS.find_card('j_mngy_backrooms'))
+    end,
+
     check_for_unlock = function(self, args)
         if args.type == 'mngy_missing_click' then
             discover_card(self)

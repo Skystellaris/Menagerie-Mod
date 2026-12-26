@@ -129,9 +129,9 @@ local enabled_jokers = {
 	'keeping_beat',
 	'malware',
 	-- 'shooting_gallery',
-	-- 'backrooms',
+	'backrooms',
 	-- 'almond_water'
-	-- 'wallpaper',
+	'wallpaper',
 	-- 'still_life',
 	'comedy_gold',
 	-- 'joker_exe',

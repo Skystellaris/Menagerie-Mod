@@ -1831,6 +1831,36 @@ return {
 				text = {}
 			},
 
+			j_mngy_backrooms = {
+				name = 'The Backrooms',
+				text = {
+					'{C:mult}+0{} Mult'
+				}
+			},
+
+			--#region Backrooms Cards
+			j_mngy_almond_water = {
+				name = 'Almond Water',
+				text = {
+
+				}
+			},
+
+			j_mngy_wallpaper = {
+				name = 'Wallpaper',
+				text = {
+					'{C:mult}+#1#{} Mult'
+				}
+			},
+
+			j_mngy_still_life = {
+				name = 'Still Life',
+				text = {
+
+				}
+			},
+			--#endregion
+
 			j_mngy_comedy_gold = {
 				name = 'Comedy Gold',
 				text = {
