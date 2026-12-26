@@ -5,7 +5,6 @@ SMODS.Back {
 
     loc_vars = function(self, info_queue, card)
         if G.STAGE == G.STAGES.RUN and G.GAME.round_resets.ante <= 8 then
-
             return { key = self.key .. '_' .. G.GAME.round_resets.ante }
         end
     end,

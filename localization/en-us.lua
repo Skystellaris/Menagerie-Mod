@@ -275,6 +275,32 @@ return {
 					'Obtain a {C:attention}Fossil Card',
 				}
 			},
+			
+			b_mngy_dragon_scale = {
+				name = 'Dragon Scale Deck',
+				text = {
+					'Start run with',
+					'{C:attention,T:v_mngy_exotic_attraction}Exotic Attraction{} and',
+					'{C:attention,T:v_mngy_menagerie}Menagerie{}'
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_loaned}Loaned Deck',
+				}
+			},
+			
+			b_mngy_inscrypted = {
+				name = 'Inscrypted Deck',
+				text = {
+					'Create a {C:attention,T:j_mngy_squirrel}Squirrel Joker',
+					'every ante',
+					'{C:inactive}(Must have room)'
+				},
+				unlock = {
+					'Win a run',
+					'on {C:attention,T:b_mngy_stacked}Stacked Deck',
+				}
+			},
 
 			b_mngy_advent = {
 				name = 'Advent Deck',
@@ -374,19 +400,6 @@ return {
 				}
 			},
 			--#endregion
-
-			b_mngy_inscrypted = {
-				name = 'Inscrypted Deck',
-				text = {
-					'Create a {C:attention,T:j_mngy_squirrel}Squirrel Joker',
-					'every ante',
-					'{C:inactive}(Must have room)'
-				},
-				unlock = {
-					'Win a run',
-					'on {C:attention,T:b_mngy_stacked}Stacked Deck',
-				}
-			}
 		},
 
 		Enhanced = {

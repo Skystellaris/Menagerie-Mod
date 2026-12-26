@@ -177,7 +177,7 @@ local enabled_decks = {
 	'ball_cup',
 	'strata',
 	'inscrypted',
-	-- 'dragon_scale',
+	'dragon_scale',
 	'advent'
 
 	-- Scrapped
