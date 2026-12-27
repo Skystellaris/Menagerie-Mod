@@ -83,8 +83,17 @@ Menagerie.mod.calculate = function(self, context)
         check_for_unlock({type = 'mngy_retriggers', retriggers = context.other_card.repetition_trigger, card = context.other_card})
     end
 
-    if context.setting_blind and next(SMODS.find_card('j_mngy_yield')) then
-        G.GAME.mngy_yield_this_round = true
+    if context.setting_blind then
+        if next(SMODS.find_card('j_mngy_yield')) then
+            G.GAME.mngy_yield_this_round = true
+        end
+
+        if G.mngy_double_down then
+            G.GAME.mngy_double_downs = G.GAME.mngy_double_downs + 1
+            return {
+                x_blind_size = 2
+            }
+        end
     end
 
     if context.starting_shop and G.GAME.mngy_yield_this_round then
@@ -567,3 +576,70 @@ function Menagerie.excavate_card(card)
         }))
     end
 end
+
+  G.FUNCS.mngy_double_down = function(e)
+    stop_use()
+    if G.blind_select then
+        G.GAME.facing_blind = true
+        G.blind_prompt_box:get_UIE_by_ID('prompt_dynatext1').config.object.pop_delay = 0
+        G.blind_prompt_box:get_UIE_by_ID('prompt_dynatext1').config.object:pop_out(5)
+        G.blind_prompt_box:get_UIE_by_ID('prompt_dynatext2').config.object.pop_delay = 0
+        G.blind_prompt_box:get_UIE_by_ID('prompt_dynatext2').config.object:pop_out(5) 
+
+        G.E_MANAGER:add_event(Event({
+          trigger = 'before', delay = 0.2,
+          func = function()
+            G.blind_prompt_box.alignment.offset.y = -10
+            G.blind_select.alignment.offset.y = 40
+            G.blind_select.alignment.offset.x = 0
+            return true
+        end}))
+        G.E_MANAGER:add_event(Event({
+          trigger = 'immediate',
+          func = function()
+            ease_round(1)
+            inc_career_stat('c_rounds', 1)
+            if _DEMO then
+              G.SETTINGS.DEMO_ROUNDS = (G.SETTINGS.DEMO_ROUNDS or 0) + 1
+              inc_steam_stat('demo_rounds')
+              G:save_settings()
+            end
+
+            local _tag
+            if e.UIBox then
+                _tag = e.UIBox:get_UIE_by_ID('tag_container')
+            end
+            G.GAME.round_resets.blind_tag = _tag and _tag.config and _tag.config.ref_table or nil
+            if G.GAME.round_resets.blind_tag then
+                G.E_MANAGER:add_event(Event({
+                    trigger = 'after', delay = 0.4,
+                    func = (function()
+                        add_tag(G.GAME.round_resets.blind_tag)
+                        return true
+                    end)
+                }))
+            end
+
+            local blind_choice = e.UIBox:get_UIE_by_ID('select_blind_button').config.ref_table
+            G.GAME.round_resets.blind = blind_choice
+            if G.GAME.mngy_forced_blind_key then
+                G.GAME.round_resets.blind = G.P_BLINDS[G.GAME.mngy_forced_blind_key]
+                G.GAME.mngy_forced_blind_key = nil
+            end
+            G.GAME.round_resets.blind_states[G.GAME.blind_on_deck] = 'Current'
+            G.blind_select:remove()
+            G.blind_prompt_box:remove()
+            G.blind_select = nil
+            delay(0.2)
+            return true
+        end}))
+        G.E_MANAGER:add_event(Event({
+          trigger = 'immediate',
+          func = function()
+            G.mngy_double_down = true
+            new_round()
+            return true
+          end
+        }))
+    end
+  end

@@ -2607,6 +2607,7 @@ return {
 			b_mngy_trade = 'TRADE',
 			b_mngy_sacrifice = 'SACRIFICE',
 			k_mngy_themed_pack = 'Themed Pack',
+			b_mngy_double_down = 'Double Down',
 		},
 		v_dictionary = {
 			a_mngy_advent_day = 'Day #1#!'

@@ -1,0 +1,90 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "functions/UI_definitions.lua"
+pattern = '''
+not run_info and {n=G.UIT.C, config={align = "cm", colour = G.C.UI.BACKGROUND_INACTIVE, minh = 0.6, minw = 2, maxw = 2, padding = 0.07, r = 0.1, shadow = true, hover = true, one_press = true, button = 'skip_blind', func = 'hover_tag_proxy', ref_table = _tag}, nodes={
+  {n=G.UIT.T, config={text = localize('b_skip_blind'), scale = 0.4, colour = G.C.UI.TEXT_INACTIVE}}
+}} or {n=G.UIT.C, config={align = "cm", padding = 0.1, emboss = 0.05, colour = mix_colours(G.C.BLUE, G.C.BLACK, 0.4), r = 0.1, maxw = 2}, nodes={
+  {n=G.UIT.T, config={text = localize('b_skip_reward'), scale = 0.35, colour = G.C.WHITE}},
+}},
+'''
+position = "at"
+match_indent = true
+payload = '''
+not run_info and {n=G.UIT.C, config={align = "cm", colour = G.C.UI.BACKGROUND_INACTIVE, minh = 0.6, minw = 1, maxw = 1, padding = 0.07, r = 0.1, shadow = true, hover = true, one_press = true, button = 'skip_blind', func = 'hover_tag_proxy', ref_table = _tag}, nodes={
+  {n=G.UIT.T, config={text = localize('b_skip_blind'), scale = 0.4, colour = G.C.UI.TEXT_INACTIVE}}
+}} or {n=G.UIT.C, config={align = "cm", padding = 0.1, emboss = 0.05, colour = mix_colours(G.C.BLUE, G.C.BLACK, 0.4), r = 0.1, maxw = 1}, nodes={
+  {n=G.UIT.T, config={text = localize('b_skip_reward'), scale = 0.35, colour = G.C.WHITE}},
+}},
+
+-- Added by Menagerie; Double Down handling
+not run_info and {n=G.UIT.C, config={align = "cm", colour = G.C.UI.BACKGROUND_INACTIVE, minh = 0.6, minw = 1, maxw = 1, padding = 0.07, r = 0.1, shadow = true, hover = true, one_press = true, button = 'mngy_double_down', func = 'hover_tag_proxy', ref_table = _tag}, nodes={
+  {n=G.UIT.T, config={text = localize('b_mngy_double_down'), scale = 0.4, colour = G.C.UI.TEXT_INACTIVE}}
+}} or {n=G.UIT.C, config={align = "cm", padding = 0.1, emboss = 0.05, colour = mix_colours(G.C.BLUE, G.C.BLACK, 0.4), r = 0.1, maxw = 1}, nodes={
+  {n=G.UIT.T, config={text = localize('b_mngy_double_down'), scale = 0.35, colour = G.C.WHITE}},
+}},
+'''
+
+[[patches]]
+[patches.pattern]
+target = 'functions/state_events.lua'
+pattern = '''
+SMODS.calculate_context({setting_blind = true, blind = G.GAME.round_resets.blind})
+'''
+position = 'after'
+payload = '''
+G.mngy_double_down = nil
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = 'functions/button_callbacks.lua'
+pattern = '''
+_tag.children[2].config.button = 'skip_blind'
+_tag.config.outline_colour = adjust_alpha(G.C.BLUE, 0.5)
+_tag.children[2].config.hover = true
+_tag.children[2].config.colour = G.C.RED
+_tag.children[2].children[1].config.colour = G.C.UI.TEXT_LIGHT
+'''
+position = 'after'
+payload = '''
+
+-- Added by Menagerie; Double Down handling
+_tag.children[3].config.button = 'mngy_double_down'
+_tag.children[3].config.hover = true
+_tag.children[3].config.colour = SMODS.Gradients['mngy_text_rainbow']
+_tag.children[3].children[1].config.colour = G.C.UI.TEXT_LIGHT
+
+'''
+match_indent = true
+times = 1
+
+[[patches]]
+[patches.pattern]
+target = 'functions/button_callbacks.lua'
+pattern = '''
+_tag.children[2].config.button = nil
+_tag.config.outline_colour = G.C.UI.BACKGROUND_INACTIVE
+_tag.children[2].config.hover = false
+_tag.children[2].config.colour = G.C.UI.BACKGROUND_INACTIVE
+_tag.children[2].children[1].config.colour = G.C.UI.TEXT_INACTIVE
+'''
+position = 'after'
+payload = '''
+
+-- Added by Menagerie; Double Down handling
+_tag.children[3].config.button = nil
+_tag.children[3].config.hover = false
+_tag.children[3].config.colour = G.C.UI.BACKGROUND_INACTIVE
+_tag.children[3].children[1].config.colour = G.C.UI.TEXT_INACTIVE
+
+'''
+match_indent = true
+times = 1

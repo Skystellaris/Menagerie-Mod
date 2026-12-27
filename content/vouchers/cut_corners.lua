@@ -6,6 +6,7 @@ SMODS.Voucher {
     attributes = {
         'skip'
     },
+    unlocked = false,
 
     calculate = function(self, card, context)
         if context.skip_blind and context.mngy_skipped_round == 'Big' then
@@ -24,4 +25,10 @@ SMODS.Voucher {
             }))
         end
     end,
+
+    check_for_unlock = function(self, args)
+        if args.type == 'win' then
+            return G.GAME.mngy_double_downs >= 5
+        end
+    end
 }
