@@ -1,7 +1,7 @@
 SMODS.Back {
     key = 'stranded',
-    atlas = 'placeholders',
-    pos = { x = 4, y = 2 },
+    atlas = 'decks',
+    pos = { x = 3, y = 2 },
     unlocked = false,
 
     calculate = function(self, back, context)
