@@ -1,7 +1,7 @@
 SMODS.Joker {
     key = 'almond_water',
-    atlas = 'jokers_common',
-    pos = { x = 6, y = 1 },
+    atlas = 'placeholders',
+    pos = { x = 0, y = 0 },
     rarity = 1,
     cost = 5,
     blueprint_compat = false,
@@ -17,6 +17,8 @@ SMODS.Joker {
         'on_sell'
     },
     weight = 2,
+
+    no_collection = function(self, args) return not self.discovered end,
 
     loc_vars = function(self, info_queue, card)
         return {
