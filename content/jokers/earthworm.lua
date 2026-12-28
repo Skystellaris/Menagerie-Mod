@@ -6,7 +6,7 @@ SMODS.Joker {
     cost = 4,
     config = {
         extra = {
-            xchips = 1.25,
+            xchips = 2,
         }
     },
     attributes = {
