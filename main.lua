@@ -130,7 +130,7 @@ local enabled_jokers = {
 	'malware',
 	-- 'shooting_gallery',
 	'backrooms',
-	-- 'almond_water'
+	'almond_water',
 	'wallpaper',
 	-- 'still_life',
 	'comedy_gold',

@@ -1842,7 +1842,9 @@ return {
 			j_mngy_almond_water = {
 				name = 'Almond Water',
 				text = {
-
+					'{C:money}Sell{} this Joker during',
+					'a round to gain',
+					'{C:blue}+#1#{} Hands for the round'
 				}
 			},
 
