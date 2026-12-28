@@ -17,6 +17,8 @@ SMODS.Joker {
     },
     weight = 10,
 
+    no_collection = function(self, args) return not self.discovered end,
+
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.mult } }
     end,
