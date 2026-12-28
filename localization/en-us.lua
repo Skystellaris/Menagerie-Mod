@@ -2554,6 +2554,14 @@ return {
 					'type of Fossil'
 				}
 			},
+
+			mngy_double_down_info = {
+				text = {
+					'{E:2,C:attention}Double Down{} starts the round,',
+					'gives the Blind\'s {C:attention}Skip Tag{},',
+					'and {X:purple,C:white}doubles{} Blind Size'
+				}
+			}
 		},
 	},
 	misc = {

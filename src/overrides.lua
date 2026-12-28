@@ -624,3 +624,23 @@ function Card:get_h_dollars()
     end
     return ret
 end
+
+local tag_proxy_ref = G.FUNCS.hover_tag_proxy
+G.FUNCS.hover_tag_proxy = function(e)
+    tag_proxy_ref(e)
+    if not e.parent or not e.parent.states then return end
+    if (e.states.hover.is or e.parent.states.hover.is) and (e.created_on_pause == G.SETTINGS.paused) and
+      not e.parent.children.mngy_dd_alert then
+        e.parent.children.mngy_dd_alert = UIBox{
+          definition = G.FUNCS.mngy_dd_popup(),
+          config = {align="bm", offset = {x = 0, y = 0.1},
+          major = e.parent,
+          instance_type = 'POPUP'},
+      }
+      e.parent.children.mngy_dd_alert.states.collide.can = false
+    elseif e.parent.children.mngy_dd_alert and
+    ((not e.states.collide.is and not e.parent.states.collide.is) or (e.created_on_pause ~= G.SETTINGS.paused)) then
+      e.parent.children.mngy_dd_alert:remove()
+      e.parent.children.mngy_dd_alert = nil
+    end
+end
