@@ -67,7 +67,7 @@ _tag.children[2].children[1].children[1].config.colour = G.C.UI.TEXT_LIGHT
 -- Added by Menagerie; Double Down handling
 _tag.children[2].children[2].config.button = 'mngy_double_down'
 _tag.children[2].children[2].config.hover = true
-_tag.children[2].children[2].config.colour = SMODS.Gradients['mngy_text_rainbow']
+_tag.children[2].children[2].config.colour = G.C.PURPLE
 _tag.children[2].children[2].children[1].config.colour = G.C.UI.TEXT_LIGHT
 
 '''
