@@ -7,7 +7,8 @@ SMODS.Joker {
     config = {
         extra = {
             prob = 1,
-            odds = 3
+            odds = 3,
+            multiplier = 3
         }
     },
     attributes = {
@@ -21,6 +22,6 @@ SMODS.Joker {
         info_queue[#info_queue+1] = G.P_SEALS.Gold
 
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)
-        return { vars = { num, den } }
+        return { vars = { card.ability.extra.multiplier, num, den } }
     end,
 }

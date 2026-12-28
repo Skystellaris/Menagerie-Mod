@@ -1867,8 +1867,8 @@ return {
 				name = 'Comedy Gold',
 				text = {
 					'{C:attention}Gold Cards{} and {C:attention}Gold Seals',
-					'give {C:attention}tripled{} payouts.',
-					'{C:green}1 in 3{} chance for',
+					'give {C:attention}X#1#{} payout.',
+					'{C:green}#2# in #3#{} chance for',
 					'{C:money}$0{} instead'
 				}
 			},
