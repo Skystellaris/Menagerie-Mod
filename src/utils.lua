@@ -615,6 +615,10 @@ end
                     trigger = 'after', delay = 0.4,
                     func = (function()
                         add_tag(G.GAME.round_resets.blind_tag)
+                        delay(0.2)
+                        for i = 1, #G.GAME.tags do
+                            G.GAME.tags[i]:apply_to_run({type = 'immediate'})
+                        end
                         return true
                     end)
                 }))
