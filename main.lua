@@ -47,6 +47,7 @@ local enabled_jokers = {
 	'mob_mentality',
 	'flower_patch',
 	'compressed',
+	'double_dip',
 	'squirrel',
 
 	-- Uncommons

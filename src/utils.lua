@@ -89,7 +89,6 @@ Menagerie.mod.calculate = function(self, context)
         end
 
         if G.mngy_double_down then
-            G.GAME.mngy_double_downs = G.GAME.mngy_double_downs + 1
             return {
                 x_blind_size = 2
             }
@@ -218,6 +217,7 @@ Menagerie.mod.calculate = function(self, context)
         for i = 1, #G.GAME.tags do
             G.GAME.tags[i]:apply_to_run({ type = 'mngy_new_ante_apply' })
         end
+        G.GAME.mngy_double_downs_this_ante = 0
     end
 
     if context.after then
@@ -669,6 +669,8 @@ end
           trigger = 'immediate',
           func = function()
             G.mngy_double_down = true
+            G.GAME.mngy_double_downs = G.GAME.mngy_double_downs + 1
+            G.GAME.mngy_double_downs_this_ante = G.GAME.mngy_double_downs_this_ante + 1
             new_round()
             return true
           end

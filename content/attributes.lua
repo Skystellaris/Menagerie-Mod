@@ -26,3 +26,7 @@ SMODS.Attribute {
 SMODS.Attribute {
     key = 'mngy_fossil'
 }
+
+SMODS.Attribute {
+    key = 'mngy_double_down'
+}

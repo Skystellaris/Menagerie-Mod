@@ -997,6 +997,15 @@ return {
 				}
 			},
 
+			j_mngy_double_dip = {
+				name = 'Double Dipped Cone',
+				text = {
+					'{C:chips}+#1#{} Chips per',
+					'{C:attention}Double Down{} this run',
+                    '{C:inactive}(Currently {C:chips}+#2#{C:inactive})',
+				}
+			},
+
 			j_mngy_squirrel = {
 				name = 'Squirrel Joker',
 				text = {

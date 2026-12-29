@@ -483,6 +483,7 @@ Game.init_game_object = function(self)
     ret.mngy_food_jokers_consumed = 0
     ret.mngy_ectos_used = 0
     ret.mngy_double_downs = 0
+    ret.mngy_double_downs_this_ante = 0
 
     return ret
 end
