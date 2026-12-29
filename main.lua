@@ -362,7 +362,7 @@ end
 
 local enabled_stickers = {
 	'limited',
-	-- 'frozen',
+	'frozen',
 	'fragile',
 }
 

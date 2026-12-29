@@ -2554,11 +2554,21 @@ return {
 				}
 			},
 
+			mngy_frozen = {
+				name = 'Frozen',
+				text = {
+					'Card is {C:red}debuffed',
+					'during the {C:attention}first hand',
+					'of a round',
+				}
+			},
+
 			mngy_fragile = {
 				name = 'Fragile',
 				text = {
-					'Card is {C:red}destroyed{} if {C:attention}enhancement{}',
-					'is changed, or if {C:attention}duplicated{}',
+					'Card is {C:red}destroyed{} if',
+					'{C:attention}enhancement{} is changed,',
+					'or if {C:attention}duplicated{}',
 					'{C:inactive,s:0.8}(Also destroys duplicate)'
 				}
 			},
@@ -2664,6 +2674,7 @@ return {
 			mngy_green_seal = 'Green Seal',
 			mngy_orange_seal = 'Orange Seal',
 			mngy_limited = 'Limited',
+			mngy_frozen = 'Frozen',
 			mngy_fragile = 'Fragile',
 		},
 		suits_singular = {

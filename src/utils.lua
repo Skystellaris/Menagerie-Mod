@@ -225,6 +225,18 @@ Menagerie.mod.calculate = function(self, context)
         if SMODS.last_hand_oneshot then
             check_for_unlock({ type = 'mngy_caught_fire' })
         end
+
+        for _, v in pairs(G.jokers.cards) do
+            if v.ability.mngy_frozen_debuff and v.debuff then
+                G.E_MANAGER:add_event(Event({
+                    func = function()
+                        v:set_debuff()
+                        return true;
+                    end
+                }))
+                SMODS.calculate_effect({ message = localize('k_active_ex')}, v)
+            end
+        end
     end
 
     if context.hand_drawn then
@@ -242,6 +254,22 @@ Menagerie.mod.calculate = function(self, context)
 
     if context.using_consumeable and context.consumeable:get_key() == 'c_ectoplasm' then
         G.GAME.mngy_ectos_used = G.GAME.mngy_ectos_used + 1
+    end
+
+    if context.end_of_round and context.main_eval then
+        for _, v in pairs(G.jokers.cards) do
+            if v.ability.mngy_frozen_debuff then
+                v.ability.mngy_frozen_debuff = nil
+                if v.debuff then
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            v:set_debuff()
+                            return true;
+                        end
+                    }))
+                end
+            end
+        end
     end
 end
 
