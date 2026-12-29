@@ -420,7 +420,7 @@ function create_card(_type, area, legendary, _rarity, skip_materialize, soulable
         if not card.edition and (mngy_hodge_roll == 'edi' or mngy_hodge_roll == 'both') then
             card:set_edition(SMODS.poll_edition({guaranteed = true}))
         end
-        if mngy_hodge_roll == 'sticker' or mngy_hodge_roll == 'both' then
+        if (mngy_hodge_roll == 'sticker' or mngy_hodge_roll == 'both') and not next(card:prototype("sticker")) then
             card:add_sticker(Menagerie.hodgepodge_get_guaranteed_sticker(card))
         end
     end
