@@ -1,0 +1,16 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "self.ability.blueprint_compat = 'compatible'"
+position = "after"
+match_indent = true
+payload = '''
+if other_joker.ability.mngy_limited then
+    self.ability.blueprint_compat = 'incompatible'
+end
+'''

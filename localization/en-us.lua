@@ -2546,6 +2546,23 @@ return {
 				}
 			},
 
+			mngy_limited = {
+				name = 'Limited',
+				text = {
+					'Card cannot be {C:attention}duplicated{},',
+					'{C:attention}copied{}, or {C:attention}retriggered'
+				}
+			},
+
+			mngy_silver_sticker = {
+                name="Silver Sticker",
+                text={
+                    "Used this Joker",
+                    "to win on {C:attention}Silver",
+                    "{C:attention}Stake{} difficulty",
+                },
+			},
+
 			mngy_fossil_info = {
 				name = 'Fossil Card',
 				text = {
@@ -2563,6 +2580,18 @@ return {
 				}
 			}
 		},
+
+		Stake = {
+			stake_mngy_silver = {
+				name = 'Silver Stake',
+				text = {
+                    "Shop can have {C:attention}Limited{} Jokers",
+                    "{C:inactive,s:0.8}(Can't be duplicated, copied,",
+					"{C:inactive,s:0.8}or retriggered)",
+                    "{s:0.8}Applies all previous Stakes",
+				}
+			}
+		}
 	},
 	misc = {
 		dictionary = {
@@ -2624,7 +2653,8 @@ return {
 		},
 		labels = {
 			mngy_green_seal = 'Green Seal',
-			mngy_orange_seal = 'Orange Seal'
+			mngy_orange_seal = 'Orange Seal',
+			mngy_limited = 'Limited',
 		},
 		suits_singular = {
 			mngy_Shields = 'Shield'

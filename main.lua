@@ -360,5 +360,24 @@ for i = 1, #enabled_packs do
     assert(SMODS.load_file('content/packs/' .. enabled_packs[i] .. '.lua'))()
 end
 
+local enabled_stickers = {
+	'limited',
+	-- 'frozen',
+	-- 'fragile',
+}
+
+for i = 1, #enabled_stickers do
+    assert(SMODS.load_file('content/stickers/' .. enabled_stickers[i] .. '.lua'))()
+end
+
+local enabled_stakes = {
+	'silver',
+	-- 'bronze',
+}
+
+for i = 1, #enabled_stakes do
+    assert(SMODS.load_file('content/stakes/' .. enabled_stakes[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion

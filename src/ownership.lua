@@ -228,3 +228,12 @@ SMODS.DrawStep {
     end,
     conditions = { vortex = false, facing = 'front' },
 }
+
+-- Stake requirements
+SMODS.Stake:take_ownership('gold', {
+    applied_stakes = { 'silver' }
+}, true)
+
+SMODS.Stake:take_ownership('orange', {
+    unlocked_stake = 'silver'
+}, true)

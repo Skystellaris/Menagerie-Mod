@@ -38,6 +38,8 @@ end
 
 local emplace_ref = CardArea.emplace
 function CardArea:emplace(card, location, stay_flipped)
+    if card.mngy_attempted_copy then return end
+
     emplace_ref(self, card, location, stay_flipped)
 
     if G.GAME.mngy_seeded and self == G.jokers then
@@ -509,6 +511,9 @@ function Card:set_cost_value()
     if self.mngy_feast then
         self.cost = 0
     end
+    if self.ability.mngy_limited then
+        self.cost = self.cost * 1.5
+    end
 end
 
 local get_card_areas_ref = SMODS.get_card_areas
@@ -537,6 +542,9 @@ end
 local calc_rets_ref = SMODS.calculate_retriggers
 function SMODS.calculate_retriggers(card, context, _ret)
     if G.GAME.blind and G.GAME.blind.name == 'bl_mngy_ship' and not G.GAME.blind.disabled then
+        return {}
+    end
+    if card.ability.mngy_limited then
         return {}
     end
     return calc_rets_ref(card, context, _ret)
@@ -592,6 +600,7 @@ end
 
 local bp_ref = SMODS.blueprint_effect
 function SMODS.blueprint_effect(copier, copied_card, context)
+    if copied_card and copied_card.ability.mngy_limited then return end
     local ret = bp_ref(copier, copied_card, context)
     if ret and copied_card.config.center_key == 'j_brainstorm' then check_for_unlock({ type = 'mngy_copy_brainstorm' }) end
     if ret and copied_card.config.center_key == 'j_blueprint' then check_for_unlock({ type = 'mngy_copy_blueprint' }) end
@@ -643,4 +652,44 @@ G.FUNCS.hover_tag_proxy = function(e)
       e.parent.children.mngy_dd_alert:remove()
       e.parent.children.mngy_dd_alert = nil
     end
+end
+
+local copy_card_ref = copy_card
+copy_card = function(other, new_card, card_scale, playing_card, strip_edition)
+    if other and other.ability.mngy_limited and (G.STATE ~= G.STATES.SMODS_BOOSTER_OPENED and G.STATE ~= G.STATES.SHOP and not G.SETTINGS.paused or G.TAROT_INTERRUPT) then
+        SMODS.calculate_effect({ message = localize('k_not_allowed_ex'), colour = G.C.RED }, other)
+        if not new_card then
+            other.mngy_attempted_copy = true
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    other.mngy_attempted_copy = nil
+                    return true;
+                end
+            }))
+            return other
+        else
+            new_card.mngy_attempted_copy = true
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    new_card.mngy_attempted_copy = nil
+                    return true;
+                end
+            }))
+            return new_card
+        end
+    else
+        return copy_card_ref(other, new_card, card_scale, playing_card, strip_edition)
+    end
+end
+
+local add_to_deck_ref = Card.add_to_deck
+function Card:add_to_deck(from_debuff)
+    if self.mngy_attempted_copy then return end
+    add_to_deck_ref(self, from_debuff)
+end
+
+local start_materialize_ref = Card.start_materialize
+function Card:start_materialize(dissolve_colours, silent, timefac)
+    if self.mngy_attempted_copy then return end
+    start_materialize_ref(self, dissolve_colours, silent, timefac)
 end
