@@ -536,6 +536,9 @@ function SMODS.calculate_repetitions(card, context, reps)
     if G.GAME.blind and G.GAME.blind.name == 'bl_mngy_ship' and not G.GAME.blind.disabled then
         return {}
     end
+    if card and card.ability and card.ability.mngy_limited then
+        return {}
+    end
     return calc_reps_ref(card, context, reps)
 end
 
@@ -544,7 +547,7 @@ function SMODS.calculate_retriggers(card, context, _ret)
     if G.GAME.blind and G.GAME.blind.name == 'bl_mngy_ship' and not G.GAME.blind.disabled then
         return {}
     end
-    if card.ability.mngy_limited then
+    if card and card.ability and card.ability.mngy_limited then
         return {}
     end
     return calc_rets_ref(card, context, _ret)
