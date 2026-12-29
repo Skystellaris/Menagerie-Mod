@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'ambrosia',
     set = 'Spectral',
-    atlas = 'placeholders',
-    pos = { x = 2, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 0, y = 2 },
     attributes = {
         'generation',
         'jokers'

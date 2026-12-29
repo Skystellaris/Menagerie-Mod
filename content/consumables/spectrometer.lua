@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'spectrometer',
     set = 'Spectral',
-    atlas = 'placeholders',
-    pos = { x = 2, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 1, y = 2 },
     config = { max_highlighted = 1 },
     attributes = {
         'destroy_card',

@@ -215,6 +215,7 @@ local enabled_consumables = {
 	'daydream',
 	'celebration',
 	'night',
+	'piggy_bank',
 
 	-- Spectrals
 	'spectrometer',

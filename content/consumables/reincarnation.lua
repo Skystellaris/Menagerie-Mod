@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'reincarnation',
     set = 'Spectral',
-    atlas = 'placeholders',
-    pos = { x = 2, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 3, y = 2 },
     config = { extra = { seal = 'mngy_green' }, max_highlighted = 1 },
     attributes = {
         'modify_card',

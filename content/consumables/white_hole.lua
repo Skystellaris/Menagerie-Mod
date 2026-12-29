@@ -1,8 +1,8 @@
 SMODS.Consumable {
     key = 'white_hole',
     set = 'Spectral',
-    atlas = 'placeholders',
-    pos = { x = 2, y = 2 },
+    atlas = 'consumables',
+    pos = { x = 5, y = 2 },
     hidden = true,
     soul_set = 'Planet',
     attributes = {

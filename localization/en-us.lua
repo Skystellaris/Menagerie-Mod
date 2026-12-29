@@ -514,6 +514,14 @@ return {
 					"{C:attention}#2#s",
 				},
 			},
+
+			c_mngy_piggy_bank = {
+				name = 'Piggy Bank',
+				text = {
+					'All held consumables gain',
+					'{C:money}$#1#{} of sell value'
+				}
+			}
 		},
 
 		Planet = {

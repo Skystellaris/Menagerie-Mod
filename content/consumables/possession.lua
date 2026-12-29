@@ -1,7 +1,7 @@
 SMODS.Consumable {
     key = 'possession',
     set = 'Spectral',
-    atlas = 'placeholders',
+    atlas = 'consumables',
     pos = { x = 2, y = 2 },
     attributes = {
         'modify_card',
