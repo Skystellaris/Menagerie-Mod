@@ -677,6 +677,17 @@ copy_card = function(other, new_card, card_scale, playing_card, strip_edition)
             }))
             return new_card
         end
+    elseif other and other.ability.mngy_fragile and (G.STATE ~= G.STATES.SMODS_BOOSTER_OPENED and G.STATE ~= G.STATES.SHOP and not G.SETTINGS.paused or G.TAROT_INTERRUPT) then
+        local cards_to_destroy = { other, new_card }
+        local _c = copy_card_ref(other, new_card, card_scale, playing_card, strip_edition)
+        cards_to_destroy[#cards_to_destroy+1] = _c
+        G.E_MANAGER:add_event(Event({
+            func = function()
+                SMODS.destroy_cards(cards_to_destroy, { immediate = true })
+                return true;
+            end
+        }))
+        return _c
     else
         return copy_card_ref(other, new_card, card_scale, playing_card, strip_edition)
     end

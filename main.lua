@@ -363,7 +363,7 @@ end
 local enabled_stickers = {
 	'limited',
 	-- 'frozen',
-	-- 'fragile',
+	'fragile',
 }
 
 for i = 1, #enabled_stickers do

@@ -2554,6 +2554,15 @@ return {
 				}
 			},
 
+			mngy_fragile = {
+				name = 'Fragile',
+				text = {
+					'Card is {C:red}destroyed{} if {C:attention}enhancement{}',
+					'is changed, or if {C:attention}duplicated{}',
+					'{C:inactive,s:0.8}(Also destroys duplicate)'
+				}
+			},
+
 			mngy_silver_sticker = {
                 name="Silver Sticker",
                 text={
@@ -2655,6 +2664,7 @@ return {
 			mngy_green_seal = 'Green Seal',
 			mngy_orange_seal = 'Orange Seal',
 			mngy_limited = 'Limited',
+			mngy_fragile = 'Fragile',
 		},
 		suits_singular = {
 			mngy_Shields = 'Shield'

@@ -10,5 +10,8 @@ SMODS.Stake {
     prefix_config = { applied_stakes = { mod = false }, above_stake = { mod = false } },
     modifiers = function()
         G.GAME.modifiers.enable_mngy_limited = true
-    end
+    end,
+    loc_vars = function(self, info_queue, card)
+        info_queue[#info_queue+1] = {set = 'Other', key = 'mngy_limited'}
+    end,
 }

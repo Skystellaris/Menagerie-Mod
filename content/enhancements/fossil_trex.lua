@@ -18,5 +18,9 @@ SMODS.Enhancement {
         return { vars = { card.ability.x_mult } }
     end,
 
+    set_ability = function(self, card)
+        card:add_sticker('mngy_fragile', true)
+    end,
+
     in_pool = function() return false end
 }
