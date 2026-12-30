@@ -3,7 +3,7 @@ SMODS.Joker {
     atlas = 'placeholders',
     pos = { x = 0, y = 0 },
     rarity = 1,
-    cost = 4,
+    cost = 5,
     config = {
         extra = {
             chips = 20,
