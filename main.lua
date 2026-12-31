@@ -48,6 +48,7 @@ local enabled_jokers = {
 	'flower_patch',
 	'compressed',
 	'double_dip',
+	'double_bus',
 	'squirrel',
 
 	-- Uncommons

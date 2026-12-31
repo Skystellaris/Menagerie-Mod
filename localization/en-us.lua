@@ -1006,6 +1006,17 @@ return {
 				}
 			},
 
+			j_mngy_double_bus = {
+				name = 'Double Decker Bus',
+				text = {
+					'Each played {C:attention}2{} gives',
+					'{C:money}$#1#{} when scored.',
+                    'Each {C:attention}Double Down{} this ante',
+					'{C:attention}doubles{} amount of money given',
+                    '{C:inactive}(Currently {C:money}$#2#{C:inactive})',
+				}
+			},
+
 			j_mngy_squirrel = {
 				name = 'Squirrel Joker',
 				text = {
