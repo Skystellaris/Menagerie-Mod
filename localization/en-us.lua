@@ -1404,7 +1404,7 @@ return {
 					'{C:green}#2# in #3#{} chance for',
 					'cards held in hand with',
 					'{C:mngy_shields}Shields{} suit to',
-					'give {X:chips,C:white}X#1#{} Chips'
+					'be scored'
 				},
 				unlock = {
 					'Have at least',

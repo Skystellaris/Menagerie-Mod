@@ -6,7 +6,6 @@ SMODS.Joker {
     cost = 7,
     config = {
         extra = {
-            xchips = 1.33,
             prob = 1,
             odds = 2,
         }
@@ -14,7 +13,6 @@ SMODS.Joker {
     attributes = {
         'suit',
         'mngy_shields',
-        'xchips',
         'chance',
         'mngy_suit_rock'
     },
@@ -22,14 +20,24 @@ SMODS.Joker {
 
     loc_vars = function(self, info_queue, card)
         local num, den = SMODS.get_probability_vars(card, card.ability.extra.prob, card.ability.extra.odds)
-        return { vars = { card.ability.extra.xchips, num, den } }
+        return { vars = { num, den } }
     end,
 
     calculate = function(self, card, context)
-        if context.individual and context.cardarea == G.hand and not context.end_of_round and context.other_card:is_suit("mngy_Shields") and SMODS.pseudorandom_probability(card, 'mngy_geode', card.ability.extra.prob, card.ability.extra.odds) then
-            return {
-                xchips = card.ability.extra.xchips
-            }
+        if context.individual and context.cardarea == G.hand and not context.end_of_round and context.other_card:is_suit("mngy_Shields") and SMODS.pseudorandom_probability(card, 'mngy_geode', card.ability.extra.prob, card.ability.extra.odds) and not context.other_card.mngy_geode_trigger then
+            local _c = context.other_card
+            local passed_context = context
+            local old_area = context.cardarea
+            passed_context.cardarea = G.play
+            _c.mngy_geode_trigger = true
+            SMODS.score_card(_c, passed_context)
+            passed_context.cardarea = old_area
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    _c.mngy_geode_trigger = false
+                    return true;
+                end
+            }))
         end
     end,
 
