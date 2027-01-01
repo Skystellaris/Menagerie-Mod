@@ -25,8 +25,8 @@ SMODS.Enhancement {
     end,
 
     calculate = function(self, card, context)
-        if context.main_scoring and context.cardarea == G.play and SMODS.pseudorandom_probability(card, 'mngy_ammonite_tarot', card.ability.extra.prob, card.ability.extra.odds) then
-            if #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
+        if context.main_scoring and context.cardarea == G.play and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then
+            if SMODS.pseudorandom_probability(card, 'mngy_bird_tarot', card.ability.extra.prob, card.ability.extra.odds) then
                 G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1
                 G.E_MANAGER:add_event(Event({
                     func = function()
@@ -36,8 +36,16 @@ SMODS.Enhancement {
                         return true;
                     end
                 }))
-                return nil, true
-            end
+                return {
+                    message = localize('k_plus_tarot'),
+                    colour = G.C.SECONDARY_SET.Tarot
+                }
+            else
+                return {
+                    message = localize('k_nope_ex'),
+                    colour = G.C.SECONDARY_SET.Tarot
+                }
+            end 
         end
     end,
 
