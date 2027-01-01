@@ -121,21 +121,9 @@ end
 local chip_bonus_ref = Card.get_chip_bonus
 function Card:get_chip_bonus()
     local ret = chip_bonus_ref(self)
-    if next(SMODS.find_card('j_mngy_ancestral')) and SMODS.has_enhancement(self, 'm_stone') then
-        ret = ret - self.ability.bonus
-    end
     local clownfish = SMODS.find_card('j_mngy_clownfish')
     if next(clownfish) then
         ret = ret * (2 * #clownfish)
-    end
-    return ret
-end
-
-local chip_x_bonus_ref = Card.get_chip_x_bonus
-function Card:get_chip_x_bonus()
-    local ret = chip_x_bonus_ref(self)
-    if next(SMODS.find_card('j_mngy_ancestral')) and SMODS.has_enhancement(self, 'm_stone') then
-        ret = ret + 2
     end
     return ret
 end

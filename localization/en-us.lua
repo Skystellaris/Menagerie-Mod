@@ -1427,8 +1427,9 @@ return {
 			j_mngy_ancestral = {
 				name = 'Ancestral Joker',
 				text = {
-					'{C:attention}Stone Cards{} give {X:chips,C:white}X2{} Chips',
-					'instead of {C:chips}+#1#{} Chips'
+					'At end of round,',
+					'all cards remaining in {C:attention}Deck',
+					'gain {C:mult}+#1#{} permanent Mult'
 				}
 			},
 
