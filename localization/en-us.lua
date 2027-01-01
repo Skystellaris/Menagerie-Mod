@@ -2002,6 +2002,27 @@ return {
 					'during this run'
 				}
 			},
+
+			-- New Vanilla Effects
+            j_mngy_trousers={
+                name="Spare Trousers",
+                text={
+                    "This Joker gains {C:mult}+#1#{} Mult",
+					"and {C:chips}+#1#{} Chips if played hand",
+                    "contains a {C:attention}#2#",
+                    "{C:inactive}(Currently {C:red}+#3#{C:inactive} Mult, {C:chips}+#4#{C:inactive} Chips)",
+                },
+            },
+
+			j_mngy_red_card = {
+                name="Red Card",
+                text={
+                    "This Joker gains",
+                    "{C:red}+#1#{} Mult per choice skipped",
+                    "in a {C:attention}Booster Pack{}",
+                    "{C:inactive}(Currently {C:red}+#2#{C:inactive} Mult)",
+                },
+			}
 		},
 
 		Voucher = {
@@ -2654,7 +2675,7 @@ return {
 				}
 			},
 
-            stake_blue={
+            stake_mngy_blue={
                 name="Blue Stake",
                 text={
                     "Playing cards give {C:chips}2{} less Chips",

@@ -242,11 +242,92 @@ if Menagerie.mod.config.vanilla_changes then
     }
 
     SMODS.Stake:take_ownership('blue', {
+        loc_vars = function(self, info_queue, card)
+            return { key = 'stake_mngy_blue' }
+        end,
         modifiers = function()
             G.GAME.modifiers.mngy_chip_decrease = 2
             G.GAME.starting_params.discards = G.GAME.starting_params.discards - 1
         end
     })
 
+    SMODS.Joker:take_ownership('todo_list', {
+        cost = 5
+    })
+
+    SMODS.Joker:take_ownership('mail', {
+        cost = 4
+    })
+
+    SMODS.Joker:take_ownership('throwback', {
+        config = {
+            extra = 0.33
+        }
+    })
+
+    SMODS.Joker:take_ownership('trousers', {
+        config = {
+            extra = {
+                mult = 0,
+                chips = 0,
+                gain = 2,
+            }
+        },
+
+        loc_vars = function(self, info_queue, card)
+            return { key = 'j_mngy_trousers', vars = { card.ability.extra.gain, localize('Two Pair', 'poker_hands'), card.ability.extra.mult, card.ability.extra.chips } }
+        end,
+
+        calculate = function(self, card, context)
+            if context.before and not context.blueprint and (next(context.poker_hands['Two Pair']) or next(context.poker_hands['Full House'])) then
+                SMODS.scale_card(card, {
+                    ref_table = card.ability.extra,
+                    ref_value = "mult",
+                    scalar_value = "gain",
+                    no_message = true
+                })
+
+                SMODS.scale_card(card, {
+                    ref_table = card.ability.extra,
+                    ref_value = "chips",
+                    scalar_value = "gain",
+                    no_message = true
+                })
+
+                return {
+                    message = localize('k_upgrade_ex'),
+                    colour = G.C.RED
+                }
+            end
+
+            if context.joker_main then
+                return {
+                    mult = card.ability.extra.mult,
+                    chips = card.ability.extra.chips
+                }
+            end
+        end
+    })
+
+    SMODS.Joker:take_ownership('red_card', {
+        loc_vars = function(self, info_queue, card)
+            return { key = 'j_mngy_red_card', vars = { card.ability.extra, card.ability.mult } }
+        end,
+
+        calculate = function(self, card, context)
+            if context.skipping_booster then
+                SMODS.scale_card(card, {
+                    ref_table = card.ability,
+                    ref_value = "mult",
+                    scalar_value = "extra",
+                    scalar_factor = #G.pack_cards.cards,
+                    message_key = 'a_mult',
+                    message_colour = G.C.RED,
+                    message_delay = 0.45,
+                })
+                return nil, true
+            end
+        end
+    })
 end
 --#endregion
