@@ -5,7 +5,7 @@ SMODS.Consumable {
     pos = { x = 5, y = 0 },
     config = {
         extra = {
-            val_up = 1
+            val_up = 3
         }
     },
     attributes = {

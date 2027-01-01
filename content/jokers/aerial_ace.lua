@@ -7,7 +7,7 @@ SMODS.Joker {
     config = {
         extra = {
             repetitions = 1,
-            dollars = 1
+            dollars = 2
         }
     },
     attributes = {
