@@ -1,0 +1,18 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target   = 'functions/common_events.lua'
+pattern  = '''
+localize{type = 'other', key = 'card_chips'..(specific_vars.nominal_chips < 0 and '_minus' or ''), nodes = desc_nodes, vars = {specific_vars.nominal_chips}}
+'''
+position = "at"
+payload  = '''
+local displayed_chips = specific_vars.nominal_chips
+if G.GAME.modifiers.mngy_chip_decrease then displayed_chips = specific_vars.nominal_chips - G.GAME.modifiers.mngy_chip_decrease end
+localize{type = 'other', key = 'card_chips'..(specific_vars.nominal_chips < 0 and '_minus' or ''), nodes = desc_nodes, vars = {displayed_chips}}
+'''
+match_indent = true

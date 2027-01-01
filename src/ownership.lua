@@ -241,6 +241,12 @@ if Menagerie.mod.config.vanilla_changes then
         conditions = { vortex = false, facing = 'front' },
     }
 
+    SMODS.Stake:take_ownership('blue', {
+        modifiers = function()
+            G.GAME.modifiers.mngy_chip_decrease = 2
+            G.GAME.starting_params.discards = G.GAME.starting_params.discards - 1
+        end
+    })
 
 end
 --#endregion

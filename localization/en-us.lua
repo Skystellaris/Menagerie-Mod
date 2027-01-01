@@ -2652,7 +2652,15 @@ return {
 					"{C:inactive,s:0.8}or retriggered)",
                     "{s:0.8}Applies all previous Stakes",
 				}
-			}
+			},
+
+            stake_blue={
+                name="Blue Stake",
+                text={
+                    "Playing cards give {C:chips}2{} less Chips",
+                    "{s:0.8}Applies all previous Stakes",
+                },
+            },
 		}
 	},
 	misc = {

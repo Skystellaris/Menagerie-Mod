@@ -125,6 +125,9 @@ function Card:get_chip_bonus()
     if next(clownfish) then
         ret = ret * (2 * #clownfish)
     end
+    if G.GAME.stake >= 5 then
+        ret = ret - G.GAME.modifiers.mngy_chip_decrease
+    end
     return ret
 end
 
