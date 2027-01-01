@@ -23,7 +23,6 @@ local enabled_jokers = {
 	'concord',
 	'lemnia',
 	'bottled_water',
-	'pineapple',
 	'envious',
 	-- 'mad_hatter',
 	'paint_by_numbers',
@@ -150,6 +149,7 @@ local enabled_jokers = {
 
 	-- Scrapped
 	-- 'whos_that',
+	-- 'pineapple',
 }
 
 for i = 1, #enabled_jokers do
