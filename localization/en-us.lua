@@ -433,7 +433,7 @@ return {
 				}
 			},
 
-            m_stone = {
+            m_mngy_stone = {
                 name="Stone Card",
                 text={
                     "{C:chips}+#1#{} Chips, no rank or suit.",
@@ -2683,6 +2683,8 @@ return {
 			-- Config labels
 			b_mngy_custom_menu = 'Toggle Custom Menu',
 			b_mngy_disable_negative_score = 'Disable Negative Scoring',
+			b_mngy_vanilla_changes = 'Enable Vanilla Changes',
+			b_mngy_restart_settings = "(Must restart to apply changes)",
 
 			-- UI labels
 			b_mngy_ofuda_header = 'Choose a Boss to Ban',
