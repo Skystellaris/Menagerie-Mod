@@ -7,9 +7,19 @@ Menagerie.mod.optional_features = function()
     }
 end
 
-function Menagerie.reset_seeds_ranks(card)
+function Menagerie.reset_seeds_ranks(card, initial)
+    local new_table = {}
     for k, v in pairs(SMODS.Ranks) do
-        card.ability.extra.ranks[k] = v.key
+        new_table[k] = v.key
+    end
+    if initial then
+        card.ability.extra.ranks = new_table
+    else
+        SMODS.reset_card(card, {
+            ref_table = card.ability.extra,
+            ref_value = 'ranks',
+            reset_value = new_table
+        })
     end
 end
 

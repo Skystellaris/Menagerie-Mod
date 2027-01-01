@@ -97,7 +97,7 @@ SMODS.Joker {
     end,
 
     set_ability = function(self, card, initial, delay_sprites)
-        Menagerie.reset_seeds_ranks(card)
+        Menagerie.reset_seeds_ranks(card, true)
     end,
 
     set_sprites = function(self, card, front)
@@ -117,7 +117,7 @@ SMODS.Joker {
                 SMODS.calculate_effect({ message = localize(card.ability.extra.ranks[context.other_card.base.value], 'ranks'), colour = G.C.ATTENTION, delay = 0.2 },card)
                 card.ability.extra.ranks[context.other_card.base.value] = nil
                 if SMODS.table_size(card.ability.extra.ranks) <= 0 then
-                    Menagerie.reset_seeds_ranks(card)
+                    Menagerie.reset_seeds_ranks(card, true)
 
                     local current_rarity_weight = SMODS.Rarities[card.ability.extra.rarity].default_weight
                     local next_rarity_weight = -1
@@ -158,11 +158,8 @@ SMODS.Joker {
             }))
         end
 
-        if context.end_of_round and context.main_eval then
+        if context.end_of_round and context.main_eval and not context.blueprint then
             Menagerie.reset_seeds_ranks(card)
-            return {
-                message = localize('k_reset')
-            }
         end
     end,
 }

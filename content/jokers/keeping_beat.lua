@@ -1,7 +1,10 @@
 local function reset_beat(card, fail)
     if fail then
-        card.ability.extra.xmult = 1
-        SMODS.calculate_effect({ message = localize('k_reset') }, card)
+        SMODS.reset_card(card, {
+            ref_table = card.ability.extra,
+            ref_value = 'xmult',
+            reset_value = 1
+        })
     else
         SMODS.scale_card(card, {
             ref_table = card.ability.extra,
@@ -49,7 +52,7 @@ SMODS.Joker {
     end,
 
     calculate = function(self, card, context)
-        if context.individual and context.cardarea == G.play then
+        if context.individual and context.cardarea == G.play and not context.blueprint then
             local ranks_table = card.ability.extra.ranks
             if context.other_card:get_id() == 14 then
                 if ranks_table['Ace'] then

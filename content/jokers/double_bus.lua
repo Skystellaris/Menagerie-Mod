@@ -32,7 +32,7 @@ SMODS.Joker {
             }
         end
 
-        if context.ante_change and context.ante_end then
+        if context.ante_change and context.ante_end and not context.blueprint then
             return {
                 message = localize('k_reset')
             }

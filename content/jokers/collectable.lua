@@ -46,12 +46,19 @@ SMODS.Joker {
             }
         end
 
-        if context.ante_change and context.ante_end then
-            card.ability.extra.upgraded_this_ante = nil
-            card.ability.extra.hands = {}
-            return {
-                message = localize('k_reset')
-            }
+        if context.ante_change and context.ante_end and not context.blueprint then
+            SMODS.reset_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = 'upgraded_this_ante',
+                reset_value = false,
+                no_message = true
+            })
+
+            SMODS.reset_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = 'hands',
+                reset_value = {}
+            })
         end
     end,
 

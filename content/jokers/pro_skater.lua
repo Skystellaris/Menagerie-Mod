@@ -70,9 +70,7 @@ SMODS.Joker {
 
     calculate = function(self, card, context)
         if context.setting_blind and not context.blueprint then
-            card.ability.extra.hands = {}
-            card.ability.extra.current = 1
-            card.ability.extra.stop = false
+            local new_hands = {}
             for i = 1, 3 do
                 local valid_hands = {}
                 for _, v in pairs(SMODS.PokerHands) do
@@ -80,11 +78,28 @@ SMODS.Joker {
                         valid_hands[#valid_hands+1] = v.key
                     end
                 end
-                card.ability.extra.hands[#card.ability.extra.hands+1] = pseudorandom_element(valid_hands, 'mngy_pro_skater'..i)
+                new_hands[#new_hands+1] = pseudorandom_element(valid_hands, 'mngy_pro_skater'..i)
             end
-            return {
-                message = localize('k_reset')
-            }
+
+            SMODS.reset_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = 'current',
+                reset_value = 1
+            })
+
+            SMODS.reset_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = 'stop',
+                reset_value = false,
+                no_message = true
+            })
+
+            SMODS.reset_card(card, {
+                ref_table = card.ability.extra,
+                ref_value = 'hands',
+                reset_value = new_hands,
+                no_message = true
+            })
         end
 
         if context.before and not context.blueprint and not card.ability.extra.stop then
