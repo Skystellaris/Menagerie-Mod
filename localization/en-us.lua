@@ -1334,10 +1334,8 @@ return {
 					'When {C:attention}Blind{} is selected,',
 					'this Joker {C:attention}transforms{} into',
 					'another random Joker.',
-					'{C:attention}Adjacent{} Joker rarities',
-					'are prioritized. {C:green}50%{} chance',
-					'to transform into an',
-					'{C:attention}already owned{} Joker',
+					'{C:green}50%{} chance to transform',
+					'into an {C:attention}already owned{} Joker',
 					'{C:inactive,s:0.8}(Currently: #1#)',
 				},
 				unlock = {

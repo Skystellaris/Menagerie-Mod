@@ -46,12 +46,6 @@ SMODS.Joker {
                 end
                 new_key = pseudorandom_element(owned_jokers)
             else
-                local adjacent_rarities = {}
-                for _, v in pairs(adjacent_cards) do
-                    table.insert(adjacent_rarities, v.config.center.rarity)
-                end
-                if not next(adjacent_rarities) then adjacent_rarities = nil end
-
                 local cham_filter = function(pool)
                         local all_unavailable = true
                         for _, v in ipairs(pool) do
@@ -66,7 +60,7 @@ SMODS.Joker {
                         end
                         return pool
                 end
-                new_key = SMODS.poll_object({ type = 'Joker', rarities = adjacent_rarities, filter = cham_filter })
+                new_key = SMODS.poll_object({ type = 'Joker', filter = cham_filter })
             end
 
             card.ability.mngy_fake_copy = Menagerie.fake_copy({
