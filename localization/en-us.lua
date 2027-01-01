@@ -2191,6 +2191,14 @@ return {
 					'unique {C:dark_edition}Editions{} on Jokers',
 					'at the same time'
 				}
+			},
+
+			v_mngy_feather = {
+				name = 'Down Feather',
+				text = {
+					'{C:attention,E:2}Doubling Down{} no longer',
+					'increases {C:purple}Blind Size'
+				}
 			}
 		},
 
@@ -2621,9 +2629,17 @@ return {
 				text = {
 					'{E:2,C:attention}Double Down{} starts the round,',
 					'gives the Blind\'s {C:attention}Skip Tag{},',
-					'and {X:purple,C:white}doubles{} Blind Size'
+					'and applies {X:purple,C:white}X#1#{} Blind Size',
+					'{C:inactive,s:0.8}(Increases by 1 per use)'
 				}
-			}
+			},
+
+			mngy_double_down_info_no_size = {
+				text = {
+					'{E:2,C:attention}Double Down{} starts the round,',
+					'and gives the Blind\'s {C:attention}Skip Tag{}',
+				}
+			},
 		},
 
 		Stake = {

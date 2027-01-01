@@ -88,9 +88,9 @@ Menagerie.mod.calculate = function(self, context)
             G.GAME.mngy_yield_this_round = true
         end
 
-        if G.mngy_double_down then
+        if G.mngy_double_down and not G.GAME.used_vouchers.v_mngy_feather then
             return {
-                x_blind_size = 2
+                x_blind_size = 2 + (G.GAME.mngy_double_downs - 1)
             }
         end
     end
@@ -622,18 +622,3 @@ end
         }))
     end
   end
-
-G.FUNCS.mngy_dd_popup = function()
-    local desc_nodes = {{}}
-    localize { type = 'descriptions', key = 'mngy_double_down_info', set = 'Other', nodes = desc_nodes[#desc_nodes], text_colour = G.C.UI.TEXT_DARK, colour = G.C.WHITE }
-
-    return {n=G.UIT.ROOT, config = {align = 'cm', colour = G.C.CLEAR}, nodes={
-          {n=G.UIT.C, config={align = "cm", func = 'show_infotip',object = Moveable()}, nodes={
-          {n=G.UIT.R, config={padding = 0.05, r = 0.12, colour = lighten(G.C.JOKER_GREY, 0.5), emboss = 0.07}, nodes={
-            {n=G.UIT.R, config={align = "cm", padding = 0.07, r = 0.1, colour = adjust_alpha(darken(G.C.BLACK, 0.1), 0.8)}, nodes={
-              desc_from_rows(desc_nodes[#desc_nodes]),
-            }}
-          }}
-        }},
-      }}
-end

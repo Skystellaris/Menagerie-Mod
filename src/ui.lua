@@ -215,3 +215,22 @@ G.FUNCS.mngy_can_choose_consumable = function(e)
     e.config.button = nil
   end
 end
+
+G.FUNCS.mngy_dd_popup = function()
+    local desc_nodes = {{}}
+    local key = 'mngy_double_down_info'
+    if G.GAME.used_vouchers.v_mngy_feather then
+        key = key .. '_no_size'
+    end
+    localize { type = 'descriptions', key = key, set = 'Other', vars = { 2 + G.GAME.mngy_double_downs }, nodes = desc_nodes[#desc_nodes], text_colour = G.C.UI.TEXT_DARK, colour = G.C.WHITE }
+
+    return {n=G.UIT.ROOT, config = {align = 'cm', colour = G.C.CLEAR}, nodes={
+          {n=G.UIT.C, config={align = "cm", func = 'show_infotip',object = Moveable()}, nodes={
+          {n=G.UIT.R, config={padding = 0.05, r = 0.12, colour = lighten(G.C.JOKER_GREY, 0.5), emboss = 0.07}, nodes={
+            {n=G.UIT.R, config={align = "cm", padding = 0.07, r = 0.1, colour = adjust_alpha(darken(G.C.BLACK, 0.1), 0.8)}, nodes={
+              desc_from_rows(desc_nodes[#desc_nodes]),
+            }}
+          }}
+        }},
+      }}
+end

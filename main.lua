@@ -256,9 +256,6 @@ local enabled_vouchers = {
 	'exotic_attraction',
 	'menagerie',
 
-	'freebie',
-	'giveaway',
-
 	'sketchy_contract',
 	'devils_deal',
 
@@ -273,6 +270,13 @@ local enabled_vouchers = {
 
 	'rabbits_foot',
 	'jackpot',
+
+	'feather',
+	-- 'goose',
+
+	-- Scrapped
+	-- 'freebie',
+	-- 'giveaway',
 }
 
 for i = 1, #enabled_vouchers do
