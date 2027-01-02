@@ -54,6 +54,11 @@ SMODS.Shader({
 	key = 'menu_bg',
 	path = 'menu_bg.fs'
 })
+
+SMODS.Shader({
+	key = 'ghostly',
+	path = 'ghostly.fs'
+})
 --#endregion
 
 --#region Sprites

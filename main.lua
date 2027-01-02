@@ -405,5 +405,14 @@ for i = 1, #enabled_stakes do
     assert(SMODS.load_file('content/stakes/' .. enabled_stakes[i] .. '.lua'))()
 end
 
+local enabled_editions = {
+	'ghostly',
+	-- 'sleeved',
+}
+
+for i = 1, #enabled_editions do
+    assert(SMODS.load_file('content/editions/' .. enabled_editions[i] .. '.lua'))()
+end
+
 assert(SMODS.load_file('content/achievements.lua'))()
 --#endregion

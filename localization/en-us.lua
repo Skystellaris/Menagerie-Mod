@@ -2793,6 +2793,18 @@ return {
                     "{s:0.8}Applies all previous Stakes",
                 },
             },
+		},
+
+		Edition = {
+			e_mngy_ghostly = {
+				name = 'Ghostly',
+				text = {
+					'{C:attention}Retriggers{} this card {C:attention}#1#{} time.',
+					'{C:green}#2# in #3#{} chance to either',
+					'{C:red}self destruct{} or',
+					'become {C:dark_edition}Negative'
+				}
+			}
 		}
 	},
 	misc = {
@@ -2856,11 +2868,17 @@ return {
 			a_mngy_advent_day = 'Day #1#!'
 		},
 		labels = {
+			-- Seals
 			mngy_green_seal = 'Green Seal',
 			mngy_orange_seal = 'Orange Seal',
+
+			-- Stickers
 			mngy_limited = 'Limited',
 			mngy_frozen = 'Frozen',
 			mngy_fragile = 'Fragile',
+
+			-- Editions
+			mngy_ghostly = 'Ghostly'
 		},
 		suits_singular = {
 			mngy_Shields = 'Shield'
