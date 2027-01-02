@@ -17,7 +17,7 @@ SMODS.Seal {
         if context.playing_card_end_of_round and context.cardarea == G.hand then
             local adjacent_cards = {}
             if context.beat_boss then
-                adjacent_cards = Menagerie.get_adjacent(card, function(_c) return not _c.edition end)
+                adjacent_cards = Menagerie.get_adjacent(card, function(_c) return _c and not _c.edition end)
                 if next(adjacent_cards) then
                     local card_to_affect = pseudorandom_element(adjacent_cards, 'mngy_orange_boss')
                     local edition = SMODS.poll_edition({key = 'mngy_orange_boss', guaranteed = true})
@@ -34,7 +34,7 @@ SMODS.Seal {
                     }
                 end
             else
-                adjacent_cards = Menagerie.get_adjacent(card, function(_c) return _c.ability.set ~= 'Enhanced' end)
+                adjacent_cards = Menagerie.get_adjacent(card, function(_c) return _c and _c.ability.set ~= 'Enhanced' end)
                 if next(adjacent_cards) then
                     local card_to_affect = pseudorandom_element(adjacent_cards, 'mngy_orange')
                     local enhancement = SMODS.poll_object({type = 'Enhanced', append = 'mngy_orange', guaranteed = true})
