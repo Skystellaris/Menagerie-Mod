@@ -47,7 +47,7 @@ local enabled_jokers = {
 	'flower_patch',
 	'compressed',
 	'double_dip',
-	-- 'jonkler',
+	'jonkler',
 	-- 'jokitty',
 	-- 'goskitty',
 	'jokaranda',

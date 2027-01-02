@@ -997,7 +997,9 @@ return {
 
 			j_mngy_jonkler = {
 				name = 'Jonkler',
-				text = {}
+				text = {
+					'{X:chips,C:white}X#1#{} Cihps'
+				}
 			},
 
 			j_mngy_jokitty = {
