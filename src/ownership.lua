@@ -252,11 +252,18 @@ if Menagerie.mod.config.vanilla_changes then
     })
 
     SMODS.Joker:take_ownership('todo_list', {
-        cost = 5
+        config = {
+            extra = {
+                dollars = 5,
+                poker_hand = 'High Card'
+            }
+        }
     })
 
     SMODS.Joker:take_ownership('mail', {
-        cost = 4
+        config = {
+            extra = 4
+        }
     })
 
     SMODS.Joker:take_ownership('throwback', {
