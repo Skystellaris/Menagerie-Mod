@@ -1650,7 +1650,11 @@ return {
 
 			j_mngy_shiny_charm = {
 				name = 'Shiny Charm',
-				text = {}
+				text = {
+					'Every {C:attention}#1#th {C:inactive}[#2#]{} Joker',
+					'seen in the {C:attention}shop{} is',
+					'guaranteed to be {C:dark_edition}Negative'
+				}
 			},
 
 			j_mngy_wings_of_fire = {

@@ -106,7 +106,7 @@ local enabled_jokers = {
 	'birthday_clown',
 	-- 'ballpit',
 	'double_bus',
-	-- 'shiny_charm',
+	'shiny_charm',
 	-- 'wings_of_fire',
 	-- 'blacksmith',
 	-- 'batteries',
