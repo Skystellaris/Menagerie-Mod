@@ -1659,7 +1659,13 @@ return {
 
 			j_mngy_wings_of_fire = {
 				name = 'Wings of Fire',
-				text = {}
+				text = {
+					'Gains {C:money}$#1#{} of {C:attention}sell value',
+					'if score {C:attention}catches fire{}.',
+					'Gives {C:mult}+Mult{} equal to',
+					'this card\'s {C:attention}sell value',
+					'{C:inactive}(Currently: {C:mult}+#2# {C:inactive}Mult)'
+				}
 			},
 
 			j_mngy_blacksmith = {
