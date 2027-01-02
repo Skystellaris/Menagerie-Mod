@@ -1,9 +1,9 @@
 SMODS.Joker {
     key = 'double_bus',
     atlas = 'placeholders',
-    pos = { x = 0, y = 0},
-    rarity = 1,
-    cost = 5,
+    pos = { x = 1, y = 0},
+    rarity = 2,
+    cost = 7,
     config = {
         extra = {
             dollars = 1

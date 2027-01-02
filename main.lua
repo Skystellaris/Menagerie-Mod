@@ -47,7 +47,10 @@ local enabled_jokers = {
 	'flower_patch',
 	'compressed',
 	'double_dip',
-	'double_bus',
+	-- 'jonkler',
+	-- 'jokitty',
+	-- 'goskitty',
+	'jokaranda',
 	'squirrel',
 
 	-- Uncommons
@@ -102,6 +105,13 @@ local enabled_jokers = {
 	'seismograph',
 	'birthday_clown',
 	-- 'ballpit',
+	'double_bus',
+	-- 'shiny_charm',
+	-- 'wings_of_fire',
+	-- 'blacksmith',
+	-- 'batteries',
+	-- 'triple_threat',
+	-- 'seven_seas',
 
 	-- Rares
 	'blind_justice',
@@ -139,6 +149,15 @@ local enabled_jokers = {
 	'medusa',
 	'horse_racing',
 	'straight_man',
+	-- 'merjoker',
+	-- 'roadside_attraction',
+	-- 'extraterrestrial',
+	-- 'phantom_opera',
+	-- 'random_encounter',
+	-- 'wax',
+	-- 'tamagotchi',
+	-- 'straight_narrow',
+	-- 'prophecy',
 
 	-- Legendaries
 	'armstrong',

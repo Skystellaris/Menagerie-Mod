@@ -735,17 +735,6 @@ return {
 				}
 			},
 
-			j_mngy_pineapple = {
-				name = 'Pineapple',
-				text = {
-					'Earn {C:money}$#1#{} at end of round if',
-					'{C:attention}#2#{} was played',
-					'this round.',
-					'{C:green}#3# in #4#{} chance to be',
-					'{C:red}destroyed{} at end of round'
-				}
-			},
-
 			j_mngy_envious = {
 				name = "Envious Joker",
 				text = {
@@ -1006,14 +995,27 @@ return {
 				}
 			},
 
-			j_mngy_double_bus = {
-				name = 'Double Decker Bus',
+			j_mngy_jonkler = {
+				name = 'Jonkler',
+				text = {}
+			},
+
+			j_mngy_jokitty = {
+				name = 'Jokitty',
+				text = {}
+			},
+
+			j_mngy_goskitty = {
+				name = 'Goskitty',
+				text = {}
+			},
+
+			j_mngy_jokaranda = {
+				name = {'Professor', 'Jokaranda'},
 				text = {
-					'Each played {C:attention}2{} gives',
-					'{C:money}$#1#{} when scored.',
-                    'Each {C:attention}Double Down{} this ante',
-					'{C:attention}doubles{} amount of money given',
-                    '{C:inactive}(Currently {C:money}$#2#{C:inactive})',
+					'{C:attention}Buffoon Packs{} are',
+					'{C:money}$#1#{} cheaper and',
+					'contain {C:attention}#2#{} extra choice'
 				}
 			},
 
@@ -1633,6 +1635,47 @@ return {
 				}
 			},
 
+			j_mngy_double_bus = {
+				name = 'Double Decker Bus',
+				text = {
+					'Each played {C:attention}2{} gives',
+					'{C:money}$#1#{} when scored.',
+                    'Each {C:attention}Double Down{} this ante',
+					'{C:attention}doubles{} amount of money given',
+                    '{C:inactive}(Currently {C:money}$#2#{C:inactive})',
+				}
+			},
+
+			j_mngy_shiny_charm = {
+				name = 'Shiny Charm',
+				text = {}
+			},
+
+			j_mngy_wings_of_fire = {
+				name = 'Wings of Fire',
+				text = {}
+			},
+
+			j_mngy_blacksmith = {
+				name = 'Blacksmith',
+				text = {}
+			},
+
+			j_mngy_batteries = {
+				name = 'Double J Batteries',
+				text = {}
+			},
+
+			j_mngy_triple_threat = {
+				name = 'Triple Threat',
+				text = {}
+			},
+
+			j_mngy_seven_seas = {
+				name = {'Sailing the', 'Seven Seas'},
+				text = {}
+			},
+
 			-- Rare
 			j_mngy_blind_justice = {
 				name = 'Blind Justice',
@@ -1934,6 +1977,51 @@ return {
 				}
 			},
 
+			j_mngy_merjoker = {
+				name = 'MerJoker',
+				text = {}
+			},
+
+			j_mngy_roadside_attraction = {
+				name = 'Roadside Attraction',
+				text = {}
+			},
+
+			j_mngy_extraterrestrial = {
+				name = 'Extraterrestrial',
+				text = {}
+			},
+
+			j_mngy_phantom_opera = {
+				name = 'Phantom Opera',
+				text = {}
+			},
+
+			j_mngy_random_encounter = {
+				name = 'Random Encounter',
+				text = {}
+			},
+
+			j_mngy_wax = {
+				name = 'Wax Joker',
+				text = {}
+			},
+
+			j_mngy_tamagotchi = {
+				name = 'Tamagotchi',
+				text = {}
+			},
+
+			j_mngy_straight_narrow = {
+				name = 'Straight & Narrow',
+				text = {}
+			},
+
+			j_mngy_prophecy = {
+				name = 'Prophecy',
+				text = {}
+			},
+
 			-- Legendary
 			j_mngy_armstrong = {
 				name = 'Armstrong',
@@ -1992,17 +2080,6 @@ return {
                 },
 			},
 
-			-- Scrapped
-			j_mngy_whos_that = {
-				name = 'Who\'s That Joker?',
-				text = {
-					'Sell this card to create',
-					'a {C:green}random{} Joker that',
-					'has not yet been seen',
-					'during this run'
-				}
-			},
-
 			-- New Vanilla Effects
             j_mngy_trousers={
                 name="Spare Trousers",
@@ -2022,7 +2099,29 @@ return {
                     "in a {C:attention}Booster Pack{}",
                     "{C:inactive}(Currently {C:red}+#2#{C:inactive} Mult)",
                 },
-			}
+			},
+
+			-- Scrapped
+			j_mngy_whos_that = {
+				name = 'Who\'s That Joker?',
+				text = {
+					'Sell this card to create',
+					'a {C:green}random{} Joker that',
+					'has not yet been seen',
+					'during this run'
+				}
+			},
+
+			j_mngy_pineapple = {
+				name = 'Pineapple',
+				text = {
+					'Earn {C:money}$#1#{} at end of round if',
+					'{C:attention}#2#{} was played',
+					'this round.',
+					'{C:green}#3# in #4#{} chance to be',
+					'{C:red}destroyed{} at end of round'
+				}
+			},
 		},
 
 		Voucher = {

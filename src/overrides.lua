@@ -506,6 +506,11 @@ function Card:set_cost_value()
     if self.ability.mngy_limited then
         self.cost = self.cost * 1.5
     end
+    if self.ability.set == 'Booster' and self.config.center.kind == 'Buffoon' then
+        for _, v in pairs(SMODS.find_card('j_mngy_jokaranda')) do
+            self.cost = math.max(self.cost - v.ability.extra.decrease, 0)
+        end
+    end
 end
 
 local get_card_areas_ref = SMODS.get_card_areas

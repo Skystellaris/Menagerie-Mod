@@ -23,3 +23,13 @@ payload = '''
 SMODS.calculate_context({open_booster = true, card = self, booster = booster_obj, from_shop = Menagerie.booster_from_shop})
 Menagerie.booster_from_shop = nil
 '''
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "G.GAME.pack_choices = math.min((self.ability.choose or self.config.center.config.choose or 1) + (G.GAME.modifiers.booster_choice_mod or 0), self.ability.extra and math.max(1, self.ability.extra + (G.GAME.modifiers.booster_size_mod or 0)) or self.config.center.extra and math.max(1, self.config.center.extra + (G.GAME.modifiers.booster_size_mod or 0)) or 1)"
+position = "before"
+match_indent = true
+payload = '''
+SMODS.calculate_context({mngy_pre_booster = true, card = self, booster = booster_obj})
+'''
